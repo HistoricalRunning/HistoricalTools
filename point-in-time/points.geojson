@@ -47,6 +47,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.338151,
+          31.35204
+        ]
+      },
+      "properties": {
+        "id": "003",
+        "name": "חוות עין ענבה",
+        "name_en": "",
+        "itm": "",
+        "category": "",
+        "region": "מדבר יהודה",
+        "summary": "",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/02/point-in-time-ein-anava/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
