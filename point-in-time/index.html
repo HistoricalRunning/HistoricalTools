@@ -12,9 +12,21 @@
 (async()=>{const count=document.querySelector('#count');try{
 if(typeof L==='undefined')throw Error('ספריית המפה לא נטענה');
 const map=L.map('map').setView([31.7,35.1],8);
-const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});
 const topo=L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'Map data: &copy; OpenStreetMap contributors, SRTM | Map style: &copy; OpenTopoMap (CC-BY-SA)'});
-L.control.layers({'OpenStreetMap':osm,'OpenTopoMap':topo}).addTo(map);L.control.scale({imperial:false}).addTo(map);
+const defaults={defaultLayer:'topo',rememberLayer:true,allowLayerSwitch:true};
+let settings=defaults;
+try{const response=await fetch('./settings.json',{cache:'no-cache'});if(response.ok)settings={...defaults,...await response.json()}}catch(e){console.warn('Settings unavailable',e)}
+const baseLayers={osm,topo};
+const valid=k=>Object.prototype.hasOwnProperty.call(baseLayers,k);
+const prefKey='point-in-time.layer.v1';
+let saved=null;try{if(settings.rememberLayer)localStorage.getItem(prefKey)&&(saved=localStorage.getItem(prefKey))}catch(e){}
+const requested=new URLSearchParams(location.search).get('layer');
+const initial=(settings.allowLayerSwitch&&valid(requested))?requested:(settings.allowLayerSwitch&&settings.rememberLayer&&valid(saved))?saved:valid(settings.defaultLayer)?settings.defaultLayer:'topo';
+baseLayers[initial].addTo(map);
+if(settings.allowLayerSwitch)L.control.layers({'OpenStreetMap':osm,'OpenTopoMap':topo}).addTo(map);
+map.on('baselayerchange',e=>{if(settings.rememberLayer)try{localStorage.setItem(prefKey,e.layer===topo?'topo':'osm')}catch(err){}});
+L.control.scale({imperial:false}).addTo(map);
 const res=await fetch('./points.geojson');if(!res.ok)throw Error('לא ניתן לטעון את מאגר הנקודות');const data=await res.json();
 const list=document.querySelector('#list'), search=document.querySelector('#search'), cat=document.querySelector('#category');
 const features=data.features.filter(f=>f.geometry?.type==='Point'&&Number.isFinite(f.geometry.coordinates[0])&&Number.isFinite(f.geometry.coordinates[1]));
