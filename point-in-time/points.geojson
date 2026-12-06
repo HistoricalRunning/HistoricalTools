@@ -70,6 +70,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.436535,
+          31.753505
+        ]
+      },
+      "properties": {
+        "id": "004",
+        "name": "טובק אל־קוניטרה (משטח חרמון)",
+        "name_en": "Tûbk el Kaneiterah (Jebel Harmun)",
+        "itm": "",
+        "category": "הר",
+        "region": "מדבר יהודה",
+        "summary": "בצפון מדבר יהודה, מדרום לנבי מוסא, בשוליה המזרחיים של בקעת הורקניה ובקרבת מצוק ההעתקים, נמצא הר חרמון. עיון במפות ההיסטוריות מגלה כי גם ההר וגם הנחל הסמוך לו נשאו בעבר שם משותף אחר – קוניטרה. צורתה הקשתית של שפת המצוק המזרחית מציעה הסבר אפשרי ומרתק לשם, ומחברת בין הלשון הערבית לבין תצורת הנוף.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/05/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%94%d7%a8-%d7%97%d7%a8%d7%9e%d7%95%d7%9f-%d7%95%d7%a0%d7%97%d7%9c-%d7%97%d7%a8%d7%9e%d7%95%d7%9f-%d7%98%d7%95%d7%91%d7%a7-%d7%90/?utm_source=chatgpt.com",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
