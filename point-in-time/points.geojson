@@ -93,6 +93,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.021256,
+          32.052934
+        ]
+      },
+      "properties": {
+        "id": "005",
+        "name": "דיר דקלה",
+        "name_en": "Deir Dakleh",
+        "itm": "",
+        "category": "מנזר",
+        "region": "מערב השומרון",
+        "summary": "שרידי מנזר-אחוזה ביזנטי מעל נחל שילה, מתקנים חקלאיים קדומים ומערכת אגירת מים בנפח של כ-2,948 מ״ק.",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9699",
+        "gpx": null,
+        "status": "draft",
+        "elevation": null
+      }
     }
   ]
 }
