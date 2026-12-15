@@ -622,6 +622,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.008702,
+          31.836204
+        ]
+      },
+      "properties": {
+        "id": "028",
+        "name": "מצודת בקחידס – חורבת עקד",
+        "name_en": "Bacchides Fortress (Khirbet el-Aqd)",
+        "itm": "",
+        "category": "מבצר",
+        "region": "עמק איילון",
+        "summary": "שרידי מצודה הלניסטית־סלבקית בחורבת עקד, המזוהה במחקר עם הביצור שהקים בקחידס באמאוס במאה ה־2 לפנה״ס. באתר חומות, מגדלים ושער דרומי משוחזר, וכן ממצאים המעידים על שימוש חוזר במצודה בתקופת מרד בר כוכבא.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/15/%d7%9e%d7%a6%d7%95%d7%93%d7%aa-%d7%91%d7%a7%d7%97%d7%99%d7%93%d7%a1/",
+        "gpx": null,
+        "status": "published",
+        "elevation": 370
+      }
     }
   ]
 }
