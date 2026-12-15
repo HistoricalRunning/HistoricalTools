@@ -668,6 +668,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.018284,
+          31.827451
+        ]
+      },
+      "properties": {
+        "id": "030",
+        "name": "דיר איוב ועין איוב",
+        "name_en": "Deir Aiyub & Ain Aiyub",
+        "itm": "",
+        "category": "כפר היסטורי ומעיין",
+        "region": "עמק איילון",
+        "summary": "שרידי הכפר דיר איוב הסמוך לדרך ההיסטורית לירושלים ולמעיין עין איוב. הכפר ננטש במלחמת העצמאות.",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9784",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
