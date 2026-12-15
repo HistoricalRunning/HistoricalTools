@@ -277,6 +277,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.365529,
+          31.718973
+        ]
+      },
+      "properties": {
+        "id": "013",
+        "name": "מבצר הורקניה – חורבת אל־מירד",
+        "name_en": "Hyrcania (Khirbet el-Mird)",
+        "itm": "",
+        "category": "מבצר",
+        "region": "מדבר יהודה",
+        "summary": "מבצר מדברי מימי בית חשמונאי והורדוס, ובו שרידי ביצורים, אמות מים, בריכות אגירה ובורות מים. בתקופה הביזנטית הוקם על שרידיו מנזר שיתופי בידי הנזיר סבאס.",
+        "article": "https://runningandabitofhistory.wordpress.com/2023/12/26/%d7%a9%d7%9d-%d7%a0%d7%9e%d7%a6%d7%90%d7%99%d7%9d-%d7%90%d7%95%d7%a6%d7%a8%d7%95%d7%aa-%d7%a1%d7%92%d7%95%d7%9c%d7%aa%d7%94-%d7%94%d7%95%d7%a8%d7%a7%d7%a0%d7%99%d7%94/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
