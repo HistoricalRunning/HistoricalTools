@@ -369,6 +369,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.788463,
+          31.240712
+        ]
+      },
+      "properties": {
+        "id": "017",
+        "name": "באר שבע – ריצה היסטורית",
+        "name_en": "Beersheba – Historical Run",
+        "itm": "",
+        "category": "מסלול היסטורי",
+        "region": "הנגב",
+        "summary": "מסע בין בארות המים, תל באר שבע המקראי, העיר העתיקה העות׳מאנית, תחנת הרכבת ובית הקברות הצבאי הבריטי. המסלול מחבר בין תקופת המקרא, השלטון העות׳מאני ומלחמת העולם הראשונה.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/01/%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%99%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%aa-%d7%91%d7%91%d7%90%d7%a8-%d7%a9%d7%91%d7%a2/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
