@@ -346,6 +346,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.190195,
+          32.276449
+        ]
+      },
+      "properties": {
+        "id": "016",
+        "name": "שומרון העתיקה – סבסטיה",
+        "name_en": "Samaria (Sebaste)",
+        "itm": "",
+        "category": "עיר עתיקה",
+        "region": "השומרון",
+        "summary": "בירת ממלכת ישראל מימי עמרי ואחאב, שנבנתה מחדש בידי הורדוס ונקראה סבסטיה לכבוד אוגוסטוס. שרידי המקדש, התיאטרון, הפורום ורחוב העמודים מספרים את סיפורה. המאמר משלב היסטוריה ויצירה מוזיקלית בהשראת הביקור באתר.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/08/sebaste-echoes-of-three-millennia/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
