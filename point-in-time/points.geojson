@@ -185,6 +185,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.379985,
+          31.797005
+        ]
+      },
+      "properties": {
+        "id": "009",
+        "name": "טיבק קוטייף",
+        "name_en": "Tibq Quteif",
+        "itm": "",
+        "category": "ביצורים",
+        "region": "מדבר יהודה",
+        "summary": "שרידי מערך הביצורים הבריטי מעל נחל אוג, כחלק מתוכנית המבצר האחרון בארץ ישראל (Palestine Final Fortress) במלחמת העולם השנייה.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/01/04/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%9c%d7%9e%d7%91%d7%a6%d7%a8-%d7%94%d7%90%d7%97%d7%a8%d7%95%d7%9f-%d7%a9%d7%9c-%d7%a4%d7%9c%d7%a9%d7%aa%d7%99%d7%a0%d7%94-%d7%90%d7%a8%d7%a5-%d7%99-2/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
