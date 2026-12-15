@@ -553,6 +553,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.752649,
+          30.791601
+        ]
+      },
+      "properties": {
+        "id": "025",
+        "name": "הר ערקוב ומחייה – חרותות הסלע",
+        "name_en": "Mount Arkov and Mahya – Rock Engravings",
+        "itm": "",
+        "category": "אתר ארכאולוגי",
+        "region": "הר הנגב",
+        "summary": "ריכוז חרותות סלע, רוגמי קבורה (טומולוסים) ושרידי חקלאות מדברית במרחב עבדת, הכוללים טרסות, סכרים, בורות ותעלות מים. המאמר עוסק גם בזיקה האפשרית של חרותות הסלע לפולחן הנבטי.",
+        "article": "https://runningandabitofhistory.wordpress.com/2023/01/27/%d7%94%d7%a8-%d7%a2%d7%a8%d7%a7%d7%95%d7%91-%d7%9e%d7%97%d7%99%d7%99%d7%94-%d7%95%d7%97%d7%a8%d7%95%d7%98%d7%95%d7%aa-%d7%94%d7%a1%d7%9c%d7%a2-%d7%94%d7%a0%d7%91%d7%98%d7%99%d7%95%d7%aa/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
