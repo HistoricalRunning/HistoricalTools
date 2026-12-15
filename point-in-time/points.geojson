@@ -231,6 +231,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.269097,
+          31.616234
+        ]
+      },
+      "properties": {
+        "id": "011",
+        "name": "מנזר אליסיום – חורבת אום אל עמד",
+        "name_en": "Elysium Monastery (Khirbet Umm el-Amed)",
+        "itm": "",
+        "category": "מנזר",
+        "region": "מדבר יהודה",
+        "summary": "שרידי מנזר ביזנטי מדרום לנחל תקוע, הכוללים כנסייה, מגדל, חצרות ומערכת אגירת מים מרשימה עם קשתות ועמודי תמיכה. כתובת פסיפס שהתגלתה באתר הזכירה את שם המנזר אליסיום.",
+        "article": "https://runningandabitofhistory.wordpress.com/2025/01/30/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%a8%d7%95%d7%93%d7%99%d7%95%d7%9f-%d7%95%d7%a0%d7%97%d7%9c-%d7%aa%d7%a7%d7%95%d7%a2/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
