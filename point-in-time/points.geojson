@@ -438,6 +438,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.942401,
+          32.693412
+        ]
+      },
+      "properties": {
+        "id": "020",
+        "name": "עתלית",
+        "name_en": "Atlit",
+        "itm": "",
+        "category": "מסלול היסטורי",
+        "region": "חוף הכרמל",
+        "summary": "מסלול חקר בעתלית בעקבות תולדות היישוב, מן העיר הפיניקית והמבצר הצלבני ועד המושבה היהודית ותחנת הרכבת. המאמר כולל גם את בית הקברות הצלבני ושרידי הכפר הארמני שייח׳ בוריך.",
+        "article": "https://runningandabitofhistory.wordpress.com/2024/12/31/%d7%a2%d7%aa%d7%9c%d7%99%d7%aa/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
