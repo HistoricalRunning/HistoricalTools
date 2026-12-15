@@ -576,6 +576,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.982778,
+          31.831389
+        ]
+      },
+      "properties": {
+        "id": "026",
+        "name": "מבצר לטרון",
+        "name_en": "Castellum Emmaus (Latrun Castle)",
+        "itm": "",
+        "category": "מבצר",
+        "region": "שפלת יהודה",
+        "summary": "שרידי מבצר צלבני שהוקם במאה ה־12 להגנה על הדרך לירושלים והורחב בידי מסדר הטמפלרים. באתר שרידי מגדל עוז, אולמות אבירים, חומות וכנסייה, וכן שרידים מקרבות לטרון במלחמת העצמאות. המבצר מתועד גם בסקר ה־PEF.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/15/%d7%9e%d7%91%d7%a6%d7%a8-%d7%9c%d7%98%d7%a8%d7%95%d7%9f-castellum-emmaus/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
