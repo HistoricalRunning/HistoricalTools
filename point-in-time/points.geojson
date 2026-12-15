@@ -208,6 +208,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.392238,
+          31.77756
+        ]
+      },
+      "properties": {
+        "id": "010",
+        "name": "מנזר תאוקטיסטוס – דיר מוקאליק",
+        "name_en": "Monastery of Theoctistus (Deir Mukallik)",
+        "itm": "",
+        "category": "מנזר",
+        "region": "מדבר יהודה",
+        "summary": "שרידי מנזר שיתופי ביזנטי בגדה הצפונית של נחל אוג, שנוסד בשנת 411 לספירה בידי תאוקטיסטוס ואבתימיוס. באתר שרידי מגדל, מערת כנסייה, פסיפסים ובור מים.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/01/07/%d7%9e%d7%a0%d7%96%d7%a8-%d7%aa%d7%90%d7%95%d7%a7%d7%98%d7%99%d7%a1%d7%98%d7%95%d7%a1-%d7%91%d7%a0%d7%97%d7%9c-%d7%90%d7%95%d7%92-%d7%93%d7%99%d7%a8-%d7%9e%d7%95%d7%a7%d7%90%d7%9c%d7%99%d7%a7/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
