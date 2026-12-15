@@ -254,6 +254,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.353549,
+          31.315343
+        ]
+      },
+      "properties": {
+        "id": "012",
+        "name": "מצדה – מערך המצור הרומי",
+        "name_en": "Masada – Roman Siege Works",
+        "itm": "",
+        "category": "ביצורים",
+        "region": "מדבר יהודה",
+        "summary": "מסלול סובב מצדה בעקבות שרידי מערך המצור הרומי מתקופת המרד הגדול, הכולל מחנות מצור, דייק, סוללה ודרכי אספקה קדומות, לצד מעלה אלעזר ועינות ענבה.",
+        "article": "https://runningandabitofhistory.wordpress.com/2024/01/01/%d7%a1%d7%95%d7%91%d7%91-%d7%9e%d7%a6%d7%93%d7%94/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
