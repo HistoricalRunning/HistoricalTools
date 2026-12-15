@@ -461,6 +461,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.806522,
+          32.195043
+        ]
+      },
+      "properties": {
+        "id": "021",
+        "name": "אפולוניה – ארסוף",
+        "name_en": "Apollonia (Arsuf)",
+        "itm": "",
+        "category": "עיר עתיקה",
+        "region": "השרון",
+        "summary": "שרידי העיר העתיקה אפולוניה על מצוק הכורכר בחוף הרצליה, ובהם המבצר הצלבני, חומות העיר, החפיר והמעגן הקדום. המאמר עוסק גם בכפר אל־חראם ובמערכה באזור ארסוף במלחמת העולם הראשונה.",
+        "article": "https://runningandabitofhistory.wordpress.com/2024/05/26/%d7%a9%d7%95%d7%98%d7%98%d7%95%d7%aa-%d7%95%d7%a0%d7%95%d7%a3-%d7%9b%d7%97%d7%95%d7%9c-%d7%91%d7%a1%d7%95%d7%91%d7%91-%d7%90%d7%a4%d7%95%d7%9c%d7%95%d7%a0%d7%99%d7%94-%d7%94%d7%99%d7%90-%d7%90%d7%a8/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
