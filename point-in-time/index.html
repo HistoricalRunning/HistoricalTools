@@ -27,7 +27,7 @@ baseLayers[initial].addTo(map);
 if(settings.allowLayerSwitch)L.control.layers({'OpenStreetMap':osm,'OpenTopoMap':topo}).addTo(map);
 map.on('baselayerchange',e=>{if(settings.rememberLayer)try{localStorage.setItem(prefKey,e.layer===topo?'topo':'osm')}catch(err){}});
 L.control.scale({imperial:false}).addTo(map);
-const res=await fetch('./points.geojson');if(!res.ok)throw Error('לא ניתן לטעון את מאגר הנקודות');const data=await res.json();
+const res=await fetch('./points.geojson?v='+Date.now(),{cache:'no-store'});if(!res.ok)throw Error('לא ניתן לטעון את מאגר הנקודות');const data=await res.json();
 const list=document.querySelector('#list'), search=document.querySelector('#search'), cat=document.querySelector('#category');
 const features=data.features.filter(f=>f.geometry?.type==='Point'&&Number.isFinite(f.geometry.coordinates[0])&&Number.isFinite(f.geometry.coordinates[1]));
 const layer=L.featureGroup().addTo(map);
