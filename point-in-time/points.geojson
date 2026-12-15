@@ -392,6 +392,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.038417,
+          32.670973
+        ]
+      },
+      "properties": {
+        "id": "018",
+        "name": "חורבת סומקה",
+        "name_en": "Khirbet Sumaka",
+        "itm": "",
+        "category": "יישוב קדום",
+        "region": "הכרמל",
+        "summary": "שרידי יישוב יהודי בכרמל מהתקופה הרומית והביזנטית, הכוללים בית כנסת קדום, בתי מגורים, בורות מים, גתות, בתי מלאכה ומערות קבורה.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/09/02/%d7%94%d7%9b%d7%a8%d7%9e%d7%9c-%d7%94%d7%94%d7%a8%d7%a8%d7%99-%d7%95%d7%97%d7%95%d7%a8%d7%91%d7%aa-%d7%a1%d7%95%d7%9e%d7%a7%d7%94-%d7%94%d7%99%d7%94%d7%95%d7%93%d7%99%d7%aa/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
