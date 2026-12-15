@@ -300,6 +300,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.441944,
+          31.699912
+        ]
+      },
+      "properties": {
+        "id": "014",
+        "name": "מעלות ראש עין פשחה",
+        "name_en": "Ras Feshkha Ascents",
+        "itm": "",
+        "category": "דרך קדומה",
+        "region": "מדבר יהודה",
+        "summary": "מעלות קדומים במצוק ההעתקים, ששימשו מעבר חלופי לדרך החוף המערבי של ים המלח בעת שמפלס המים חסם אותה. המסלול מקשר בין בקעת הורקניה, חורבת מזין ושרידי תחנת הדרכים הרומית בעינות צוקים.",
+        "article": "https://runningandabitofhistory.wordpress.com/2023/12/13/%d7%9e%d7%a2%d7%9c%d7%95%d7%aa-%d7%a8%d7%90%d7%a9-%d7%a2%d7%99%d7%9f-%d7%a4%d7%a9%d7%97%d7%94/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
