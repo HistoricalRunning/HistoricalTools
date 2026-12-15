@@ -645,6 +645,29 @@
         "status": "published",
         "elevation": 370
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.992691,
+          31.841752
+        ]
+      },
+      "properties": {
+        "id": "029",
+        "name": "אימואס – אמאוס ניקופוליס",
+        "name_en": "Imwas (Emmaus Nicopolis)",
+        "itm": "",
+        "category": "אתר ארכאולוגי",
+        "region": "עמק איילון",
+        "summary": "מרחב הכפר אימואס, המזוהה עם אמאוס הקדומה. אתר קרב החשמונאים, עיר רומית־ביזנטית ומרכז במסורת הנוצרית, ומקום המזוהה עם מגפת עמואס. הכפר נהרס ב־1967.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/16/imwas-emmaus/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
