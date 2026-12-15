@@ -323,6 +323,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.318226,
+          31.578978
+        ]
+      },
+      "properties": {
+        "id": "015",
+        "name": "מבדד סוזכים – חורבת אל קוסייר",
+        "name_en": "Souka Monastery (Khirbet el-Quseir)",
+        "itm": "",
+        "category": "מנזר",
+        "region": "מדבר יהודה",
+        "summary": "שרידי מבדד ביזנטי (לאורה) במפגש נחל תקוע ונחל עמוס, הכולל מערות התבודדות ששימשו את נזירי מדבר יהודה. לפי המאמר, המקום הוקם בשנת 538 לספירה.",
+        "article": "https://runningandabitofhistory.wordpress.com/2022/12/31/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99%d7%9d-%d7%91%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%9e%d7%a6%d7%95%d7%a7%d7%99-%d7%93%d7%a8%d7%92%d7%95%d7%aa/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
