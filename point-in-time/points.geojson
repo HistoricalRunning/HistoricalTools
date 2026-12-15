@@ -415,6 +415,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.845289,
+          32.127707
+        ]
+      },
+      "properties": {
+        "id": "019",
+        "name": "גבעת הגולגלות – חורבת א־סואלימיה",
+        "name_en": "Skull Hill (Khirbet es Sualimîyeh)",
+        "itm": "",
+        "category": "אתר ארכאולוגי",
+        "region": "השרון",
+        "summary": "אתר בגבעת חמרה בדרום רמת השרון, סמוך לנחל פרדסים, ובו תועדו שרידים מהתקופה הרומית המאוחרת ועד התקופה העות׳מאנית, ובהם בית מרחץ, שרידי יישוב, קבר שייח׳ סעד ובית קברות בדווי. המקום תועד גם בסקר ה־PEF.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/02/08/%d7%92%d7%91%d7%a2%d7%aa-%d7%94%d7%92%d7%95%d7%9c%d7%92%d7%9c%d7%95%d7%aa-%d7%95%d7%a0%d7%97%d7%9c-%d7%a4%d7%a8%d7%93%d7%a1%d7%99%d7%9d/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
