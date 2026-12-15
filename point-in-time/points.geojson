@@ -599,6 +599,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.023611,
+          31.841111
+        ]
+      },
+      "properties": {
+        "id": "027",
+        "name": "קסטלום ארנולדי – תל איילון",
+        "name_en": "Castellum Arnoldi (Tel Ayalon)",
+        "itm": "",
+        "category": "מבצר",
+        "region": "עמק איילון",
+        "summary": "שרידי מבצר צלבני שהוקם בשנת 1133 בידי פולק מאנז׳ו בראש תל איילון, ושלט על הדרך לירושלים דרך בית חורון. המבצר נהרס בשנת 1187 בידי צלאח א־דין. באתר נותרו חלקים מחומות המבצר ושרידי הכפר יאלו, שתועד בסקר ה־PEF.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/15/%d7%a7%d7%a1%d7%98%d7%9c%d7%95%d7%9d-%d7%90%d7%a8%d7%a0%d7%95%d7%9c%d7%93%d7%99-castellum-arnoldi/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
