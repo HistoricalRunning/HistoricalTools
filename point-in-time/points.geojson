@@ -691,6 +691,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1461396,
+          33.0483309
+        ]
+      },
+      "properties": {
+        "id": "031",
+        "name": "עמוד הומסים – עמוד חמסין",
+        "name_en": "Amud Humsim",
+        "itm": "",
+        "category": "אתר ארכאולוגי",
+        "region": "הגליל המערבי",
+        "summary": "שרידי עמוד אבן בגבעת חמודות, מדרום לשלומי, שתועד במאה ה־19 בידי ויליאם תומסון. התנשא לפי תיאורו לגובה כ־12 מטרים; כיום נותרו הבסיס וחלקי חוליות. מועד הקמתו וייעודו אינם ידועים בוודאות.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/22/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%a2%d7%9e%d7%95%d7%93-%d7%94%d7%95%d7%9e%d7%a1%d7%99%d7%9d-amud-humsim/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null
+      }
     }
   ]
 }
