@@ -714,6 +714,29 @@
         "status": "published",
         "elevation": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8616,
+          32.06411
+        ]
+      },
+      "properties": {
+        "id": "032",
+        "name": "מצבת בריאן טמפלר ברטון",
+        "name_en": "Brian Templar Barton Memorial",
+        "itm": "",
+        "category": "אתר הנצחה",
+        "region": "בקעת אונו",
+        "summary": "שחזור אבן הזיכרון לחייל הפרשים האוסטרלי בריאן טמפלר ברטון שנפל ב־3 בדצמבר 1917. המצבה המקורית התגלתה בראשית שנות השבעים ונעלמה לימים; השחזור מוצב ליד דרך לוי אשכול בקריית אונו.",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9802",
+        "gpx": null,
+        "status": "draft",
+        "elevation": null
+      }
     }
   ]
 }
