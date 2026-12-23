@@ -33,7 +33,38 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/166-TmUflzXw6j-track-1.gpx",
+          "source": "https://mapeak.com/share/TmUflzXw6j",
+          "label": "מסלול מהחניה של הסנט גורג · 2.61 ק״מ",
+          "distance_km": 2.61,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 162,
+          "nearby_points": []
+        },
+        {
+          "url": "gpx/166-TmUflzXw6j-track-2.gpx",
+          "source": "https://mapeak.com/share/TmUflzXw6j",
+          "label": "מסלול מהמנזר הביזנטי · 11.21 ק״מ",
+          "distance_km": 11.21,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 487,
+          "nearby_points": []
+        },
+        {
+          "url": "gpx/166-TmUflzXw6j-track-3.gpx",
+          "source": "https://mapeak.com/share/TmUflzXw6j",
+          "label": "מסלול ממרפסת ים המלח · 13.07 ק״מ",
+          "distance_km": 13.07,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 652,
+          "nearby_points": []
+        }
+      ]
     },
     "174": {
       "point_ids": [],
@@ -54,6 +85,7 @@
           "label": "תוואי 17.2 ק״מ",
           "distance_km": 17.2,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 367,
           "nearby_points": []
         }
@@ -71,7 +103,18 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/218-X3XIELUcaM.gpx",
+          "source": "https://mapeak.com/share/X3XIELUcaM",
+          "label": "אורבנית היסטורית בירושלים 12 · 12.05 ק״מ",
+          "distance_km": 12.05,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 1060,
+          "nearby_points": []
+        }
+      ]
     },
     "224": {
       "point_ids": [
@@ -98,6 +141,7 @@
           "label": "תוואי 19.69 ק״מ",
           "distance_km": 19.69,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 721,
           "nearby_points": [
             {
@@ -127,6 +171,7 @@
           "label": "תוואי 17.33 ק״מ",
           "distance_km": 17.33,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 846,
           "nearby_points": []
         }
@@ -183,6 +228,7 @@
           "label": "תוואי 15.17 ק״מ",
           "distance_km": 15.17,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 6612,
           "nearby_points": []
         }
@@ -221,6 +267,7 @@
           "label": "תוואי 14.81 ק״מ",
           "distance_km": 14.81,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 444,
           "nearby_points": []
         }
@@ -322,6 +369,7 @@
           "label": "תוואי 25.06 ק״מ",
           "distance_km": 25.06,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 1073,
           "nearby_points": [
             {
@@ -336,6 +384,7 @@
           "label": "תוואי 24.11 ק״מ",
           "distance_km": 24.11,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 967,
           "nearby_points": [
             {
@@ -350,6 +399,7 @@
           "label": "תוואי 24.14 ק״מ",
           "distance_km": 24.14,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 965,
           "nearby_points": [
             {
@@ -376,6 +426,7 @@
           "label": "תוואי 16.5 ק״מ",
           "distance_km": 16.5,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 526,
           "nearby_points": [
             {
@@ -402,6 +453,7 @@
           "label": "תוואי 20.78 ק״מ",
           "distance_km": 20.78,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 670,
           "nearby_points": [
             {
@@ -519,6 +571,7 @@
           "label": "תוואי 18.74 ק״מ",
           "distance_km": 18.74,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 626,
           "nearby_points": []
         }
@@ -555,6 +608,7 @@
           "label": "תוואי 18.23 ק״מ",
           "distance_km": 18.23,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 689,
           "nearby_points": [
             {
@@ -682,6 +736,7 @@
           "label": "תוואי 14.72 ק״מ",
           "distance_km": 14.72,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 585,
           "nearby_points": [
             {
@@ -708,6 +763,7 @@
           "label": "תוואי 11.57 ק״מ (אפשרות 1 במפה משותפת)",
           "distance_km": 11.57,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 323,
           "nearby_points": []
         },
@@ -717,6 +773,7 @@
           "label": "תוואי 12.87 ק״מ (אפשרות 2 במפה משותפת)",
           "distance_km": 12.87,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 424,
           "nearby_points": [
             {
@@ -743,6 +800,7 @@
           "label": "תוואי 14.07 ק״מ (אפשרות 2 במפה משותפת)",
           "distance_km": 14.07,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 499,
           "nearby_points": [
             {
@@ -798,6 +856,7 @@
           "label": "תוואי 10.66 ק״מ",
           "distance_km": 10.66,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 392,
           "nearby_points": []
         }
@@ -828,6 +887,7 @@
           "label": "תוואי 14.75 ק״מ",
           "distance_km": 14.75,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 669,
           "nearby_points": [
             {
@@ -857,13 +917,20 @@
           "label": "תוואי 21.48 ק״מ",
           "distance_km": 21.48,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 648,
           "nearby_points": []
         }
       ]
     },
     "5260": {
-      "point_ids": [],
+      "point_ids": [
+        {
+          "id": "005",
+          "role": "nearby_site",
+          "distance_m": 2
+        }
+      ],
       "locations": [
         {
           "lat": 32.059157,
@@ -874,7 +941,48 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/5260-QifJi5FTK2-track-1.gpx",
+          "source": "https://mapeak.com/share/QifJi5FTK2",
+          "label": "מסלול צפוני · 12.8 ק״מ",
+          "distance_km": 12.8,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 211,
+          "nearby_points": [
+            {
+              "id": "005",
+              "distance_m": 2
+            }
+          ]
+        },
+        {
+          "url": "gpx/5260-QifJi5FTK2-track-2.gpx",
+          "source": "https://mapeak.com/share/QifJi5FTK2",
+          "label": "שמורת שילה עילי וסדקי פדואל · 12.35 ק״מ",
+          "distance_km": 12.35,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 10766,
+          "nearby_points": []
+        },
+        {
+          "url": "gpx/5260-QifJi5FTK2-track-3.gpx",
+          "source": "https://mapeak.com/share/QifJi5FTK2",
+          "label": "נחל שילה העליון מצודת צרידה ודיר דיקלה · 17.05 ק״מ",
+          "distance_km": 17.05,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 10466,
+          "nearby_points": [
+            {
+              "id": "005",
+              "distance_m": 4
+            }
+          ]
+        }
+      ]
     },
     "5353": {
       "point_ids": [
@@ -901,6 +1009,7 @@
           "label": "תוואי 12.67 ק״מ",
           "distance_km": 12.67,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 459,
           "nearby_points": [
             {
@@ -915,6 +1024,7 @@
           "label": "תוואי 13.64 ק״מ",
           "distance_km": 13.64,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 427,
           "nearby_points": [
             {
@@ -929,6 +1039,7 @@
           "label": "תוואי 12.5 ק״מ",
           "distance_km": 12.5,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 411,
           "nearby_points": [
             {
@@ -943,6 +1054,7 @@
           "label": "תוואי 16.24 ק״מ",
           "distance_km": 16.24,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 665,
           "nearby_points": [
             {
@@ -957,6 +1069,7 @@
           "label": "תוואי 14.42 ק״מ",
           "distance_km": 14.42,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 576,
           "nearby_points": [
             {
@@ -971,6 +1084,7 @@
           "label": "תוואי 16.54 ק״מ",
           "distance_km": 16.54,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 686,
           "nearby_points": [
             {
@@ -985,6 +1099,7 @@
           "label": "תוואי 12.3 ק״מ",
           "distance_km": 12.3,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 465,
           "nearby_points": [
             {
@@ -1069,7 +1184,18 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/7728-vUyrVzueTK.gpx",
+          "source": "https://mapeak.com/share/vUyrVzueTK",
+          "label": "גשרון ושלמה 22 · 21.61 ק״מ",
+          "distance_km": 21.61,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 1156,
+          "nearby_points": []
+        }
+      ]
     },
     "8080": {
       "point_ids": [
@@ -1107,6 +1233,7 @@
           "label": "תוואי 26.23 ק״מ",
           "distance_km": 26.23,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 1042,
           "nearby_points": [
             {
@@ -1138,6 +1265,7 @@
           "label": "תוואי 11.67 ק״מ",
           "distance_km": 11.67,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 4690,
           "nearby_points": [
             {
@@ -1170,7 +1298,8 @@
       "point_ids": [
         {
           "id": "018",
-          "role": "associated_site"
+          "role": "associated_site",
+          "distance_m": 21
         }
       ],
       "locations": [
@@ -1183,7 +1312,23 @@
           "precision": "published link"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/9136-efUZpiHDtY.gpx",
+          "source": "https://mapeak.com/share/efUZpiHDtY",
+          "label": "מסלול סומקה · 17.72 ק״מ",
+          "distance_km": 17.72,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 941,
+          "nearby_points": [
+            {
+              "id": "018",
+              "distance_m": 21
+            }
+          ]
+        }
+      ]
     },
     "9479": {
       "point_ids": [
@@ -1331,6 +1476,7 @@
           "label": "תוואי 16.44 ק״מ",
           "distance_km": 16.44,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 626,
           "nearby_points": [
             {
@@ -1385,11 +1531,28 @@
       "point_ids": [
         {
           "id": "016",
-          "role": "associated_site"
+          "role": "associated_site",
+          "distance_m": 26
         }
       ],
       "locations": [],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/9838-5oeP6FstcY-track-1.gpx",
+          "source": "https://mapeak.com/share/5oeP6FstcY",
+          "label": "ירושלים של השומרון · 10.74 ק״מ",
+          "distance_km": 10.74,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 2631,
+          "nearby_points": [
+            {
+              "id": "016",
+              "distance_m": 26
+            }
+          ]
+        }
+      ]
     },
     "9848": {
       "point_ids": [
@@ -1415,11 +1578,43 @@
       "point_ids": [
         {
           "id": "023",
-          "role": "associated_site"
+          "role": "associated_site",
+          "distance_m": 182
         }
       ],
       "locations": [],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/9839-uT0WEpcM8o-track-1.gpx",
+          "source": "https://mapeak.com/share/uT0WEpcM8o",
+          "label": "תומולכון והלס · 25.67 ק״מ",
+          "distance_km": 25.67,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 627,
+          "nearby_points": [
+            {
+              "id": "023",
+              "distance_m": 182
+            }
+          ]
+        },
+        {
+          "url": "gpx/9839-uT0WEpcM8o-track-2.gpx",
+          "source": "https://mapeak.com/share/uT0WEpcM8o",
+          "label": "תומולכון מרתמים 31 · 32.1 ק״מ",
+          "distance_km": 32.1,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 455,
+          "nearby_points": [
+            {
+              "id": "023",
+              "distance_m": 182
+            }
+          ]
+        }
+      ]
     },
     "9842": {
       "point_ids": [
@@ -1561,6 +1756,7 @@
           "label": "תוואי 17.91 ק״מ",
           "distance_km": 17.91,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 548,
           "nearby_points": []
         }
@@ -1576,6 +1772,7 @@
           "label": "תוואי 8.36 ק״מ",
           "distance_km": 8.36,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 548,
           "nearby_points": []
         }
@@ -1591,6 +1788,7 @@
           "label": "תוואי 13.48 ק״מ",
           "distance_km": 13.48,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 566,
           "nearby_points": []
         }
@@ -1606,6 +1804,7 @@
           "label": "תוואי 10.67 ק״מ",
           "distance_km": 10.67,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 416,
           "nearby_points": []
         }
@@ -1621,6 +1820,7 @@
           "label": "תוואי 12.67 ק״מ",
           "distance_km": 12.67,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 445,
           "nearby_points": []
         }
@@ -1636,6 +1836,7 @@
           "label": "תוואי 8.64 ק״מ",
           "distance_km": 8.64,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 5131,
           "nearby_points": []
         }
@@ -1651,6 +1852,7 @@
           "label": "תוואי 12.23 ק״מ",
           "distance_km": 12.23,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 1740,
           "nearby_points": []
         }
@@ -1666,6 +1868,7 @@
           "label": "תוואי 28.14 ק״מ",
           "distance_km": 28.14,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 923,
           "nearby_points": []
         }
@@ -1681,6 +1884,7 @@
           "label": "תוואי 16.03 ק״מ",
           "distance_km": 16.03,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 517,
           "nearby_points": []
         }
@@ -1696,6 +1900,7 @@
           "label": "תוואי 22.55 ק״מ",
           "distance_km": 22.55,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 10094,
           "nearby_points": []
         }
@@ -1711,6 +1916,7 @@
           "label": "תוואי 13.63 ק״מ",
           "distance_km": 13.63,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 458,
           "nearby_points": []
         }
@@ -1726,6 +1932,7 @@
           "label": "תוואי 29.34 ק״מ",
           "distance_km": 29.34,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 1110,
           "nearby_points": []
         }
@@ -1741,6 +1948,7 @@
           "label": "תוואי 24.84 ק״מ",
           "distance_km": 24.84,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 638,
           "nearby_points": []
         }
@@ -1756,6 +1964,7 @@
           "label": "תוואי 30.04 ק״מ",
           "distance_km": 30.04,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 902,
           "nearby_points": []
         }
@@ -1771,7 +1980,82 @@
           "label": "תוואי 21.3 ק״מ",
           "distance_km": 21.3,
           "track_kind": "provider_shared_geometry",
+          "provider": "Israel Hiking Map",
           "point_count": 12626,
+          "nearby_points": []
+        }
+      ]
+    },
+    "9182": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/9182-cVyXU19kmY.gpx",
+          "source": "https://mapeak.com/share/cVyXU19kmY",
+          "label": "סובב בית ג'מאל ונחל ירמות · 10.99 ק״מ",
+          "distance_km": 10.99,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 1104,
+          "nearby_points": []
+        }
+      ]
+    },
+    "9119": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/9119-TeVL4riVkN-track-1.gpx",
+          "source": "https://mapeak.com/share/TeVL4riVkN",
+          "label": "מהגשר למנזר 20 · 18.87 ק״מ",
+          "distance_km": 18.87,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 854,
+          "nearby_points": []
+        },
+        {
+          "url": "gpx/9119-TeVL4riVkN-track-2.gpx",
+          "source": "https://mapeak.com/share/TeVL4riVkN",
+          "label": "Pano Panagia - Kykkos monastery · 30.32 ק״מ",
+          "distance_km": 30.32,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 4022,
+          "nearby_points": []
+        }
+      ]
+    },
+    "4610": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/4610-Njh6w4WA8z-track-2.gpx",
+          "source": "https://mapeak.com/share/Njh6w4WA8z",
+          "label": "מסלול ריצה - אמות המים לקיסריה · 20.23 ק״מ",
+          "distance_km": 20.23,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 451,
+          "nearby_points": []
+        }
+      ]
+    },
+    "395": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/395-RDRLcLBYiZ.gpx",
+          "source": "https://mapeak.com/share/RDRLcLBYiZ",
+          "label": "סובב מרסבא 12 · 12.07 ק״מ",
+          "distance_km": 12.07,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 626,
           "nearby_points": []
         }
       ]
