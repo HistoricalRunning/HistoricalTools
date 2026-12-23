@@ -39,7 +39,7 @@
 <aside class="map-column"><div class="map-shell"><div class="map-head"><strong>מפה · תוצאות החיפוש</strong><button class="mini" id="fit">התאם תצוגה</button></div><div id="map" aria-label="מפת מיקומים"></div><div class="map-footer"><span class="legend"><i class="dot"></i> אתר מתועד</span><span class="legend"><i class="dot nav"></i> מיקום מקישור</span><div>סיכות אינן תוואי המסלול. נקודות ניווט מוצגות כפי שקושרו בפוסט, ולא בהכרח כנקודת ההתחלה.</div></div></div></aside>
 </div>
 </main>
-<footer><div class="wrap"><span id="updated"></span> · <a href="https://runningandabitofhistory.wordpress.com/">ריצה וקצת היסטוריה</a> · <a href="../point-in-time/">המאגר הגיאוגרפי</a></div></footer>
+<footer><div class="wrap"><span id="updated"></span> · <a href="https://runningandabitofhistory.wordpress.com/">ריצה וקצת היסטוריה</a> · <a href="../point-in-time/">המאגר הגיאוגרפי</a> · <a href="../point-in-time/admin.html?tab=routes">ניהול מסלולים</a></div></footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
 'use strict';
@@ -79,22 +79,23 @@ function buildPosts(catalog,registry,points){
    const regions=[...new Set([...cat.filter(c=>c.parent===786886669).map(c=>c.name),...pins.map(pin=>regionAlias(pin.region)).filter(Boolean)])];
    const periods=cat.filter(c=>c.parent===768297368).map(c=>c.name);
    const gpx=[...(rec.gpx||[]),...pins.flatMap(pin=>{const g=features.get(String(pin.pointId))?.properties?.gpx;return g&&typeof g==='string'?[{url:g}]:[]})].filter(v=>v.url&&safeURL(v.url));
-   const terms=normalized([p.title,p.excerpt,...p.types,...regions,...periods,...pins.map(x=>x.name),...cat.map(c=>c.name)].join(' '));return {...p,pins,regions,periods,gpx,terms}});
+   const terms=normalized([p.title,p.excerpt,...p.types,...regions,...periods,...pins.map(x=>x.name),...cat.map(c=>c.name)].join(' '));return {...p,pins,regions,periods,gpx,preferred_gpx_url:rec.preferred_gpx_url||p.preferred_gpx_url||null,terms}});
 }
 function sourceKey(url){try{const u=new URL(url);const host=u.hostname.toLowerCase().replace(/^www\./,'');const path=u.pathname.replace(/\/$/,'');if(host==='connect.garmin.com'){const m=path.match(/\/(course|activity)\/(\d+)/);if(m)return host+'/'+m[1]+'/'+m[2]}if(host==='israelhiking.osm.org.il'||host==='mapeak.com'){const m=path.match(/\/share\/([^/]+)/);if(m)return host+'/share/'+m[1]}if(host==='hashamba.co.il'){const m=path.match(/\/s\/t\/([^/]+)/);if(m)return host+'/s/t/'+m[1]}return host+path}catch{return null}}
 const archiveStatusText={standalone:'ללא פוסט',linked:'מקושר לפוסט',related:'פוסט קשור – לא אומת תוואי זהה'};
 function buildArchive(data,publicPosts){
  const byId=new Map(publicPosts.filter(p=>!p.types.includes('נקודה בזמן')).map(p=>[String(p.id),p]));
- return (data.routes||[]).filter(r=>r.id&&r.title&&Array.isArray(r.routeLinks)&&r.routeLinks.length).map(r=>{
+ return (data.routes||[]).filter(r=>r.id&&r.title&&((r.routeLinks||[]).length||(r.gpx||[]).length)).map(r=>{
   const related=(r.post_ids||[]).map(i=>byId.get(String(i))).filter(Boolean),status=related.length?r.status:'standalone';
-  const keys=new Set(r.routeLinks.map(l=>sourceKey(l.url)).filter(Boolean));
+  const keys=new Set((r.routeLinks||[]).map(l=>sourceKey(l.url)).filter(Boolean));
   const geometry=status==='linked'?related.flatMap(p=>p.gpx.filter(g=>keys.has(sourceKey(g.source)))):[];
-  const gpx=[...new Map(geometry.map(g=>[g.url,g])).values()];
-  const regions=[...new Set([...(r.regions||[]),...(status==='linked'?related.flatMap(p=>p.regions):[])])];
+  const gpx=[...new Map([...geometry,...(r.gpx||[])].filter(g=>g.url&&safeURL(g.url)).map(g=>[g.url,g])).values()];
+  const pins=(r.locations||[]).filter(p=>Number.isFinite(p.lat)&&Math.abs(p.lat)<=90&&Number.isFinite(p.lon)&&Math.abs(p.lon)<=180).map(p=>({...p,name:p.name||p.label,role:p.role||'navigation',label:p.label||'נקודת ניווט'}));
+  const regions=[...new Set([...(r.regions||[]),...pins.map(p=>regionAlias(p.region)).filter(Boolean),...(status==='linked'?related.flatMap(p=>p.regions):[])])];
   const distances=(r.distances_km||[]).filter(x=>Number.isFinite(x)&&x>0);
-  const links=r.routeLinks.filter(l=>safeURL(l.url));
-  return {...r,status,related,types:['מסלול ריצה'],regions,periods:[],pins:[],gpx,routeLinks:links,distances_km:distances,url:null,date:'',excerpt:'',archive:true,terms:normalized([r.title,...regions,...links.map(l=>l.platform),...related.map(p=>p.title)].join(' '))};
- }).filter(r=>r.routeLinks.length);
+  const links=(r.routeLinks||[]).filter(l=>safeURL(l.url));
+  return {...r,status,related,types:['מסלול ריצה'],regions,periods:[],pins,gpx,routeLinks:links,distances_km:distances,url:null,date:'',excerpt:'',archive:true,terms:normalized([r.title,...regions,...links.map(l=>l.platform),...pins.map(p=>p.name),...related.map(p=>p.title)].join(' '))};
+ }).filter(r=>r.routeLinks.length||r.gpx.length);
 }
 function updateCollections(){
  $('postsCount').textContent='('+generalPosts.length+')';
@@ -107,7 +108,7 @@ function updateCollections(){
  $('relationField').classList.toggle('hide',!isArchive);
  $('distanceLabel').textContent=isArchive?'מרחק מתועד (GPX או נתון ארכיון)':'אורך תוואי GPX';
  $('sort').options[0].hidden=isArchive;$('sort').options[1].hidden=isArchive;
- $('mapView').disabled=isArchive&&!archivePosts.some(p=>p.gpx.length);
+ $('mapView').disabled=isArchive&&!archivePosts.some(p=>p.gpx.length||p.pins.length);
 }
 function activeCollection(values,reconfigure=true){
  posts=mode==='routes'?archivePosts:generalPosts;updateCollections();
@@ -156,21 +157,26 @@ function render(fit){const q=normalized($('q').value).trim().split(/\s+/).filter
 }
 function renderCards(){const c=$('cards');c.replaceChildren();if(!filtered.length){const e=create('div','לא נמצאו תוצאות. נסו להסיר מסננים או לשנות את מילות החיפוש.','empty');c.append(e)}else for(const p of filtered.slice((page-1)*perPage,page*perPage))c.append(card(p));
  const pages=$('pagination');pages.replaceChildren();if(filtered.length>perPage){const prev=create('button','הקודם');prev.disabled=page<=1;prev.onclick=()=>{page--;renderCards();$('cards').scrollIntoView({block:'start'})};const next=create('button','הבא');next.disabled=page>=Math.ceil(filtered.length/perPage);next.onclick=()=>{page++;renderCards();$('cards').scrollIntoView({block:'start'})};pages.append(prev,create('span',page+' / '+Math.ceil(filtered.length/perPage)),next)}}
+function preferredFirst(list,url){return [...list].sort((a,b)=>Number(b.url===url)-Number(a.url===url))}
+function routeLinkLabel(r,p){return (r.url===p.preferred_route_url?'מועדף · ':'')+(r.platform||'מסלול')}
+function gpxLinkLabel(g,p){return (g.url===p.preferred_gpx_url?'מועדף · ':'')+(g.label?'GPX · '+g.label:'הורדת GPX')}
 function archiveCard(p){
  const el=create('article',null,'article');el.id='post-'+p.id;const chips=create('div',null,'chips');chips.append(create('span',archiveStatusText[p.status]||'מסלול','chip '+(p.status==='linked'?'linked':'archive')));for(const r of p.regions.slice(0,3))chips.append(create('span',r,'chip region'));el.append(chips,create('h2',p.title));
  const ds=p.distances_km;if(ds.length)el.append(create('p','מרחקים בתיעוד המקורי: '+ds.join(' / ')+' ק״מ (לא מדידת GPX)'));
  const acts=create('div',null,'actions');
- for(const r of p.routeLinks){const u=safeURL(r.url);if(u)acts.append(href(r.platform,u))}
- for(const g of p.gpx.filter(matchesTrack)){const u=safeURL(g.url);if(!u)continue;acts.append(href(g.label?'GPX · '+g.label:'הורדת GPX',u));const b=create('button','תוואי במפה');b.onclick=()=>showGPX(g,p);acts.append(b)}
- if(p.related.length){const rel=create('div',null,'archive-related');rel.append(create('strong',p.status==='linked'?'פוסט עם קישור מסלול זהה':'פוסט שהוזכר בתיעוד (התוואי לא אומת)'));for(const r of p.related)rel.append(href(r.title,r.url));el.append(acts,rel)}else el.append(acts);
+ if(p.pins.length){const b=create('button','הצג במפה');b.onclick=()=>focusPost(p);acts.append(b)}
+ for(const r of preferredFirst(p.routeLinks,p.preferred_route_url)){const u=safeURL(r.url);if(u)acts.append(href(routeLinkLabel(r,p),u,r.url===p.preferred_route_url?'read':''))}
+ for(const g of preferredFirst(p.gpx.filter(matchesTrack),p.preferred_gpx_url)){const u=safeURL(g.url);if(!u)continue;acts.append(href(gpxLinkLabel(g,p),u,g.url===p.preferred_gpx_url?'read':''));const b=create('button','תוואי במפה');b.onclick=()=>showGPX(g,p);acts.append(b)}
+ if(p.related.length){const rel=create('div',null,'archive-related');rel.append(create('strong',p.status==='linked'?'פוסט עם קישור מסלול זהה':'פוסט קשור (התוואי לא אומת)'));for(const r of p.related)rel.append(href(r.title,r.url));el.append(acts,rel)}else el.append(acts);
+ if(p.pins.length){const d=create('details',null,'details'),ls=create('ul',null,'places');d.append(create('summary','מיקומי מסלול ('+p.pins.length+')'));for(const pin of p.pins){const li=create('li');li.append(create('strong',pin.name||pin.label),create('div',pin.region||pin.label),create('span',pin.lat.toFixed(6)+', '+pin.lon.toFixed(6),'coord'),href('Google Maps','https://www.google.com/maps?q='+pin.lat+','+pin.lon),href('Waze','https://waze.com/ul?ll='+pin.lat+','+pin.lon+'&navigate=yes'));ls.append(li)}d.append(ls);el.append(d)}
  return el;
 }
 function card(p){if(p.archive)return archiveCard(p);const el=create('article',null,'article');el.id='post-'+p.id;const chips=create('div',null,'chips');for(const t of p.types)chips.append(create('span',t,'chip'));for(const r of p.regions.slice(0,3))chips.append(create('span',r,'chip region'));if(p.date)chips.append(create('span',p.date,'chip date'));const h=create('h2');h.append(href(p.title,p.url));el.append(chips,h);if(p.excerpt)el.append(create('p',p.excerpt+(p.excerpt.length===240?'…':'')));
  if(p.periods.length)el.append(create('p',p.periods.join(' · ')));const acts=create('div',null,'actions');acts.append(href('לקריאת הפוסט',p.url,'read'));
  if(p.pins.length){const b=create('button','הצג במפה');b.onclick=()=>focusPost(p);acts.append(b)}
- for(const r of p.routeLinks.slice(0,2)){const u=safeURL(r.url);if(u)acts.append(href(r.platform==='GPX'?'GPX':r.platform,u))}
- if(p.gpx.length){for(const g of p.gpx.filter(matchesTrack)){const u=safeURL(g.url);if(!u)continue;acts.append(href(g.label?'GPX · '+g.label:'הורדת GPX',u));const b=create('button',g.label?'הצגת '+g.label:'תוואי במפה');b.onclick=()=>showGPX(g,p);acts.append(b)}}
- el.append(acts);if(p.pins.length||p.routeLinks.length>2){const d=create('details',null,'details');d.append(create('summary',p.pins.length?'מיקומים וקישורים ('+p.pins.length+')':'קישורים נוספים'));const ls=create('ul',null,'places');for(const pin of p.pins){const li=create('li');li.append(create('strong',pin.name||pin.label),create('div',pin.label+(pin.region?' · '+pin.region:'')+(Number.isFinite(pin.distance_m)?' · '+pin.distance_m+' מ׳ מהתוואי':'')),create('span',pin.lat.toFixed(6)+', '+pin.lon.toFixed(6),'coord'));li.append(href('Google Maps','https://www.google.com/maps?q='+pin.lat+','+pin.lon),href('Waze','https://waze.com/ul?ll='+pin.lat+','+pin.lon+'&navigate=yes'));if(pin.source&&safeURL(pin.source))li.append(href('מקור',safeURL(pin.source)));if(pin.precision==='geohash centroid')li.append(create('div','מרכז תא geohash מקישור ניווט'));ls.append(li)}for(const r of p.routeLinks.slice(2)){if(safeURL(r.url)){const li=create('li');li.append(href(r.platform,r.url));ls.append(li)}}d.append(ls);el.append(d)}
+ const ordered=preferredFirst(p.routeLinks,p.preferred_route_url);for(const r of ordered.slice(0,2)){const u=safeURL(r.url);if(u)acts.append(href(routeLinkLabel(r,p),u,r.url===p.preferred_route_url?'read':''))}
+ if(p.gpx.length){for(const g of preferredFirst(p.gpx.filter(matchesTrack),p.preferred_gpx_url)){const u=safeURL(g.url);if(!u)continue;acts.append(href(gpxLinkLabel(g,p),u,g.url===p.preferred_gpx_url?'read':''));const b=create('button',g.label?'הצגת '+g.label:'תוואי במפה');b.onclick=()=>showGPX(g,p);acts.append(b)}}
+ el.append(acts);if(p.pins.length||p.routeLinks.length>2){const d=create('details',null,'details');d.append(create('summary',p.pins.length?'מיקומים וקישורים ('+p.pins.length+')':'קישורים נוספים'));const ls=create('ul',null,'places');for(const pin of p.pins){const li=create('li');li.append(create('strong',pin.name||pin.label),create('div',pin.label+(pin.region?' · '+pin.region:'')+(Number.isFinite(pin.distance_m)?' · '+pin.distance_m+' מ׳ מהתוואי':'')),create('span',pin.lat.toFixed(6)+', '+pin.lon.toFixed(6),'coord'));li.append(href('Google Maps','https://www.google.com/maps?q='+pin.lat+','+pin.lon),href('Waze','https://waze.com/ul?ll='+pin.lat+','+pin.lon+'&navigate=yes'));if(pin.source&&safeURL(pin.source))li.append(href('מקור',safeURL(pin.source)));if(pin.precision==='geohash centroid')li.append(create('div','מרכז תא geohash מקישור ניווט'));ls.append(li)}for(const r of ordered.slice(2)){if(safeURL(r.url)){const li=create('li');li.append(href(routeLinkLabel(r,p),r.url));ls.append(li)}}d.append(ls);el.append(d)}
  return el}
 function renderMap(fit){if(!map)return;markers.clearLayers();trackLayer.clearLayers();renderedMarkers=[];for(const p of filtered)for(const pin of p.pins){const nav=['navigation','linked_site'].includes(pin.role);const m=L.circleMarker([pin.lat,pin.lon],{radius:7,color:'#ffffff',weight:1.5,fillOpacity:.95,fillColor:nav?'#b98940':'#375e49'});const pop=create('div');pop.append(create('strong',pin.name||p.title),create('div',p.title),create('div',pin.region||pin.label));if(p.url)pop.append(href('לקריאת הפוסט',p.url));const b=create('button','הצג ברשימה','mini');b.onclick=()=>jump(p);pop.append(create('br'),b);m.bindPopup(pop);m.addTo(markers);m.postId=p.id;renderedMarkers.push(m)}if(fit)fitMap()}
 function jump(p){const i=filtered.findIndex(x=>x.id===p.id);if(i<0)return;page=Math.floor(i/perPage)+1;renderCards();const el=$('post-'+p.id);if(el){el.classList.add('highlight');el.scrollIntoView({behavior:'smooth',block:'center'})}}
