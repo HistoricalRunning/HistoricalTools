@@ -41,3 +41,13 @@ Route tab:
 - All edits are public metadata, not modifications to WordPress post body content. A new standalone record can later be connected to an existing public WordPress post; same-source relationships require a matching canonical route link, otherwise select the related-post status.
 
 Use the Point-in-Time tab for the separate curated point map. Its legacy GPX field is retained in stored data if present, but is not exposed as a point editor field.
+
+
+### חילוץ נקודות התחלה וניהול מפה
+
+- בלשונית המסלולים, לחצו על **חלץ נקודת התחלה מהמסלול**. תחילה ייבדק המקור המועדף, ואז מקורות חלופיים: קובץ GPX במאגר, Israel Hiking, Mapeak, ולפי זמינות גם Garmin. מקור שאינו מספק תוואי לקריאה ישירה (למשל חסימת CORS או דרישת כניסה) לא יוצר קואורדינטות משוערות.
+- כל תוואי בקובץ או בשיתוף מרובה מסלולים יוצג בנפרד עם נקודת ההתחלה האמיתית, לא נקודת עניין או מרכז מפה. אפשר להציג תוואי ולאשר את ההתחלה הרצויה. נקודות קיימות אינן מוחלפות, ואין כפילות בקואורדינטות זהות.
+- **חילוץ מקובץ GPX בלבד** קורא קובץ מקומי ומאפשר לשמור נקודת התחלה בלי להעלות את התוואי. העלאת GPX רגילה מאפשרת גם בחירת ההתחלה.
+- המסנן **מסלולים ללא נקודת התחלה** כולל סריקה של 10 רשומות בכל סבב. רק תוואי יחיד נבחר כתוצאה אוטומטית; המשתמש מסמן את המיקומים לאישור. שיתופים עם מספר תוואים עוברים לבחירה ידנית. אין פרסום אוטומטי.
+- ניתן להגדיל את המפה כמעט למסך מלא, לצאת באמצעות Escape ולהתמקד במיקומים שנשמרו. גודל המפה מחושב לאחר הצגת הטופס או הלשונית.
+- מפתח GitHub לעולם אינו נשלח לספקי המסלולים; הקריאות לתוואים ציבוריים נשלחות ללא credentials וללא פרוקסי חיצוני. פרסום הנתונים מתבצע רק לאחר אישור נפרד.
