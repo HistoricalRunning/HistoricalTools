@@ -1,0 +1,5211 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-23",
+ "categories": [
+  {
+   "id": 786886669,
+   "name": "איזורים גיאוגרפיים",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/"
+  },
+  {
+   "id": 304001430,
+   "name": "אתרים ארכיאולוגיים",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%aa%d7%a8%d7%99%d7%9d-%d7%90%d7%a8%d7%9b%d7%99%d7%90%d7%95%d7%9c%d7%95%d7%92%d7%99%d7%99%d7%9d/"
+  },
+  {
+   "id": 496106126,
+   "name": "ביזאנטי",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%91%d7%99%d7%96%d7%90%d7%a0%d7%98%d7%99/"
+  },
+  {
+   "id": 8602639,
+   "name": "דרום",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%93%d7%a8%d7%95%d7%9d/"
+  },
+  {
+   "id": 84613187,
+   "name": "יהודאי",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%99%d7%94%d7%95%d7%93%d7%90%d7%99/"
+  },
+  {
+   "id": 25076952,
+   "name": "יהודה",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%99%d7%94%d7%95%d7%93%d7%94/"
+  },
+  {
+   "id": 786886720,
+   "name": "ירושלים ופרוזדור ירושלים",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d-%d7%95%d7%a4%d7%a8%d7%95%d7%96%d7%93%d7%95%d7%a8-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d/"
+  },
+  {
+   "id": 35176,
+   "name": "ישראלי",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%99%d7%a9%d7%a8%d7%90%d7%9c%d7%99/"
+  },
+  {
+   "id": 786657936,
+   "name": "מבט לעבר",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%91%d7%98-%d7%9c%d7%a2%d7%91%d7%a8/"
+  },
+  {
+   "id": 149273126,
+   "name": "מישור החוף הדרומי",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%9e%d7%99%d7%a9%d7%95%d7%a8-%d7%94%d7%97%d7%95%d7%a3-%d7%94%d7%93%d7%a8%d7%95%d7%9e%d7%99/"
+  },
+  {
+   "id": 786886756,
+   "name": "מישור החוף המרכזי, תל אביב וגוש דן",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%9e%d7%99%d7%a9%d7%95%d7%a8-%d7%94%d7%97%d7%95%d7%a3-%d7%94%d7%9e%d7%a8%d7%9b%d7%96%d7%99-%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%95%d7%92%d7%95%d7%a9-%d7%93%d7%9f/"
+  },
+  {
+   "id": 786886753,
+   "name": "מישור החוף הצפוני",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%9e%d7%99%d7%a9%d7%95%d7%a8-%d7%94%d7%97%d7%95%d7%a3-%d7%94%d7%a6%d7%a4%d7%95%d7%a0%d7%99/"
+  },
+  {
+   "id": 772142959,
+   "name": "מנדטורי - בריטי",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%9e%d7%a0%d7%93%d7%98%d7%95%d7%a8%d7%99-%d7%91%d7%a8%d7%99%d7%98%d7%99/"
+  },
+  {
+   "id": 21304131,
+   "name": "מסלולי ריצה",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94/"
+  },
+  {
+   "id": 768297368,
+   "name": "מסלולי ריצה הסטוריים",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/"
+  },
+  {
+   "id": 775535362,
+   "name": "מסלולים בתכנון",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99%d7%9d-%d7%91%d7%aa%d7%9b%d7%a0%d7%95%d7%9f/"
+  },
+  {
+   "id": 783174057,
+   "name": "מקורי שלי",
+   "parent": 781087339,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%a9%d7%99%d7%a8%d7%99%d7%9d-%d7%9e%d7%a0%d7%92%d7%99%d7%a0%d7%95%d7%aa-%d7%95%d7%9e%d7%93%d7%99%d7%94/%d7%9e%d7%a7%d7%95%d7%a8%d7%99-%d7%a9%d7%9c%d7%99/"
+  },
+  {
+   "id": 786886736,
+   "name": "מרכז ושפלה",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%9e%d7%a8%d7%9b%d7%96-%d7%95%d7%a9%d7%a4%d7%9c%d7%94/"
+  },
+  {
+   "id": 352233841,
+   "name": "נבטי",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%a0%d7%91%d7%98%d7%99/"
+  },
+  {
+   "id": 130391852,
+   "name": "נקודה בזמן",
+   "parent": 788570601,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%a4%d7%a8%d7%95%d7%99%d7%99%d7%a7%d7%98%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f/"
+  },
+  {
+   "id": 39494604,
+   "name": "ספרייה",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%a1%d7%a4%d7%a8%d7%99%d7%99%d7%94/"
+  },
+  {
+   "id": 772142955,
+   "name": "עותמאני - טורקי",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%a2%d7%95%d7%aa%d7%9e%d7%90%d7%a0%d7%99-%d7%98%d7%95%d7%a8%d7%a7%d7%99/"
+  },
+  {
+   "id": 768297223,
+   "name": "עזרים ומדריכים",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%a2%d7%96%d7%a8%d7%99%d7%9d-%d7%95%d7%9e%d7%93%d7%a8%d7%99%d7%9b%d7%99%d7%9d/"
+  },
+  {
+   "id": 783174059,
+   "name": "עיבודים חדשים",
+   "parent": 781087339,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%a9%d7%99%d7%a8%d7%99%d7%9d-%d7%9e%d7%a0%d7%92%d7%99%d7%a0%d7%95%d7%aa-%d7%95%d7%9e%d7%93%d7%99%d7%94/%d7%a2%d7%99%d7%91%d7%95%d7%93%d7%99%d7%9d-%d7%97%d7%93%d7%a9%d7%99%d7%9d/"
+  },
+  {
+   "id": 772142953,
+   "name": "ערבי - ממלוכי",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%a2%d7%a8%d7%91%d7%99-%d7%9e%d7%9e%d7%9c%d7%95%d7%9b%d7%99/"
+  },
+  {
+   "id": 788570601,
+   "name": "פרוייקטי ריצה הסטוריים",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%a4%d7%a8%d7%95%d7%99%d7%99%d7%a7%d7%98%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/"
+  },
+  {
+   "id": 772142948,
+   "name": "צלבני",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%a6%d7%9c%d7%91%d7%a0%d7%99/"
+  },
+  {
+   "id": 779204859,
+   "name": "צפון מזרחי",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%a6%d7%a4%d7%95%d7%9f-%d7%9e%d7%96%d7%a8%d7%97%d7%99/"
+  },
+  {
+   "id": 779204856,
+   "name": "צפון מערבי",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%a6%d7%a4%d7%95%d7%9f-%d7%9e%d7%a2%d7%a8%d7%91%d7%99/"
+  },
+  {
+   "id": 780958475,
+   "name": "קו המשואות",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%a7%d7%95-%d7%94%d7%9e%d7%a9%d7%95%d7%90%d7%95%d7%aa/"
+  },
+  {
+   "id": 180233145,
+   "name": "רומאי",
+   "parent": 768297368,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d/%d7%a8%d7%95%d7%9e%d7%90%d7%99/"
+  },
+  {
+   "id": 768297416,
+   "name": "ריצה מחוץ לישראל",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%a8%d7%99%d7%a6%d7%94-%d7%9e%d7%97%d7%95%d7%a5-%d7%9c%d7%99%d7%a9%d7%a8%d7%90%d7%9c/"
+  },
+  {
+   "id": 781557089,
+   "name": "רקע הסטורי כללי",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%a8%d7%a7%d7%a2-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99-%d7%9b%d7%9c%d7%9c%d7%99/"
+  },
+  {
+   "id": 22048400,
+   "name": "שומרון",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%a9%d7%95%d7%9e%d7%a8%d7%95%d7%9f/"
+  },
+  {
+   "id": 781087339,
+   "name": "שירים, מנגינות ומדיה",
+   "parent": 0,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%a9%d7%99%d7%a8%d7%99%d7%9d-%d7%9e%d7%a0%d7%92%d7%99%d7%a0%d7%95%d7%aa-%d7%95%d7%9e%d7%93%d7%99%d7%94/"
+  },
+  {
+   "id": 68850,
+   "name": "שרון",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%a9%d7%a8%d7%95%d7%9f/"
+  },
+  {
+   "id": 8755344,
+   "name": "מדבר יהודה",
+   "parent": 786886669,
+   "link": "https://runningandabitofhistory.wordpress.com/category/%d7%90%d7%99%d7%96%d7%95%d7%a8%d7%99%d7%9d-%d7%92%d7%99%d7%90%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%99%d7%9d/%d7%9e%d7%93%d7%91%d7%a8-%d7%99%d7%94%d7%95%d7%93%d7%94/"
+  }
+ ],
+ "posts": [
+  {
+   "id": 9802,
+   "title": "נקודה בזמן | המצבה ההסטורית לזכרו של בריאן טמפלר ברטון",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/22/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%94%d7%9e%d7%a6%d7%91%d7%94-%d7%94%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%aa-%d7%9c%d7%96%d7%9b%d7%a8%d7%95-%d7%a9%d7%9c-%d7%91%d7%a8%d7%99/",
+   "excerpt": "בין קריית אונו, גני תקווה ופתח תקווה, במקום שבו כיסו בעבר פרדסים את הנוף הפתוח של בקעת אונו, מסתתר סיפורו של חייל אוסטרלי שנפל בארץ ישראל במלחמת העולם הראשונה. אבן זיכרון בודדת נשאה את שמו במשך עשרות שנים, עד שנעלמה עם התפתחות האזור. מניו ס",
+   "date": "2026-12-22",
+   "categories": [
+    786886756,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9798,
+   "title": "נקודה בזמן | עמוד הומסים – Amud Humsim",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/22/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%a2%d7%9e%d7%95%d7%93-%d7%94%d7%95%d7%9e%d7%a1%d7%99%d7%9d-amud-humsim/",
+   "excerpt": "על אחת הגבעות מדרום לשלומי ומצפון לנחל כזיב, באזור גבעת חמודות שבגליל המערבי, נמצאים שרידיו של עמוד אבן מסתורי. קשה לדמיין היום כי במקום הזה התנשא בעבר מונומנט בגובה של כ-12 מטרים, שתועד בידי נוסעים במאה ה-19. הזקיף הבודד של הגליל המערבי בס",
+   "date": "2026-12-22",
+   "categories": [
+    130391852,
+    779204856
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9784,
+   "title": "נקודה בזמן | דיר איוב ועין איוב",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/16/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%93%d7%99%d7%a8-%d7%90%d7%99%d7%95%d7%91-%d7%95%d7%a2%d7%99%d7%9f-%d7%90%d7%99%d7%95%d7%91/",
+   "excerpt": "בין לטרון לשער הגיא, בנוף שבו עברה הדרך ההיסטורית מיפו לירושלים, נמצאים שרידיו של הכפר דיר איוב ולצדו המעיין עין איוב. בעקבות מנזר איוב דיר איוב (בערבית: دير أيوب) היה כפר ערבי ששכן מצפון לשער הגיא, ממזרח ללטרון. משמעות שמו היא מנזר איוב. מ",
+   "date": "2026-12-16",
+   "categories": [
+    786886736,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9778,
+   "title": "נקודה בזמן | אימואס – Imwas (Emmaus Nicopolis)",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/16/imwas-emmaus/",
+   "excerpt": "בין הבוסתנים ושרידי המבנים בפארק איילון-קנדה שכן עד 1967 הכפר אימואס. שמו משמר את שמה של אמאוס הקדומה, יישוב בעל היסטוריה מתועדת של יותר מאלפיים שנה. תעודת זהות שם: אימואס | Imwas | عمواس | אמאוס ניקופוליסאזור: עמק איילון, מובלעת לטרוןקואור",
+   "date": "2026-12-16",
+   "categories": [
+    786886736,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9740,
+   "title": "הר כרכום דו יומי",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/15/%d7%94%d7%a8-%d7%9b%d7%a8%d7%9b%d7%95%d7%9d-%d7%93%d7%95-%d7%99%d7%95%d7%9e%d7%99/",
+   "excerpt": "הר כרכום – האם השנה זה יקרה? ריצה דו־יומית להר כרכום יכולה לשלב בצורה מצוינת בין ריצת שטח מדברית, לינת שטח וחקירת אחד האתרים הארכאולוגיים המרתקים בנגב. בתכנון כזה חשוב במיוחד להתייחס למסלול הריצה בכל אחד מהימים, לנקודת הלינה, לאספקת המים, ל",
+   "date": "2026-12-15",
+   "categories": [
+    8602639,
+    775535362
+   ],
+   "types": [
+    "מסלול בתכנון"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/WXdRQzcDng"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/rY8rm3cyfg"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/K7EBLmE9Ny"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/aNZKW4SrSy"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/0GkJ9hciVh"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/EEyJpKPIjS"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 9725,
+   "title": "קסטלום ארנולדי (Castellum Arnoldi)",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/15/%d7%a7%d7%a1%d7%98%d7%9c%d7%95%d7%9d-%d7%90%d7%a8%d7%a0%d7%95%d7%9c%d7%93%d7%99-castellum-arnoldi/",
+   "excerpt": "מבצר צלבני שהוקם בשנת 1133 על ידי פולק מאנז’ו בראש תל איילון, וזה חלש על הדרך העולה לירושלים דרך בית חורון. המבצר חרב בשנת 1187 בידי צלאח א-דין. שרידי החומה הצלבנית המערבית וחלק מהחומה הדרומית עדיין עומדים על תילם במקום. המקום קשור למסלול ש",
+   "date": "2026-12-15",
+   "categories": [
+    786886736,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9723,
+   "title": "מצודת בקחידס",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/15/%d7%9e%d7%a6%d7%95%d7%93%d7%aa-%d7%91%d7%a7%d7%97%d7%99%d7%93%d7%a1/",
+   "excerpt": "הביצורים שהקים המצביא הסלבקי בקחידס לאחר מותו של יהודה המקבי (160 לפה”ס) מוקמו לאורך הצירים הראשיים המובילים לירושלים, ושבתקופת הרומית הפכו כמעט כולם למקומות מפתח במערכת הכבישים. הביצורים הללו הוקמו על מנת לכתר את יהודה ובכך למנוע את התחדשו",
+   "date": "2026-12-15",
+   "categories": [
+    786886736,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9713,
+   "title": "מבצר לטרון (Castellum Emmaus)",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/15/%d7%9e%d7%91%d7%a6%d7%a8-%d7%9c%d7%98%d7%a8%d7%95%d7%9f-castellum-emmaus/",
+   "excerpt": "מבצר לטרון הוא מבצר צלבני השוכן על גבעת לטרון. המבצר הוקם כחלק ממערך הגנה על הדרך לירושלים. המגדל הראשון הוקם בשנת 1132 ועבר בשנת 1141 לידי מסדר הטמפלרים שבנה במקום מבצר גדול בשם “לה טורון דה שבלייה” (Le toron des chevaliers), היינו, “מגדל ",
+   "date": "2026-12-15",
+   "categories": [
+    786886736,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9699,
+   "title": "נקודה בזמן | דיר דקלה – Deir Dakleh",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/12/deir-dakleh/",
+   "excerpt": "על שלוחה במערב השומרון, מעל נחל שילה, מסתתרים שרידיו של דיר דקלה. מאחורי השם שהשתמר במפות המאה ה-19 מסתתר סיפור של חקלאות קדומה, נזירות נוצרית והנדסת מים יוצאת דופן. כמעט שלושה מיליון ליטרים של מים ניתן היה לאגור במתקני האתר. תעודת זהות שם:",
+   "date": "2026-12-12",
+   "categories": [
+    130391852,
+    22048400
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/CwyFP5HYXG"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 9688,
+   "title": "סבסטיה – הדים של שלושת אלפים שנה | Sebaste – Echoes of Three Millennia",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/08/sebaste-echoes-of-three-millennia/",
+   "excerpt": "יצירה מוזיקלית מקורית בעברית ובלטינית בעקבות ביקור בשומרון העתיקה, מסע בין מלכי ישראל לקיסרי רומא לאורך כמעט שלושת אלפים שנה.",
+   "date": "2026-12-08",
+   "categories": [
+    783174057,
+    22048400,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9667,
+   "title": "נקודה בזמן – הר חרמון ונחל חרמון (טובק אל־קוניטרה וואדי אל־קוניטרה)",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/05/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%94%d7%a8-%d7%97%d7%a8%d7%9e%d7%95%d7%9f-%d7%95%d7%a0%d7%97%d7%9c-%d7%97%d7%a8%d7%9e%d7%95%d7%9f-%d7%98%d7%95%d7%91%d7%a7-%d7%90/",
+   "excerpt": "הר חרמון ונחל חרמון בצפון מדבר יהודה: שמותיהם במפות ה־PEF והמנדט, הרמה הקשתית, נחל באורך כ־3 ק״מ, דרכים היסטוריות, מלחמת העולם הראשונה ומינרלוגיה.",
+   "date": "2026-12-05",
+   "categories": [
+    8755344,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9664,
+   "title": "נקודה בזמן | עין ענבה – ’Ain ’Oneibeh, מעיין הענבים",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/02/point-in-time-ein-anava/",
+   "excerpt": "בין מצוקי נחל צאלים, מצפון למצדה, נובע מעיין קטן הנושא שם מפתיע: מעיין הענבים. שמו, שתועד בסקר הבריטי במאה ה־19, מקבל משמעות נוספת לנוכח שרידי חווה קדומה בסביבתו. האם השם משמר זיכרון של חקלאות מדברית? ערך במסגרת פרויקט נקודה בזמן. תעודת זהו",
+   "date": "2026-12-02",
+   "categories": [
+    8755344,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9543,
+   "title": "הקרן הבריטית לחקר ארץ ישראל (PEF) – מדריך למפות, לספרים ולפרסומי הסקר",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/01/%d7%94%d7%a7%d7%a8%d7%9f-%d7%94%d7%91%d7%a8%d7%99%d7%98%d7%99%d7%aa-%d7%9c%d7%97%d7%a7%d7%a8-%d7%90%d7%a8%d7%a5-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-pef-%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c/",
+   "excerpt": "מדריך לחוקרי שטח, קוראי מפות וחובבי ההיסטוריה של ארץ ישראל מה מסתתר מאחורי שם של חורבה במפת המאה ה־19? כיצד ניתן למצוא תיאור של מערת קבורה, באר או מנזר שתועדו לפני כ־150 שנה? פרסומי הקרן הבריטית לחקר ארץ ישראל הם מערכת של מפות, דוחות, מפתחו",
+   "date": "2026-12-01",
+   "categories": [
+    39494604
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 1395,
+   "title": "ריצה היסטורית בבאר שבע",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/01/%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%99%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%aa-%d7%91%d7%91%d7%90%d7%a8-%d7%a9%d7%91%d7%a2/",
+   "excerpt": "ריצה וקצת היסטוריה בבירת הנגב – מסע בין בארות מים, עיר מקראית מתוכננת, רחובות העיר העות’מאנית ושרידי מלחמת העולם הראשונה. באר שבע מאפשרת לחבר בריצה אחת בין אלפי שנות התיישבות לבין סיפורה של העיר המודרנית, שנוסדה בראשית המאה העשרים. באר שבע ",
+   "date": "2026-12-01",
+   "categories": [
+    8602639,
+    84613187,
+    768297368,
+    772142955
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9592,
+   "title": "פליניוס הזקן – תולדות הטבע, כתביו וארץ ישראל במאה הראשונה לספירה",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/12/01/pliny-the-elder-natural-history/",
+   "excerpt": "סקירה של חייו וכתביו של פליניוס הזקן, 37 ספרי תולדות הטבע ותיאוריו של ארץ ישראל, ירושלים, ים המלח והאיסיים.",
+   "date": "2026-12-01",
+   "categories": [
+    39494604
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9560,
+   "title": "נקודה בזמן | ג׳בל אל־קהמום – הר ענבי הבוסר",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/11/30/point-in-time-001-jebel-el-kahmum/",
+   "excerpt": "הר מבודד במדבר יהודה, שני פירושים לשמו, סקר ה־PEF והמערכה לכיבוש יריחו ב־1918. כתבת המחקר הראשונה בפרויקט נקודה בזמן.",
+   "date": "2026-11-30",
+   "categories": [
+    8755344,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/cTszTgQrBt"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 9527,
+   "title": "מהי ריצת חקר",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/11/16/%d7%9e%d7%94%d7%99-%d7%a8%d7%99%d7%a6%d7%aa-%d7%97%d7%a7%d7%a8/",
+   "excerpt": "ריצת חקר היא ריצה אל הלא נודע. יוצאים עם מפה, השערות וסקרנות, אבל לא תמיד יודעים היכן באמת נעבור. מחפשים שבילים שנעלמו, חוצים שטחים לא מוכרים, מגלים חורבות ודרכים עתיקות ומנסים לפענח את הנוף דרך הרגליים. לפעמים מוצאים דרך, לפעמים מגלים שאין",
+   "date": "2026-11-16",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9479,
+   "title": "מערות הקבורה של עאבוד – בית הקברות המפואר שנשכח בהרי מערב השומרון",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/11/12/%d7%9e%d7%a2%d7%a8%d7%95%d7%aa-%d7%94%d7%a7%d7%91%d7%95%d7%a8%d7%94-%d7%a9%d7%9c-%d7%a2%d7%90%d7%91%d7%95%d7%93-%d7%91%d7%99%d7%aa-%d7%94%d7%a7%d7%91%d7%a8%d7%95%d7%aa-%d7%94%d7%9e%d7%a4%d7%95%d7%90/",
+   "excerpt": "תשע מערות קבורה, חזיתות מונומנטליות, אשכולות ענבים, רוזטות וציורי פרסקו: בעקבות חוקרי הקרן הבריטית לחקר ארץ ישראל, שתיעדו בשנת 1866 ובשנות ה-70 של המאה ה-19 את אחד ממכלולי הקבורה המרשימים מתקופת בית שני באזור עאבוד. מדרום לבית אריה ומצפון מ",
+   "date": "2026-11-12",
+   "categories": [
+    304001430,
+    130391852
+   ],
+   "types": [
+    "נקודה בזמן",
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9465,
+   "title": "מסלולים מתוכננים",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/11/10/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99%d7%9d-%d7%9e%d7%aa%d7%95%d7%9b%d7%a0%d7%a0%d7%99%d7%9d/",
+   "excerpt": "גליל תחתוןמערת המתבודדhttps://mapeak.com/share/MJytyBfbTo תל קירהhttps://mapeak.com/share/wQwkDCUDyd חיפהשיח ורדה 10https://mapeak.com/share/PWPoRvx1ek מרכז – שומרון צור נתן סלעיתhttps://mapeak.com/share/4FDujnrCvk בית אריה ומערב השומרוןhtt",
+   "date": "2026-11-10",
+   "categories": [
+    768297368,
+    775535362
+   ],
+   "types": [
+    "מסלול בתכנון",
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/MJytyBfbTo"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/wQwkDCUDyd"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/PWPoRvx1ek"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/4FDujnrCvk"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/oQZBnsuhvb"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/gln6pqJbAT"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/PaSk18UxKP"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/KvVgvhIejH"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/bQWAqjVEb4"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/yk6zxuZTLT"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/iErCmM7MP1"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/VrC0d0i84z"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/AI0mfCKPip"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/UEef3P6xGn"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/pkhD2l9ytd"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 9447,
+   "title": "הכוהנים הגדולים של ישראל – אלף שנות כהונה, שושלות ומאבקי כוח",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/11/09/%d7%94%d7%9b%d7%95%d7%94%d7%a0%d7%99%d7%9d-%d7%94%d7%92%d7%93%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%9c-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%90%d7%9c%d7%a3-%d7%a9%d7%a0%d7%95%d7%aa-%d7%9b%d7%94%d7%95%d7%a0/",
+   "excerpt": "הכוהנים הגדולים של ישראל – שושלות, משפחות ומאבקי כוח בצל בית המקדש מאהרן הכהן ועד רצח חנן בן חנן וחורבן בית המקדש השני בשנת 70 לספירה 1. מבוא – הכוהנים ששירתו במקדש ומי שלט בהם במשך יותר מאלף שנים, לפי המסורת המקראית והכרונולוגיה של תקופת ה",
+   "date": "2026-11-09",
+   "categories": [
+    781557089
+   ],
+   "types": [
+    "מחקר ופרויקטים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9433,
+   "title": "Ierusalem Mirabilis – ירושלים הנפלאה",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/11/03/ierusalem-mirabilis-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d-%d7%94%d7%a0%d7%a4%d7%9c%d7%90%d7%94/",
+   "excerpt": "שילוב של ארבעה שירים צלבניים לאחר (1) Ierusalem Mirabilis – ירושלים הנפלאהתקופה: מסע הצלב הראשון, 1096-1099 בקירוב.מחבר: אנונימי.סוג: שיר צלבני בלטינית, בנוי מבתים מחורזים.מקור: כתב היד BnF Latin 1139, דף 50, בספרייה הלאומית של צרפת. החוקרי",
+   "date": "2026-11-03",
+   "categories": [
+    783174059,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9426,
+   "title": "עוֹלִים אֶל הָהָר – מסע מוזיקלי אל ירושלים של ימי המקדש",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/11/03/%d7%a2%d7%95%d6%b9%d7%9c%d6%b4%d7%99%d7%9d-%d7%90%d6%b6%d7%9c-%d7%94%d6%b8%d7%94%d6%b8%d7%a8-%d7%9e%d7%a1%d7%a2-%d7%9e%d7%95%d7%96%d7%99%d7%a7%d7%9c%d7%99-%d7%90%d7%9c-%d7%99%d7%a8%d7%95%d7%a9%d7%9c/",
+   "excerpt": "דמיינו את ירושלים לפני אלפיים שנה. הדרך אל העיר מלאה בעולי רגל, ההרים מקיפים אותה, והמוני אנשים עושים את דרכם אל בית המקדש. ממרחק נשמעת תקיעת שופר, ומעל חומות האבן עולים קולות שירה ונגינה. ״עולים אל ההר״ הוא יצירה מוזיקלית מקורית המבקשת להח",
+   "date": "2026-11-03",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9414,
+   "title": "שיר המעלות לדוד | בית אדוני נלך",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/11/03/%d7%a9%d7%99%d7%a8-%d7%94%d7%9e%d7%a2%d7%9c%d7%95%d7%aa-%d7%9c%d7%93%d7%95%d7%93-%d7%91%d7%99%d7%aa-%d7%90%d7%93%d7%95%d7%a0%d7%99-%d7%a0%d7%9c%d7%9a/",
+   "excerpt": "תהילים קכ״ב – מסע מוזיקלי אל ירושלים ״שָׂמַחְתִּי בְּאֹמְרִים לִי, בֵּית אֲדֹנָי נֵלֵךְ״ מזמור קכ״ב בספר תהילים, המיוחס לדוד המלך, הוא שיר של שמחה, עלייה לרגל, אחדות ותפילה לשלום ירושלים. בעיבוד מוזיקלי מקהלתי, בעל אופי מקודש וקולנועי, מקבל",
+   "date": "2026-11-03",
+   "categories": [
+    783174059,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9406,
+   "title": "חֵרוּת, צֶדֶק וְשָׁלוֹם",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/11/01/%d7%97%d6%b5%d7%a8%d7%95%d6%bc%d7%aa-%d7%a6%d6%b6%d7%93%d6%b6%d7%a7-%d7%95%d6%b0%d7%a9%d6%b8%d7%81%d7%9c%d7%95%d6%b9%d7%9d/",
+   "excerpt": "רציתי ליצור שיר על הכרזת העצמאות ועל מגילת העצמאות, אבל לא להפוך אותה לשיעור היסטוריה מולחן. המטרה הייתה אחרת: לקחת מתוך הטקסט הגדול והמורכב הזה את הרעיונות שחוזרים בו שוב ושוב, ולהפוך אותם לשיר שאפשר להקשיב לו גם בלי להכיר בעל פה את המגילה",
+   "date": "2026-11-01",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9220,
+   "title": "לא כל הארץ פארק קנדה",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/09/19/%d7%9c%d7%90-%d7%9b%d7%9c-%d7%94%d7%90%d7%a8%d7%a5-%d7%a4%d7%90%d7%a8%d7%a7-%d7%a7%d7%a0%d7%93%d7%94/",
+   "excerpt": "אנו אוהבים לרוץ ולטייל בפארק קנדה. אבל המובלעת הזו שמסתיימת במבצר לטרון הצלבני והמשטרה הבריטית (מוזיאון יד לשריון) כולל לא מעט הסטוריה של כפרים שהיו באיזור ונהרסו לאחר כיבוש שטחי ירדן בשנת 1967. בחיפוש מידע על ההסטוריה של הכפר יאלו והמבצר ה",
+   "date": "2026-09-19",
+   "categories": [
+    781557089
+   ],
+   "types": [
+    "מחקר ופרויקטים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 9182,
+   "title": "בית ג’ימאל ותל ירמות",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/09/16/%d7%91%d7%99%d7%aa-%d7%92%d7%99%d7%9e%d7%90%d7%9c-%d7%95%d7%aa%d7%9c-%d7%99%d7%a8%d7%9e%d7%95%d7%aa/",
+   "excerpt": "כמה טוב שיש מנזרים בארץ ישראל שהם בעלי קרקעות שמונעים את ההרס של הטבע על ידי בניה מאסיבית של ערים. כזה הוא מנזר בית ג’ימאל שתופס את השטח שהיה הופך לעוד בניה רוויה של הרס הטבע לטובת עוד מבני מגורים. ריצה באיזור המנזר, נחל ירמות ותל ירמות היא",
+   "date": "2026-09-16",
+   "categories": [
+    21304131,
+    786886736
+   ],
+   "types": [
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/cVyXU19kmY"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 9136,
+   "title": "הכרמל ההררי וחורבת סומקה היהודית",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/09/02/%d7%94%d7%9b%d7%a8%d7%9e%d7%9c-%d7%94%d7%94%d7%a8%d7%a8%d7%99-%d7%95%d7%97%d7%95%d7%a8%d7%91%d7%aa-%d7%a1%d7%95%d7%9e%d7%a7%d7%94-%d7%94%d7%99%d7%94%d7%95%d7%93%d7%99%d7%aa/",
+   "excerpt": "עמוק בתוך הכרמל ההררי, בדרך שרוב האנשים חולפים לידה בלי לדעת מה נמצא בין הסלעים והחורש, נמצאים שרידיו של אחד היישובים היהודיים המעניינים של התקופה הרומית והביזנטית – חורבת סומקה. בריצה הזאת אנו עוברים דרך שרידי היישוב ומנסה לחבר מחדש את החל",
+   "date": "2026-09-02",
+   "categories": [
+    84613187,
+    786886753
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/efUZpiHDtY"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/510084742"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 9119,
+   "title": "סופ”ש ריצות שטח בקפריסין אוקטובר 2026",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/09/01/%d7%a1%d7%95%d7%a4%d7%a9-%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%a7%d7%a4%d7%a8%d7%99%d7%a1%d7%99%d7%9f-%d7%90%d7%95%d7%a7%d7%98%d7%95%d7%91%d7%a8-2026/",
+   "excerpt": "סופ”ש נוסף של ריצות שטח בקפריסין. הפעם בחרתי את האיזור המערבי של הרי הטרודוס שהוא איזור שעד כה לא יצא לי לבדוק. https://tinyurl.com/cyoct26wnd את הרכב נזמין לנמל התעופה בלרנקה דרך האתר rentalcars.com דרך Sixt. דלפקי ההשכרה בנמל התעופה פתוחי",
+   "date": "2026-09-01",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/TeVL4riVkN"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 9075,
+   "title": "סובב הר איתן מורחב ומערת יוחנן המטביל",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/08/30/%d7%a1%d7%95%d7%91%d7%91-%d7%94%d7%a8-%d7%90%d7%99%d7%aa%d7%9f-%d7%9e%d7%95%d7%a8%d7%97%d7%91/",
+   "excerpt": "סובב הר איתן הוא מסלול קלאסי עבור מתאמני מירוצים, המרחק הקבוע של הקפה בודדת מאפשרת להשאיר ברכב את השתייה והמים ולעשות כמה סיבובים שרוצים עם תמיד מעבר ברכב. המסלול המורחב לעומת זאת מספק ריצה קצרה יחסית חוויתית למי שמחפש ריצה של 10-11 ק”מ שטח",
+   "date": "2026-08-30",
+   "categories": [
+    786886720,
+    772142953
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/cz06nBh5Rx"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/gmI2tAPneW"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/508164161"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 9005,
+   "title": "צפון קפריסין – אולטרה שלושת המבצרים",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/08/13/%d7%a6%d7%a4%d7%95%d7%9f-%d7%a7%d7%a4%d7%a8%d7%99%d7%a1%d7%99%d7%9f-%d7%90%d7%95%d7%9c%d7%98%d7%a8%d7%94-%d7%a9%d7%9c%d7%95%d7%a9%d7%aa-%d7%94%d7%9e%d7%91%d7%a6%d7%a8%d7%99%d7%9d/",
+   "excerpt": "מסלול אולטרה בן יומיים, המבוסס על מסלול Two Castles Mountain Ultra. https://tinyurl.com/3CastlesUltra נקודת התחלה: קנטרה (Kantara), קפריסיןנקודת סיום: בלאפאיס (Bellapais), קפריסין סוג השטח:33% שבילים62% דרכי עפר5% כבישים מרחק: 76.7 ק”מ טיפו",
+   "date": "2026-08-13",
+   "categories": [
+    768297368,
+    772142948,
+    768297416
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 8947,
+   "title": "סובב ואדי א-רשאש",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/07/20/%d7%a1%d7%95%d7%91%d7%91-%d7%95%d7%90%d7%93%d7%99-%d7%90-%d7%a8%d7%a9%d7%90%d7%a9/",
+   "excerpt": "המסלול המעגלי יוצא מבריכת פצאל ועולה מערבה לאורך הגדה הדרומית של ואדי א־רשאש, מן הערוצים היורדים ממזרח הרי בנימין אל בקעת הירדן. לאחר ההגעה לעין רשאש, הנובע במדרון שמעל ערוץ הנחל, חוצים אל הגדה הצפונית וחוזרים מזרחה בתוואי המקביל לערוץ. בהמ",
+   "date": "2026-07-20",
+   "categories": [
+    84613187,
+    21304131,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/duv1JZH2xo"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/C29TWrjtgE"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 8890,
+   "title": "שבוע ריצות שטח בקירגיסטן",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/07/05/%d7%a9%d7%91%d7%95%d7%a2-%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%a7%d7%99%d7%a8%d7%92%d7%99%d7%a1%d7%98%d7%9f/",
+   "excerpt": "שבוע ריצות שטח בקירגיזסטן, המבוסס על לינה נוחה בבישקק ובקרקול ויציאות יומיות לשבילים ההרריים של אזור איסיק־קול. המסלול מיועד למי שמחפש ריצות הרים יפות ומגוונות – אך ללא טרק רב־יומי, ללא לינת שטח וללא עלייה למעברי הרים גבוהים או לקו שלג. שבע",
+   "date": "2026-07-05",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 8876,
+   "title": "שימוש בבינה מלאכותית לחקר מסלולים הסטוריים",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/06/30/ai/",
+   "excerpt": "היכולת לעבד כמות מידע ונתונים נכבדה מאפשרת באמצעות כלי AI למצא את כל המופעים על אתר מסויים. חקר של מידע באמצעות NotebookLM על מקורות המידע של החברה לחקר ארץ ישראל המערבית PEF נקרות צורים – פרסומי המלח”מ",
+   "date": "2026-06-30",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 2301,
+   "title": "סבסטיה – ירושלים של השומרון",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/06/17/%d7%a9%d7%95%d7%9e%d7%a8%d7%95%d7%9f-%d7%94%d7%a2%d7%aa%d7%99%d7%a7%d7%94-%d7%91%d7%99%d7%a8%d7%aa-%d7%9e%d7%9e%d7%9c%d7%9b%d7%aa-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%91%d7%99%d7%9e%d7%99-%d7%91%d7%99/",
+   "excerpt": "תל שומרון הוא שומרון העתיקה – בירת ממלכת ישראל בימי הבית הראשון. מאות שנים לאחר מכן בנה הורדוס על חורבותיה את סבסטיה, עיר מפוארת שהפכה לאחת הערים החשובות בארץ ישראל בתקופה הרומית. כמעט 3,000 שנות היסטוריה מרוכזות כאן, ובשביל מי שמנסה לדמיין",
+   "date": "2026-06-17",
+   "categories": [
+    84613187,
+    180233145,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/5oeP6FstcY"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 8692,
+   "title": "ריצת שטח בסיני",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/05/11/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%a1%d7%99%d7%a0%d7%99/",
+   "excerpt": "טאבה – סנטה קתרינה – יום בוסתנים – יום ואדיות ורכס – הר סיני בזריחה – אופציית ג׳בל קתרינה או ירידה לחוף – חזרה מטאבה. זה נותן שילוב טוב של שטח הררי אמיתי, חוויית בדואים, לוגיסטיקה נכונה, וגמישות מול תנאי סיני. תוכן זה נכתב באמצעות שימוש ב-A",
+   "date": "2026-05-11",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/18386046210"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/18386040136"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/18386028149"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 8661,
+   "title": "סופש ריצות במונטנגרו",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/04/29/%d7%a1%d7%95%d7%a4%d7%a9-%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%91%d7%9e%d7%95%d7%a0%d7%98%d7%a0%d7%92%d7%a8%d7%95/",
+   "excerpt": "היה תכנון לצאת לריצה לאלבניה ובסופו של דבר איכשהו מצאנו את עצמינו נוסעים למונטנגרו. איך? שאלה טובה. המסלול הראשוני מתבצע בתאריכים 19-23 ביוני, עם נחיתה והמראה מטיווט. 2 לילות בז׳בליאק / דורמיטור להרים, לילה אחד בלובצ׳ן / צטיניה, לילה אחרון ",
+   "date": "2026-04-29",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 8584,
+   "title": "מסלול אמות המים הקדומות לעכו",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/04/10/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%90%d7%9e%d7%95%d7%aa-%d7%94%d7%9e%d7%99%d7%9d-%d7%94%d7%a7%d7%93%d7%95%d7%9e%d7%95%d7%aa-%d7%9c%d7%a2%d7%9b%d7%95/",
+   "excerpt": "אמות המים לעכו מספרות סיפור ארוך של עיר נמל חשובה, שלא יכלה להתקיים בלי מפעלי מים מתוחכמים. לאורך הדורות הוקמו לעכו כמה אמות מים מאזור מעיינות כברי, שניצלו את הפרשי הגובה הטבעיים כדי להזרים מים בכוח הכבידה אל העיר. הידועה שבהן היא האמה העות",
+   "date": "2026-04-10",
+   "categories": [
+    786886753,
+    768297368,
+    772142955
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 8345,
+   "title": "גבעת הגולגלות ונחל פרדסים",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/02/08/%d7%92%d7%91%d7%a2%d7%aa-%d7%94%d7%92%d7%95%d7%9c%d7%92%d7%9c%d7%95%d7%aa-%d7%95%d7%a0%d7%97%d7%9c-%d7%a4%d7%a8%d7%93%d7%a1%d7%99%d7%9d/",
+   "excerpt": "האיזור הדרומי של רמת השרון שגובל בחלק הצפוני של השכונות הצפוניות של תל אביב נווה שרת וצהלה היה גם סוג של גבול בין שתי נחלות של שבטים בדואים עד להקמת המדינה – שבט אבו קישק ושבט סואלימיה. על הגבול היה גם אתר הקבורה שלהם בו היה ממוקם מבנה בזיה",
+   "date": "2026-02-08",
+   "categories": [
+    786886756,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/su3KTaCvqC"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 8224,
+   "title": "מבט לעבר – ירושלים",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/01/10/%d7%9e%d7%91%d7%98-%d7%9c%d7%a2%d7%91%d7%a8-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d/",
+   "excerpt": "הכותל המערבי שחרור הכותל 1967 כניסת לוחמי צהל דרך שער האריות 1967 מגרש הרוסים שער יפו הכניסה של הגנרל אלנבי לירושלים דרך שער יפו – מאחורי הקלעים",
+   "date": "2026-01-10",
+   "categories": [
+    786657936
+   ],
+   "types": [
+    "מחקר ופרויקטים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 8218,
+   "title": "מבט לעבר – יפו",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/01/10/%d7%9e%d7%91%d7%98-%d7%9c%d7%a2%d7%91%d7%a8-%d7%99%d7%a4%d7%95/",
+   "excerpt": "מבט מצפון יפו גן הפסגה והכנסייה 1960 כיכר השעון Jaffa – Tel Aviv / Israel: Government House – Clock Tower (Vintage PC ~1920s)",
+   "date": "2026-01-10",
+   "categories": [
+    786657936
+   ],
+   "types": [
+    "מחקר ופרויקטים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 8203,
+   "title": "מנזר תאוקטיסטוס בנחל אוג – דיר מוקאליק",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/01/07/%d7%9e%d7%a0%d7%96%d7%a8-%d7%aa%d7%90%d7%95%d7%a7%d7%98%d7%99%d7%a1%d7%98%d7%95%d7%a1-%d7%91%d7%a0%d7%97%d7%9c-%d7%90%d7%95%d7%92-%d7%93%d7%99%d7%a8-%d7%9e%d7%95%d7%a7%d7%90%d7%9c%d7%99%d7%a7/",
+   "excerpt": "כיום, בריצה או בטיול, זה נראה כמו נוף פתוח ושקט – מעל הקניון הפראי של נחל אוג נבנו בשנות 1940–1942 עמדות שדה כחלק ממערך ההגנה הבריטי הידוע בשם Palestine Final Fortress. המידע על טיבק קוטייף נמצא בפוסט הבאhttps://tinyurl.com/FinalFortressTib",
+   "date": "2026-01-07",
+   "categories": [
+    304001430,
+    496106126,
+    25076952,
+    8755344,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/UiadUvADyd"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/jitm8zM8GD"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 8108,
+   "title": "ריצת שטח למבצר האחרון של פלשתינה (ארץ ישראל) – טיבק קוטייף",
+   "url": "https://runningandabitofhistory.wordpress.com/2026/01/04/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%9c%d7%9e%d7%91%d7%a6%d7%a8-%d7%94%d7%90%d7%97%d7%a8%d7%95%d7%9f-%d7%a9%d7%9c-%d7%a4%d7%9c%d7%a9%d7%aa%d7%99%d7%a0%d7%94-%d7%90%d7%a8%d7%a5-%d7%99-2/",
+   "excerpt": "כיום, בריצה או בטיול, זה נראה כמו נוף פתוח ושקט – אבל בפועל זהו שטח שבו הטבע, ההיסטוריה הצבאית והטופוגרפיה נפגשים בצורה חדה וברורה. מעל הקניון הפראי של נחל אוג נבנו בשנות 1940–1942 עמדות שדה כחלק ממערך ההגנה הבריטי הידוע בשם Palestine Final",
+   "date": "2026-01-04",
+   "categories": [
+    304001430,
+    496106126,
+    25076952,
+    8755344,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/zYSQkOFYOy"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 8080,
+   "title": "תומולכון היא רחובות בנגב",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/12/28/%d7%91%d7%aa%d7%95%d7%9e%d7%95%d7%9c%d7%9b%d7%95%d7%9f-%d7%94%d7%99%d7%90-%d7%a8%d7%97%d7%95%d7%91%d7%95%d7%aa-%d7%91%d7%a0%d7%92%d7%91/",
+   "excerpt": "המקום הזה שנמצא על דרכי הבשמים היא עיר נבטית-ביזאנטית עתיקה שעומדת בשיממונה ה-1700 שנים. עיר ענקית שבנויה בצורה מאוד מיוחדת וננטשה למצב שהיא נמצאת בה היום. מי שמגיע אליה תמיד נפעם מהגודל של המקום הנטוש הזה. חלק המידע המופיע פה מקורו במחקר ו",
+   "date": "2025-12-28",
+   "categories": [
+    8602639,
+    768297368,
+    352233841
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/uT0WEpcM8o"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/U5r5977R2W"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 8076,
+   "title": "הר עוזרר כפירה והאיזור",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/12/27/%d7%94%d7%a8-%d7%a2%d7%95%d7%96%d7%a8%d7%a8-%d7%9b%d7%a4%d7%99%d7%a8%d7%94-%d7%95%d7%94%d7%90%d7%99%d7%96%d7%95%d7%a8/",
+   "excerpt": "ישנם איזורים לחלוטין בחצר האחורית של הארץ וזה אחד מהם. זהו איזור מיושב כיום בדלילות עם ואדיות עמוקים מופרדים בגדר ההפרדה ולא ממש נגישים. מספר ריצות חקר של האיזור הראו מקומות מעניינים למדי אם כי רב הנסתר על הגלוי עם הרבה הסטוריה של האיזור. מ",
+   "date": "2025-12-27",
+   "categories": [
+    786886720,
+    21304131,
+    786886736
+   ],
+   "types": [
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/FtJdwFBj1l"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7987,
+   "title": "ריצת דרכי הבשמים הצפוניות",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/12/02/%d7%a8%d7%99%d7%a6%d7%aa-%d7%93%d7%a8%d7%9b%d7%99-%d7%94%d7%91%d7%a9%d7%9e%d7%99%d7%9d-%d7%94%d7%a6%d7%a4%d7%95%d7%a0%d7%99%d7%95%d7%aa/",
+   "excerpt": "הדרך הצפונית של דרכי הבשמים היא אחד מנתיבי המדבר הנשכחים והיפים ביותר בישראל—מסלול עתיק שחיבר את פטרה ועבר דרך אורחן מור, לאורך מעיינות הערבה הצפונית, אל חצבה, ממשית ובאר שבע בדרכו לעזה. זהו ציר מדברי נדיר שבו מסחר, חקלאות ומים נפגשו בלב הש",
+   "date": "2025-12-02",
+   "categories": [
+    8602639,
+    775535362,
+    352233841
+   ],
+   "types": [
+    "מסלול בתכנון",
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/hoJFEddInf"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7842,
+   "title": "ריצות באיזור ניו יורק NYC",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/11/04/%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%91%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%a0%d7%99%d7%95-%d7%99%d7%95%d7%a8%d7%a7-nyc/",
+   "excerpt": "למה? כי אני חייב לנסוע לצורך עבודה, אז נהפוך את הלימון ללימונדה… תודה לדורון ולאייק על ההמלצות למסלולים. https://tinyurl.com/NYCTrailRuns מסלולי הריצה בניו יורק די התחלקו לשלושה:אלו שתכננתי בתוך העיר עצמה – בסופו של דבר התרכזתי בעיקר באיזור",
+   "date": "2025-11-04",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418073266"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418073578"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418071534"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/5539838915"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418075161"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418072669"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418075431"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418074851"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418074561"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418074225"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/418073990"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7819,
+   "title": "ריצה דרך הרי ארקדיה במרכז הפלופונסוס",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/11/02/%d7%a8%d7%99%d7%a6%d7%94-%d7%93%d7%a8%d7%9a-%d7%94%d7%a8%d7%99-%d7%90%d7%a8%d7%a7%d7%93%d7%99%d7%94-%d7%91%d7%9e%d7%a8%d7%9b%d7%96-%d7%94%d7%a4%d7%9c%d7%95%d7%a4%d7%95%d7%a0%d7%a1%d7%95%d7%a1/",
+   "excerpt": "שביל מנלון, הממוקם באזור ארקדיה ביוון, חוצה 75 ק”מ של הרים מסטמניצה ועד לגאדיה, ועובר דרך כמה מהנופים הדרמטיים ביותר הטבולים בהיסטוריה. השביל, המשלב שבילי פרדות ישנים, משלב תשעה כפרים היסטוריים בהרי גורטיאן. השביל מסומן בבירור בשלטי דרך לכל",
+   "date": "2025-11-02",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7724,
+   "title": "Jerusalem Hills",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/10/05/jerusalem-hills/",
+   "excerpt": "שיר שנכתב בעקבות מסלול שיוצא מנחל שורק אל עבר העבר העתיק של ירושלים עד למנזרי עין כרם בני זמננו לאחר המסלול שבאמת היה מיוחד ומרשים לדעתי, בעיקר בגלל השילוב של ההסטוריה והחוויות ישבתי וכתבתי את סיפור הדרך המובא למטה. ואז תרגמתי לאנגלית עם מס",
+   "date": "2025-10-05",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/UXg4cxC73e"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/408998179"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7728,
+   "title": "מסלולים בעציון גבר",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/10/04/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99%d7%9d-%d7%91%d7%a2%d7%a6%d7%99%d7%95%d7%9f-%d7%92%d7%91%d7%a8/",
+   "excerpt": "עֶצְיוֹן גֶּבֶר (בכתיב מקראי גם עֶצְיֹן גֶּבֶר) היא עיר קדומה ששכנה בארץ אֱדום, בראש מפרץ אילת, סמוך לאילת ועקבה של ימינו. היא נזכרת מספר פעמים בתנ”ך, כתחנה במסלול מסעי בני ישראל במדבר לאחר יציאת מצרים, ובהמשך כעיר נמל ששימשה למסחר עם ארצות",
+   "date": "2025-10-04",
+   "categories": [
+    8602639,
+    775535362
+   ],
+   "types": [
+    "מסלול בתכנון"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/vUyrVzueTK"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/21139960613"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/21150139661"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/323802075"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/yJk8K04CcV"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/141619783"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/DuAAQsgrcM"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/323898392"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/dTKohvkWTz"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/324024549"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/u3JTzcYRJq"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/324333901"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/EWFujXq8CG"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7714,
+   "title": "נִכְשַׁלְתִּי – צָמַחְתִּי",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/10/04/%d7%a0%d6%b4%d7%9b%d6%b0%d7%a9%d6%b7%d7%81%d7%9c%d6%b0%d7%aa%d6%b4%d6%bc%d7%99-%d7%a6%d6%b8%d7%9e%d6%b7%d7%97%d6%b0%d7%aa%d6%b4%d6%bc%d7%99/",
+   "excerpt": "המילים של השיר הזה נולדו מתוך התכתבות עם חבר בנושא של משהו שהוא כתב לפני כמה זמן על חוסר ההצלחה שלו במירוץ. הוא כתב משהו מעניין שהיווה מבחינתי את הבסיס של השיר הזה. הסגון שבחרתי לשיר הזה הוא מסוג של בלדת רוק ישראלית. מתחילה לירית עם פסנתר ו",
+   "date": "2025-10-04",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7546,
+   "title": "אולטרה קו המשואות",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/09/24/%d7%90%d7%95%d7%9c%d7%98%d7%a8%d7%94-%d7%a7%d7%95-%d7%94%d7%9e%d7%a9%d7%95%d7%90%d7%95%d7%aa/",
+   "excerpt": "חד יומי אולטרה קו המשואות במסלול ריצה שעובר בין הר המשחה לסַרְטָבָּאhttps://tinyurl.com/EastSamariaUltra שיר הנושא – The Judean Beacons Ultra Trail חלק מהשרשור של: https://tinyurl.com/GondorBeaconsAreLit המסלול החד יומי המסלול המלא – חד יומ",
+   "date": "2025-09-24",
+   "categories": [
+    496106126,
+    84613187,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/SNqpYPsO2p"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Wy6gar2IIf"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7443,
+   "title": "Δάκρυα του Ήλιου – Tears of the Sun",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/09/14/%ce%b4%ce%ac%ce%ba%cf%81%cf%85%ce%b1-%cf%84%ce%bf%cf%85-%ce%ae%ce%bb%ce%b9%ce%bf%cf%85-tears-of-the-sun/",
+   "excerpt": "תרגום השיר גשם של אברהם סולודר ליוונית אֶזְכְּרָה אַרְצִי בְּגִשְׁמָה, בְּהַזְהִיב חֲנִיתוֹת הַגֶּשֶׁם, בְּנַגֵּן הַגֶּשֶׁם הַטָּהוֹר, וְדִמְעוֹת הַשֶּׁמֶשׁ תִּטּוֹפְנָה. דִּמְעוֹת הַשֶּׁמֶשׁ תִּטּוֹפְנָה עַל שָׂדוֹת מִתְלַקְּחִים וְקוֹרְנִ",
+   "date": "2025-09-14",
+   "categories": [
+    783174057
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7427,
+   "title": "סופ”ש ריצות שטח בקפריסין ספטמבר 2025",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/09/13/%d7%a1%d7%95%d7%a4%d7%a9-%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%a7%d7%a4%d7%a8%d7%99%d7%a1%d7%99%d7%9f-%d7%a1%d7%a4%d7%98%d7%9e%d7%91%d7%a8-2025/",
+   "excerpt": "סופ”ש נוסף של ריצות שטח בקפריסין. הפעם בחרתי את האיזור המזרחי של הרי הטרודוס שהוא איזור שעד כה לא יצא לי לבדוק. האמת הופתעתי וללא ספק אחזור שוב לאיזור. https://tinyurl.com/cysep25wndאת הרכב הזמנתי לנמל התעופה בלרנקה דרך האתר rentalcars.com ",
+   "date": "2025-09-13",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/7788611560"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/activity/20451836086"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/activity/14094552127?share_unique_id=12"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7412,
+   "title": "בנייה רומאית",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/09/10/%d7%91%d7%a0%d7%99%d7%99%d7%94-%d7%a8%d7%95%d7%9e%d7%90%d7%99%d7%aa/",
+   "excerpt": "הבנייה הרומאית נחשבת לאחת מנקודות השיא של ההנדסה והאדריכלות בעולם העתיק, והשפעתה ניכרת עד ימינו. ניתן לסכם אותה בכמה מאפיינים כלליים: חדשנות הנדסית הרומאים פיתחו ושכללו את השימוש בבטון (opus caementicium), שאיפשר להם לבנות מבנים עצומים וחזק",
+   "date": "2025-09-10",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7371,
+   "title": "סופש ריצת שטח באלבניה",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/08/27/%d7%a1%d7%95%d7%a4%d7%a9-%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%90%d7%9c%d7%91%d7%a0%d7%99%d7%94/",
+   "excerpt": "18–23 ביוני 2026 | ריצות שטח, הרים, חופים ודרך חזרה נוחה לשדהעמוד זה מרכז את תוכנית הנסיעה, חלוקת הימים, קישורים שימושיים, ציוד, רחפן, רכב ולוגיסטיקה — כדי שיהיה קל לגשת למידע בזמן הטיול בלי לחפש בכל פעם מחדש. https://tinyurl.com/AlbaniaTra",
+   "date": "2025-08-27",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/BoBc5Jugcn"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/app/course/476691525"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/d5cMgJZQjo"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/app/course/476693100"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/vO1OETcQnj"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/app/course/476692460"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/T2v4SWeVou"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/qX6xnGqjHA"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/ALARNhxIoG"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/476666179"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/4gmhZkzKHL"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/app/course/476666371"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/tAJTG7Ljuq"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/4khbLy8Mjo"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/OLLD8EuiJr"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/W2FGXzsIfj"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/hKFgHnj0v6"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7385,
+   "title": "קישורים שימושיים לריצות בעולם",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/08/27/%d7%a7%d7%99%d7%a9%d7%95%d7%a8%d7%99%d7%9d-%d7%a9%d7%99%d7%9e%d7%95%d7%a9%d7%99%d7%99%d7%9d-%d7%9c%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%91%d7%a2%d7%95%d7%9c%d7%9d/",
+   "excerpt": "בריצות בעולם (לא בישראל) יש כל מיני קישורים ומקורות מידע שחשוב להכיר. פה אני שומר אותם… קבוצות פייסבוק בנושא: Running Vacations – הקבוצה של רונן",
+   "date": "2025-08-27",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7236,
+   "title": "To Masada – Two Thousand Years, Same Flame",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/08/06/to-masada-two-thousand-years-same-flame/",
+   "excerpt": "Poetic adaptation inspired by the Hebrew “אל מצדה” At daybreak we climbed, silent and slow,Elazar above, casting shadows below.Here the free once stood, shackled by fate,Where valor and sorrow converged at the gate. Each step on the ledge, ",
+   "date": "2025-08-06",
+   "categories": [
+    783174057
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7227,
+   "title": "אֹמְרָה לְאֵל סַלְעִי – סְלִיחָה",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/08/05/%d7%90%d6%b9%d7%9e%d6%b0%d7%a8%d6%b8%d7%94-%d7%9c%d6%b0%d7%90%d6%b5%d7%9c-%d7%a1%d6%b7%d7%9c%d6%b0%d7%a2%d6%b4%d7%99-%d7%a1%d6%b0%d7%9c%d6%b4%d7%99%d7%97%d6%b8%d7%94/",
+   "excerpt": "השיר “סליחה” מאת שלמה בר יהודה הבבלי הוא פיוט תפילה לימים נוראים, הנכתב בעברית תנ”כית־פיוטית ועמוס ברבדים לשוניים, תנ”כיים ורגשיים. הוא מבטא תחינה לאל מתוך מצוקה לאומית ופרטית, קריאה לגאולה, מחילה, ונחמה. מקור: אֹמְרָה לְאֵל סַלְעִי (סְלִיח",
+   "date": "2025-08-05",
+   "categories": [
+    783174059
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7190,
+   "title": "בֵּית הַיַּיִן בְּאֶרֶץ יִשְׂרָאֵל",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/08/05/%d7%91%d6%b5%d6%bc%d7%99%d7%aa-%d7%94%d6%b7%d7%99%d6%b7%d6%bc%d7%99%d6%b4%d7%9f-%d7%91%d6%b0%d6%bc%d7%90%d6%b6%d7%a8%d6%b6%d7%a5-%d7%99%d6%b4%d7%a9%d6%b0%d7%82%d7%a8%d6%b8%d7%90%d6%b5%d7%9c/",
+   "excerpt": "גילוי מחדש: שיר יין נשכח מאת נפתלי הרץ אימבר – מחבר התקווהבית היין בארץ ישראל “מלא הכוס, החמת סַפֵּחַ – ובמזמור שיר ענה למנצח!”כך קרא אימבר מעל גביע היין – בשיר מרגש, שיכור־מפוכח, עמוק ונוגה־חוגג. השיר נכתב בסוף המאה ה־19, אך כעת מקבל חיים ",
+   "date": "2025-08-05",
+   "categories": [
+    783174059,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7173,
+   "title": "לֵךְ עַמִּי, לְשָׁלוֹם שׁוּב לְאַרְצֶךָ – תִּקְוָתֵנוּ",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/29/%d7%9c%d6%b5%d7%9a%d6%b0-%d7%a2%d6%b7%d7%9e%d6%b4%d6%bc%d7%99-%d7%9c%d6%b0%d7%a9%d6%b8%d7%81%d7%9c%d7%95%d6%b9%d7%9d-%d7%a9%d7%81%d7%95%d6%bc%d7%91-%d7%9c%d6%b0%d7%90%d6%b7%d7%a8%d6%b0%d7%a6%d6%b6/",
+   "excerpt": "שיר חדש המבוסס על המילים המקוריות והנשכחות כמעט של “התקווה” — הפואמה המלאה שכתב נפתלי הרץ אימבר לפני שהפכה להמנון הלאומי. הטקסט הזה הוא לא רק חזון ציוני – הוא נשמה גלותית, מבטיחה גאולה ומזכירה לנו מאיפה באנו. מבוסס על מילות השיר תִּקְוָתֵנו",
+   "date": "2025-07-29",
+   "categories": [
+    783174059,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7165,
+   "title": "שִׁיר הַדֶּגֶל – זאב ז’בוטינסקי",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/29/%d7%a9%d6%b4%d7%81%d7%99%d7%a8-%d7%94%d6%b7%d7%93%d6%b6%d6%bc%d7%92%d6%b6%d7%9c-%d7%96%d7%90%d7%91-%d7%96%d7%91%d7%95%d7%98%d7%99%d7%a0%d7%a1%d7%a7%d7%99/",
+   "excerpt": "בשנת 1926 כתב זאב ז’בוטינסקי את “שיר הדגל” כהמנון לסטודנטים חברי הסתדרות “חשמונאי”. שיר שהוא קריאה לחרות, לעמל, לטוהר ולהקרבה. זהו שיר גיוס לאומי שמחבר בין דם המכבים לאש הדור הצעיר, בין תכלת השמיים לאדום המאבק – שיר שמרים דגל מעל ההיסטוריה ",
+   "date": "2025-07-29",
+   "categories": [
+    783174059,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7156,
+   "title": "הדרך נשמרת – מסע בארץ ישראל",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/28/%d7%94%d7%93%d7%a8%d7%9a-%d7%a0%d7%a9%d7%9e%d7%a8%d7%aa-%d7%9e%d7%a1%d7%a2-%d7%91%d7%90%d7%a8%d7%a5-%d7%99%d7%a9%d7%a8%d7%90%d7%9c/",
+   "excerpt": "המילים לשיר “הדרך נשמרת” נלקחו מתוך כתבה עיתונאית נדירה שהתפרסמה בעיתון הארץ בשנת 1928, אשר תיארה סיור של אגודת משוטטים ארץ-ישראלית בבקעת הירדן. https://tinyurl.com/ThePathToTheMountain הטקסט מתאר ברגש ובשפה עשירה מסע רגלי שעובר דרך נופי הב",
+   "date": "2025-07-28",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7143,
+   "title": "חניון השיירה סביב הבאר",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/27/%d7%97%d7%a0%d7%99%d7%95%d7%9f-%d7%94%d7%a9%d7%99%d7%99%d7%a8%d7%94-%d7%a1%d7%91%d7%99%d7%91-%d7%94%d7%91%d7%90%d7%a8/",
+   "excerpt": "בדרך מיפו לירושלים יש עמק ובעמק באר עתיקה. שיירות בדרך אל העיר ירושלים היו עוצרות בעמק למנוחה. משקים את הפרדות והסוסים. למחרת ממשיכים בדרך העולה בואדי האימאם עלי לכוון העיר. https://tinyurl.com/ThePilgrimWell המגינה נוצרה כבלדה קלטית רגשית ",
+   "date": "2025-07-27",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7125,
+   "title": "ספרי ארכיאולוגיה והסטוריה פיזיים",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/21/%d7%a1%d7%a4%d7%a8%d7%99-%d7%90%d7%a8%d7%9b%d7%99%d7%90%d7%95%d7%9c%d7%95%d7%92%d7%99%d7%94-%d7%95%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%94-%d7%a4%d7%99%d7%96%d7%99%d7%99%d7%9d/",
+   "excerpt": "שם מחבר מיקום תולדות ארץ ישראל א ספריה חדר עבודה תולדות ארץ ישראל ב ספריה חדר עבודה בר כוכבא יגאל ידין ספריה חדר עבודה מצדה יגאל ידין ספריה חדר עבודה אדם וסביבה בדרום השפלה דן אורמן, אליהו שטרן ספריה חדר עבודה ארכיאולוגיה של ארץ ישראל יהונת",
+   "date": "2025-07-21",
+   "categories": [
+    39494604
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7111,
+   "title": "הספריה הוירטואלית",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/21/%d7%94%d7%a1%d7%a4%d7%a8%d7%99%d7%94-%d7%94%d7%95%d7%99%d7%a8%d7%98%d7%95%d7%90%d7%9c%d7%99%d7%aa/",
+   "excerpt": "בין דפי ההיסטוריה ספרים, כתבי יד, תיאורי נוסעים, מקורות קדומים ומחקרים על ארץ ישראל. מקום שמרכז את הספרות המלווה את מסעות הריצה והמחקר ההיסטורי, ומאפשר לחזור אל המקורות שמהם נולדים הסיפורים בשטח. ניווט בספרייה קטלוג הספרייה | ספרים ומקורות ",
+   "date": "2025-07-21",
+   "categories": [
+    39494604
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7083,
+   "title": "PEF – איך לקרא את המפה ומראי המקומות",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/20/pef-%d7%90%d7%99%d7%9a-%d7%9c%d7%a7%d7%a8%d7%90-%d7%90%d7%aa-%d7%94%d7%9e%d7%a4%d7%94-%d7%95%d7%9e%d7%a8%d7%90%d7%99-%d7%94%d7%9e%d7%a7%d7%95%d7%9e%d7%95%d7%aa/",
+   "excerpt": "על מנת לתכנן את חלק מהמסלולים ההסטוריים אני משתמש במפות עתיקות שבהן מופו אתרים שונים במהלך המאה ה-18 והלאה. המפה המפורטת ביותר היא מפת ה-PEF. סקר ארץ ישראל המערבית (The Survey of Western Palestine) היה פרויקט של קרן חקר ארץ ישראל. אתר הקרן ",
+   "date": "2025-07-20",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7073,
+   "title": "Rhythm of the Forest",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/20/rhythm-of-the-forest/",
+   "excerpt": "Whether you’re racing through pine-scented trails or jogging quietly beneath a leafy canopy, Rhythm of the Forest is a 12-minute immersive soundtrack designed to move with your breath and stride. Crafted for runners, hikers, and lovers of r",
+   "date": "2025-07-20",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 7046,
+   "title": "ריצת יער בפאתי פאריז באיזור וליזי",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/16/%d7%a8%d7%99%d7%a6%d7%aa-%d7%99%d7%a2%d7%a8-%d7%91%d7%a4%d7%90%d7%aa%d7%99-%d7%a4%d7%90%d7%a8%d7%99%d7%96-%d7%91%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%95%d7%9c%d7%99%d7%96%d7%99/",
+   "excerpt": "אחרי שסימנתי בעבר הרחוק את האתרים בפאריז כמו מגדל אייפל ועוד מקומות מעניינים יותר או פחות. בביקור האחרון שלי באיזור כלל לא טרחתי להכנס לעיר אלא כשהיה זמן ניצלתי אותו לסיבובים ביערות שבאיזור וליזי במערב פאריז. https://tinyurl.com/VelizyRun ה",
+   "date": "2025-07-16",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/15118857139"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/15075755188"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7002,
+   "title": "שאמוני מון-בלאן",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/08/%d7%a9%d7%90%d7%9e%d7%95%d7%a0%d7%99-%d7%9e%d7%95%d7%9f-%d7%91%d7%9c%d7%90%d7%9f/",
+   "excerpt": "העיירה שאמוני (Chamonix) הוקמה על ידי נזירים מן המנזר הבנדיקטני, אשר בתחילת המאה ה13 ייסדו מנזר בעמק בו מצויה שאמוני. האזור השתייך בימי הביניים לבית סבוי – יישות פוליטית היסטורית ששלטה באזור משולש הגבולות המודרני בין צרפת, איטליה ושוויץ. עמ",
+   "date": "2025-07-08",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/12255911191"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/376988471"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/15081738910"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/15098788652"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/12280498544"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/376988873"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/15089162858"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/12309300014"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/376989334"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/12263766215"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/376989841"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 6987,
+   "title": "Footsteps in the Dust",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/07/06/footsteps-in-the-dust/",
+   "excerpt": "Footsteps in the dust, Running through the rust Of kingdoms long decayed — But still, their echoes stay. In every climb and bend, The past becomes a friend. I’m not alone out here. The centuries run near. Footsteps in the dust of the Judean",
+   "date": "2025-07-06",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6910,
+   "title": "קיצור תולדות הזמן והגיאו-פוליטיקה מתקופת בית חשמונאי עד 73 לספירה מול הורקניה",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/06/03/%d7%a7%d7%99%d7%a6%d7%95%d7%a8-%d7%aa%d7%95%d7%9c%d7%93%d7%95%d7%aa-%d7%94%d7%96%d7%9e%d7%9f-%d7%95%d7%94%d7%92%d7%99%d7%90%d7%95-%d7%a4%d7%95%d7%9c%d7%99%d7%98%d7%99%d7%a7%d7%94-%d7%9e%d7%aa%d7%a7/",
+   "excerpt": "הורקניה היא מיקרוקוסמוס של תולדות הארץ: מראשית כמבצר מלכותי של בית חשמונאי, דרך מאבקי מלוכה, פלישות זרות, שלטון הורדוס והרומאים, ועד שדה קרב במרד הגדול. בין המגדלים והאולמות של הורקניה ניכרים הד מלכי החשמונאים, של הורדוס הערמומי, ושל לוחמי ",
+   "date": "2025-06-03",
+   "categories": [
+    781557089
+   ],
+   "types": [
+    "מחקר ופרויקטים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6873,
+   "title": "לאורך כיכר הירח 1928 – מטיולי אגודת משוטטים ארץ ישראלית",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/06/01/%d7%9c%d7%90%d7%95%d7%a8%d7%9a-%d7%9b%d7%99%d7%9b%d7%a8-%d7%94%d7%99%d7%a8%d7%97-1928-%d7%9e%d7%98%d7%99%d7%95%d7%9c%d7%99-%d7%90%d7%92%d7%95%d7%93%d7%aa-%d7%9e%d7%a9%d7%95%d7%98%d7%98%d7%99%d7%9d/",
+   "excerpt": "בשנת 1928 פורסם בעיתון הארץ כתבה על סיור של אגודת משוטטים ארץ-ישראלית בבקעת הירדן בו תיאור של הבקעה, עמק פסאיל והמעינות המשמשים את הבדואים להשקיית עדרי הצאן שלהם. כתיבה מאוד מרשימה שנראה שכבר לא משתמשים בה. המקור בספרייה הלאומית אינו מאפשר ",
+   "date": "2025-06-01",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 5577,
+   "title": "מַסְלוּל קַו הַמַּשּׂוּאוֹת בֵּין הַר הַמִּשְׁחָה לְסַרְטַבָּה",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/27/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%a7%d7%95-%d7%94%d7%9e%d7%a9%d7%95%d7%90%d7%95%d7%aa-%d7%91%d7%99%d7%9f-%d7%94%d7%a8-%d7%94%d7%9e%d7%a9%d7%97%d7%94-%d7%9c%d7%a1%d7%a8%d7%98%d7%91%d7%94/",
+   "excerpt": "בספר ובסרט “שר הטבעות”, המשואות של גונדור, המוארות בפסגות גבוהות שונות, היו דרך עבור מינאס טירית’ לקרוא לעזרה משאר חלקי גונדור. קידוש החודש הוא מצווה מן התורה המוטלת על בית הדין שבארץ ישראל, לקבוע כל חודש את היום בו יחול ראש החודש על פי עדו",
+   "date": "2025-05-27",
+   "categories": [
+    788570601,
+    780958475
+   ],
+   "types": [
+    "מחקר ופרויקטים"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Wy6gar2IIf"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/app/course/427050475"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/RcqR69PLSI"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/tmOCLvWSDw"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/SNqpYPsO2p"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/WfQ0RGbzbh"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 6608,
+   "title": "שירים מדיה ומוזיקה",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/20/%d7%a9%d7%99%d7%a8%d7%99%d7%9d-%d7%9e%d7%93%d7%99%d7%94-%d7%95%d7%9e%d7%95%d7%96%d7%99%d7%a7%d7%94/",
+   "excerpt": "היצירה נשארת אנושית, אבל הכלים מאפשרים מקצועיות שהייתה בעבר שמורה למעטים פרוייקט המוזיקה ההסטורי מה קורה כשיש לך שיר בלב – אבל אין לך אולפן, כלי נגינה, או ידע בהפקה מוזיקלית?עד לא מזמן – זה היה הסוף של הרעיון. היום – זה רק ההתחלה. הבינה המל",
+   "date": "2025-05-20",
+   "categories": [
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6589,
+   "title": "East Samaria – מזרח השומרון",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/20/east-samaria-%d7%9e%d7%96%d7%a8%d7%97-%d7%94%d7%a9%d7%95%d7%9e%d7%a8%d7%95%d7%9f/",
+   "excerpt": "A heartfelt reinterpretation of the classic “Take Me Home, Country Roads” — reimagined with new lyrics that echo the beauty, history, and soul of East Samaria (מזרח השומרון). Inspired by its ancient hills and spiritual resonance, this versi",
+   "date": "2025-05-20",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6582,
+   "title": "דִּבְרֵי הַיָּמִים לְמַלְכֵי יְהוּדָה",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/19/%d7%93%d6%b4%d6%bc%d7%91%d6%b0%d7%a8%d6%b5%d7%99-%d7%94%d6%b7%d7%99%d6%b8%d6%bc%d7%9e%d6%b4%d7%99%d7%9d-%d7%9c%d6%b0%d7%9e%d6%b7%d7%9c%d6%b0%d7%9b%d6%b5%d7%99-%d7%99%d6%b0%d7%94%d7%95%d6%bc%d7%93/",
+   "excerpt": "מדובר ב־כרוניקה רשמית (ארכיון היסטורי) שהתקיימה ככל הנראה בימי בית ראשון, ובה נרשמו מעשי המלכים: “דִּבְרֵי הַיָּמִים לְמַלְכֵי יְהוּדָה” – רישום ההיסטוריה של מלכי ממלכת יהודה (דרום). “דִּבְרֵי הַיָּמִים לְמַלְכֵי יִשְׂרָאֵל” – רישום מקביל ע",
+   "date": "2025-05-19",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6572,
+   "title": "When Heaven Touches Earth",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/18/when-heaven-touches-earth/",
+   "excerpt": "כשקול שופר עתיק מהדהד בין הרי יהודה, וההמולה הרכה של עולי הרגל מתחילה לטפס מן השקט – נולד שיר. “When Heaven Touches Earth” הוא מסע מוזיקלי־רוחני אל לב ההיסטוריה והנשמה, המתאר את העלייה לירושלים בימי בית המקדש. זהו שיר של געגוע ותפילה, של קד",
+   "date": "2025-05-18",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6556,
+   "title": "עֵמֶק מָכּוֹךְ",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/18/%d7%a2%d6%b5%d7%9e%d6%b6%d7%a7-%d7%9e%d6%b8%d7%9b%d6%bc%d7%95%d6%b9%d7%9a%d6%b0/",
+   "excerpt": "“עמק מכוך” נכתב בעקבות ריצת שטח חווייתית בין השבילים העתיקים של מדבר יהודה. שם, בין המצוקים השותקים, התגלה חיבור עוצמתי בין היסטוריה חיה לבין חוויה גופנית ונפשית עכשווית. המילים מבקשות ללכוד את אותם רגעים נדירים, שבהם ההווה נמס אל תוך העבר,",
+   "date": "2025-05-18",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6534,
+   "title": "Three Pillars Across the Auja",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/17/three-pillars-across-the-auja/",
+   "excerpt": "השיר הוא בלדת מלחמה עוצמתית, שנולדה מתוך ההשראה של חציית נהר הירקון (Auja) במלחמת העולם הראשונה והעמדתם של שלושת עמודי הזיכרון לזכר הלוחמים האמיצים שנאבקו על חירותם של עמים. By moon’s pale eye and river’s breath,The lads marched north throu",
+   "date": "2025-05-17",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6524,
+   "title": "קו האור – משואה לסרטבה",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/17/%d7%a7%d7%95-%d7%94%d7%90%d7%95%d7%a8-%d7%9e%d7%a9%d7%95%d7%90%d7%94-%d7%9c%d7%a1%d7%a8%d7%98%d7%91%d7%94/",
+   "excerpt": "“קו האור: משואה לסרטבה” הוא שיר שנולד מתוך מסע גופני ונפשי לאורך אחד מהנתיבים ההיסטוריים המרתקים בארץ ישראל. בהשראת מסלול קו המשואות הקדום, ששימש להעברת הודעות קידוש החודש בימי בית שני, יצאנו למסע ריצה בין הר המשחה לסרטבה. המסלול, המתואר בפ",
+   "date": "2025-05-17",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6508,
+   "title": "בֵּין מִנְזָרִים תְּלוּיִים",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/17/%d7%91%d6%b5%d6%bc%d7%99%d7%9f-%d7%9e%d6%b4%d7%a0%d6%b0%d7%96%d6%b8%d7%a8%d6%b4%d7%99%d7%9d-%d7%aa%d6%b0%d6%bc%d7%9c%d7%95%d6%bc%d7%99%d6%b4%d7%99%d7%9d/",
+   "excerpt": "השיר “בין מנזרים תלויים” נכתב בעקבות ריצת שטח חווייתית שעברה בשבילי האזור – חיבור עוצמתי בין גוף, נוף והיסטוריה. המילים מבקשות ללכוד את הרגעים שבהם ההווה נמס לתוך העבר, ואת התחושה הנדירה של חירות בתוך קדושה. השיר נכתב בהשראת רשמים, קטעי תפי",
+   "date": "2025-05-17",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6247,
+   "title": "ואדי חביבי עד מצפה דני",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/07/%d7%95%d7%90%d7%93%d7%99-%d7%97%d7%91%d7%99%d7%91%d7%99-%d7%a2%d7%93-%d7%9e%d7%a6%d7%a4%d7%94-%d7%93%d7%a0%d7%99/",
+   "excerpt": "כחלק מהכירות השטח למסלול קו המשואות בין הר המשחה לסרטבה מתבצעות ריצות חקר ומיפויים של איזורי השטח שסביב ההרים שקיימת סברה כי עליהם היו המשואות בקו. מקטע זה כולל את עמק נחל מכמש העליון והמנזרים התלויים פוסט זה הוא חלק ממסלול קו המשואות בין ה",
+   "date": "2025-05-07",
+   "categories": [
+    496106126,
+    84613187,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/AVEzTuRG4c"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 6233,
+   "title": "מהר הכוכב אל הסרטבה",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/06/%d7%9e%d7%94%d7%a8-%d7%94%d7%9b%d7%95%d7%9b%d7%91-%d7%90%d7%9c-%d7%94%d7%a1%d7%a8%d7%98%d7%91%d7%94/",
+   "excerpt": "כחלק מהכירות השטח למסלול קו המשואות בין הר המשחה לסרטבה מתבצעות ריצות חקר ומיפויים של איזורי השטח שסביב ההרים שקיימת סברה כי עליהם היו המשואות בקו. מקטע זה כולל את החלק הצפוני מהר הכוכב עד קרן הסרטבה היא אלכסנדריון https://tinyurl.com/Becon",
+   "date": "2025-05-06",
+   "categories": [
+    84613187,
+    21304131,
+    780958475
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/j2Wz6tsy8w"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/359777892"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/ogRWbm3Any"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/359778400"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/7K86VrgPvO"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/359785605"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/2CGbX0BUDh"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6486116732"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 6218,
+   "title": "The Judean Beacon Ultra Trail",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/05/the-flame-that-bound-the-mountains/",
+   "excerpt": "The Judean Beacon Ultra Trail YouTube Music | Spotify “The Flame That Bound the Mountains” – An Epic Tale of the Beacon TrailIn a land where time is layered like stone, a forgotten light once danced across the ridges, carrying messages thro",
+   "date": "2025-05-05",
+   "categories": [
+    783174057,
+    781087339
+   ],
+   "types": [
+    "מוזיקה ומדיה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6208,
+   "title": "תכנון מסלולים",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/05/04/%d7%aa%d7%9b%d7%a0%d7%95%d7%9f-%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99%d7%9d/",
+   "excerpt": "תכנון מסלולים היא אומנות האפשר בין כלל מקורות המידע. לרוב רק בשטח ניתן באמת לבחון עד כמה התכנון אכן אפשרי לביצוע. מידע כללי ניתן למצא פה – עזרים לתכנון ריצות תכנון מסלולים בשטח – המדריך המלא למתקדמים – מאת: אופיר ורדי יש הרבה מאוד אתרים חינ",
+   "date": "2025-05-04",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6051,
+   "title": "ואדי מכוך אל הר הכוכב דרך טאריק אבו ג’ורג’",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/04/29/%d7%95%d7%90%d7%93%d7%99-%d7%9e%d7%9b%d7%95%d7%9a-%d7%90%d7%9c-%d7%94%d7%a8-%d7%94%d7%9b%d7%95%d7%9b%d7%91-%d7%93%d7%a8%d7%9a-%d7%98%d7%90%d7%a8%d7%99%d7%a7-%d7%90%d7%91%d7%95-%d7%92%d7%95%d7%a8/",
+   "excerpt": "כחלק מהכירות השטח למסלול קו המשואות בין הר המשחה לסרטבה מתבצעות ריצות חקר ומיפויים של איזורי השטח שסביב ההרים שקיימת סברה כי עליהם היו המשואות בקו. מקטע זה כולל את החלק הצפוני של ואדי מכוך, דרך טאריק אבו ג’ורג’ אל ואדי וואחיתא והר הכוכב פוס",
+   "date": "2025-04-29",
+   "categories": [
+    496106126,
+    84613187,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/wnDl4Ikfmk"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/351657935"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/8536299038"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/YRXtNipf0F"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 7572,
+   "title": "מקורות מידע והכנת מסלולים של איזור לפקארה",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/04/02/%d7%9e%d7%a7%d7%95%d7%a8%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2-%d7%95%d7%94%d7%9b%d7%a0%d7%aa-%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%9c-%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%9c%d7%a4%d7%a7/",
+   "excerpt": "ריצה אל פסגת קיוניה (Kiónia) ואיזור מנזר מצ’ייראס (Machairas) אפשר להכין את המסלול פה המסלול 20 ק”מ עם 950 מטרים טיפוסhttps://connect.garmin.com/modern/course/405675428 נדרשת הטמנת מים בקמ ה-12 במיקום הבא אפשרות נוספת מאיזור ההטמנה של אותו ",
+   "date": "2025-04-02",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/405675428"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/309355330"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/activity/20451836086"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/97785278"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/156790238"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/activity/14094552127?share_unique_id=12"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/268163152"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5848,
+   "title": "המנזרים התלויים של עמק נחל מכמש (ואדי צוינית) העליון",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/03/13/%d7%94%d7%9e%d7%a0%d7%96%d7%a8%d7%99%d7%9d-%d7%94%d7%aa%d7%9c%d7%95%d7%99%d7%99%d7%9d-%d7%a9%d7%9c-%d7%a2%d7%9e%d7%a7-%d7%a0%d7%97%d7%9c-%d7%9e%d7%9b%d7%9e%d7%a9-%d7%95%d7%90%d7%93%d7%99-%d7%a6%d7%95/",
+   "excerpt": "כחלק מהכירות השטח למסלול קו המשואות בין הר המשחה לסרטבה מתבצעות ריצות חקר ומיפויים של איזורי השטח שסביב ההרים שקיימת סברה כי עליהם היו המשואות בקו. מקטע זה כולל את עמק נחל מכמש העליון והמנזרים התלויים פוסט זה הוא חלק ממסלול קו המשואות בין ה",
+   "date": "2025-03-13",
+   "categories": [
+    496106126,
+    84613187,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/o0kcJbCE42"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5759,
+   "title": "מבצר קולה הצלבני וצפון הדום השומרון",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/03/05/%d7%9e%d7%91%d7%a6%d7%a8-%d7%a7%d7%95%d7%9c%d7%94-%d7%94%d7%a6%d7%9c%d7%91%d7%a0%d7%99-%d7%95%d7%a6%d7%a4%d7%95%d7%9f-%d7%94%d7%93%d7%95%d7%9d-%d7%94%d7%a9%d7%95%d7%9e%d7%a8%d7%95%d7%9f/",
+   "excerpt": "המסלול עובר בחלקו בשטח אש אבל לא נכנס לשטח שמורת הטבע של שמורת הדום השומרון.חשוב לציין כי יש לתאם כניסה עם הגורמים הרלוונטיים לכניסה לשטח אש פעיל. ובכל מקרה לא להכנס ללא תיאום. מסלול המסלול עובר במספר לא קטן של אתרים הסטוריים יותר או פחות:מ",
+   "date": "2025-03-05",
+   "categories": [
+    496106126,
+    772142948,
+    68850
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/0ypgO9CnfM"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5702,
+   "title": "חורבת עילמית ונחל פרת",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/03/02/%d7%97%d7%95%d7%a8%d7%91%d7%aa-%d7%a2%d7%99%d7%9c%d7%9e%d7%99%d7%aa-%d7%95%d7%9e%d7%a0%d7%96%d7%a8-%d7%a4%d7%99%d7%a8%d7%9e%d7%a0%d7%95%d7%a1/",
+   "excerpt": "כחלק מהכירות השטח למסלול קו המשואות בין הר המשחה לסרטבה מתבצעות ריצות חקר ומיפויים של איזורי השטח שסביב ההרים שקיימת סברה כי עליהם היו המשואות בקו. מקטע זה כולל את הפסגות של חורבת עילמית, חורבת א-תינה ונחל פרת בניהם פוסט זה הוא חלק ממסלול ק",
+   "date": "2025-03-02",
+   "categories": [
+    496106126,
+    84613187,
+    768297368,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/hKlBiIWaY9"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/vd9d28ua2k"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5647,
+   "title": "היובל העליון של נחל אוג ויער הצופים",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/02/27/%d7%94%d7%99%d7%95%d7%91%d7%9c-%d7%94%d7%a2%d7%9c%d7%99%d7%95%d7%9f-%d7%a9%d7%9c-%d7%a0%d7%97%d7%9c-%d7%90%d7%95%d7%92-%d7%95%d7%99%d7%a2%d7%a8-%d7%94%d7%a6%d7%95%d7%a4%d7%99%d7%9d/",
+   "excerpt": "כחלק מהכירות השטח למסלול קו המשואות בין הר המשחה לסרטבה מתבצעות ריצות חקר ומיפויים של איזורי השטח שסביב ההרים שקיימת סברה כי עליהם היו המשואות בקו. מקטע זה הוא הישיר הנצפה מהר הזיתים וכנראה בכיפה נ.ג.609 היתה קיימת עמדת משואה מסלול קו המשוא",
+   "date": "2025-02-27",
+   "categories": [
+    496106126,
+    768297368,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/uQZRNmETqT"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1900,
+   "title": "דרכי האפרסמון – Persimmon Routes",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/02/22/the-persimmon-route/",
+   "excerpt": "דרכי האפרסמון (Persimmon) הובילו מעין גדי אל ירושלים. הדרך העולה מעין גדי במזרח לשדרת ההר המרכזית במערב כמעט ולא השתנתה לאורך הדורות. למרות שמהדרך עצמה לא ניתן למצוא שריד, ניתן להעריך את תוואי הדרך על סמך מערך המבנים והמצודות שנבנו לאורכה. ",
+   "date": "2025-02-22",
+   "categories": [
+    84613187,
+    775535362
+   ],
+   "types": [
+    "מסלול בתכנון",
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/DuKmJ8dNHA"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/bPqbkgRcyp"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5434,
+   "title": "מפת מידבא",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/02/03/%d7%9e%d7%a4%d7%aa-%d7%9e%d7%99%d7%93%d7%91%d7%90/",
+   "excerpt": "מפת מידבא היא רצפת פסיפס בכנסיית גאורגיוס הקדוש בעיר מידבא שבירדן. המפה, המתוארכת לתקופה שבין המאה השישית לשביעית, מתארת את ארץ ישראל על יישוביה המרכזיים בתקופה הביזנטית. לצורך מיפוי האתרים בתקופה הביזנטית ניתן להשתמש במידע זה הציור הראשון ",
+   "date": "2025-02-03",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 5353,
+   "title": "מנחל תקוע אל המנזר הביזנטי – אליסיום ובור העמודים",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/01/30/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%a8%d7%95%d7%93%d7%99%d7%95%d7%9f-%d7%95%d7%a0%d7%97%d7%9c-%d7%aa%d7%a7%d7%95%d7%a2/",
+   "excerpt": "איזור ספר המדבר כמו באיזור ואדי קלט כולל תצורות נוף מרשימות ביותר. החלק שמשתפל מאיזור הרודיון לכוון ים המלח עובר דרך נחל תקוע. הגבעות וההרים שסובבים אותו יוצרים מגרש משחקים ייחודי לריצות שטח. הריצה אל המנזר הביזאנטי אליסיום (חירבת אום אל עמ",
+   "date": "2025-01-30",
+   "categories": [
+    496106126,
+    25076952,
+    8755344
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/MrxFyIpiJf"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/r9HAoSqN7V"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/arpFxqPqqE"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/13498875267"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/0o202mpmZ2"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/h0qh0yLmPV"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/7MFkh8jfOp"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/YiopnNzmf2"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/7iOae6tQ0D"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5260,
+   "title": "נחל שילה העילי – הוֹי, אַרְצִי מוֹלַדְתִּי. הַר-טְרָשִׁים קֵרֵחַ",
+   "url": "https://runningandabitofhistory.wordpress.com/2025/01/13/%d7%a0%d7%97%d7%9c-%d7%a9%d7%99%d7%9c%d7%94-%d7%a2%d7%99%d7%9c%d7%99-%d7%95%d7%94%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%9e%d7%9e%d7%95%d7%a0%d7%96%d7%a8/",
+   "excerpt": "כמו שכתב שאול טשרניחובסקי, נראה שכאשר כתב את השיר “הוֹי, אַרְצִי! מוֹלַדְתִּי! הַר-טְרָשִׁים קֵרֵחַ.” הוא חשב על האיזור של שמורת הטבע של נחל שילה העילי. ההרים הם טרשיים במקרה הטוב ומצוקיים במקרה הפחות טוב, ויש מלא מנזרים ביזנטיים באיזור. רי",
+   "date": "2025-01-13",
+   "categories": [
+    496106126,
+    84613187,
+    768297368,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/327346490"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/km2AX0iXYq"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6557329052"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6557034280"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6557716265"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/13376568471"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/13376561993"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/327602383"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/QifJi5FTK2"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5173,
+   "title": "רעים בארי והאתרים הנבטיים",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/31/%d7%a8%d7%a2%d7%99%d7%9d-%d7%91%d7%90%d7%a8%d7%99-%d7%95%d7%94%d7%90%d7%aa%d7%a8%d7%99%d7%9d-%d7%94%d7%a0%d7%91%d7%98%d7%99%d7%99%d7%9d/",
+   "excerpt": "המסלול הזה כבר תוכנן לפני מספר שנים כאשר הייתי אמור לסיים את חמשת ימי הריצה על דרכי הבשמים הנבטיות הישראליות מאורחן מור עד קרוב לעזה. המקום עצמו הוא חלק מרשת המסחר הנבטית מלא באתרים נבטיים שאחר כך הפכו לביזנטיים והלאה. אבל המקום הזה רווי הד",
+   "date": "2024-12-31",
+   "categories": [
+    496106126,
+    149273126,
+    352233841
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/2h4Vl9M38t"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/429167966"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5159,
+   "title": "עתלית",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/31/%d7%a2%d7%aa%d7%9c%d7%99%d7%aa/",
+   "excerpt": "המבצר כמה שהוא מרשים אינו נגיש, אבל בתכלס עתלית היא יותר מהמבצר. ריצה באיזור יכולה להיות מהנה לא פחות אם נביט לעומק ההסטוריה. https://tinyurl.com/AtlitRun עתלית הקדומה היא עיר פיניקית ואז צלבנית ואז ערבית ואז יהודית, הרבה הסטוריה מסתתרת לה ",
+   "date": "2024-12-31",
+   "categories": [
+    786886753,
+    768297368,
+    772142948
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/5CFyJxxDC6"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/326582430"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5146,
+   "title": "אשקלון",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/31/%d7%90%d7%a9%d7%a7%d7%9c%d7%95%d7%9f/",
+   "excerpt": "אשקלון נמנית עם הערים הקדומות ביותר בארץ ישראל. ראשית היישוב במקום לפני כ־5,000 שנה, אך עיר של ממש קמה באתר בתקופה הכנענית התיכונה (2200 עד 1550 לפנה”ס). היא נמנתה עם הערים הגדולות, ושימשה כעיר הנמל הגדולה ביותר בתקופה הכנענית. סוחרים פיניק",
+   "date": "2024-12-31",
+   "categories": [
+    149273126,
+    775535362
+   ],
+   "types": [
+    "מסלול בתכנון"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/63BIVLPM1R"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5133,
+   "title": "יער אשתאול",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/28/%d7%99%d7%a2%d7%a8-%d7%90%d7%a9%d7%aa%d7%90%d7%95%d7%9c/",
+   "excerpt": "הפעם הראשונה הייתה עם דנית והחברה. בתכלס לא הכרתי את המקום ודווקא ריצה נחמדה ביותר. קלילה. *התחלה:*https://www.waze.com/ul?navigate=yes&zoom=17&ll=31.78153548647518,35.00222639913872 *שעת התחלה:* 6:15 *מסלול* : https://israelhiking.osm.org.",
+   "date": "2024-12-28",
+   "categories": [
+    21304131,
+    786886736
+   ],
+   "types": [
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/QtsRgjxRlW"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5114,
+   "title": "חקירה וגילוי של אתרים חדשים",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/27/%d7%97%d7%a7%d7%99%d7%a8%d7%94-%d7%95%d7%92%d7%99%d7%9c%d7%95%d7%99-%d7%a9%d7%9c-%d7%90%d7%aa%d7%a8%d7%99%d7%9d-%d7%97%d7%93%d7%a9%d7%99%d7%9d/",
+   "excerpt": "ישנם לא מעט אמצעים טכנולוגיים שאני משתמש בחקירה וגילוי של אתרים חדשים. בין באמצעות כלי AI ומפות עתיקות ושימוש בנתוני LIDAR. מאגרי מידע של נתוני מיפוי LIDAR:3DEP ועוד באתר USGS – אתר מעולה אבל רק עם נתונים של ארצות הברית לצערי3DEPElevationIn",
+   "date": "2024-12-27",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 5024,
+   "title": "ימי מדבר – ריצות שטח במסלולי הנבטים",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/19/%d7%99%d7%9e%d7%99-%d7%9e%d7%93%d7%91%d7%a8-%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%94%d7%a0%d7%91%d7%98%d7%99%d7%9d/",
+   "excerpt": "לאחר פעמיים שעשיתי את מסלולי הנבטים בדרכי הבשמים הישראליות (IIRT), הריצות הפעם תוכננו לעבור במקומות ספציפיים שעברתי בפעמים הקודמות והפעם איפשרו קצת יותר להתעמק באתרים ובאיזורים בהם הם ממוקמים https://tinyurl.com/IIRT3STR המיקוד הפעם היה מעב",
+   "date": "2024-12-19",
+   "categories": [
+    8602639,
+    768297368,
+    352233841,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/3BPxho3Xcr"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Pov7G2CAdi"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 5002,
+   "title": "גתות בארץ ישראל",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/18/%d7%94%d7%92%d7%aa-%d7%91%d7%90%d7%a8%d7%a5-%d7%99%d7%a9%d7%a8%d7%90%d7%9c/",
+   "excerpt": "במהלך טיול או ריצה הסטוריים אנו פוגשים שרידים רבים של גתות. תמיד עולה השאלה מה הקשר בין הממצאים שנשארו בשטח לאופן הפעולה של הגת. בפוסט זה אנסה לספק את ההקשר מקור – ויקיפדיה תעשיית הגתות בארץ ישראל הייתה מפותחת מאוד החל מימי קדם ועד המאה השב",
+   "date": "2024-12-18",
+   "categories": [
+    304001430
+   ],
+   "types": [
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 4996,
+   "title": "בתי בד בארץ ישראל",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/18/%d7%91%d7%aa%d7%99-%d7%91%d7%93-%d7%91%d7%90%d7%a8%d7%a5-%d7%99%d7%a9%d7%a8%d7%90%d7%9c/",
+   "excerpt": "במהלך טיול או ריצה הסטוריים אנו פוגשים שרידים רבים של בתי בד. תמיד עולה השאלה מה הקשר בין הממצאים שנשארו בשטח לאופן הפעולה של בית הבד. בפוסט זה אנסה לספק את ההקשר בית-בד הוא מתקן ששימש בעת העתיקה להפקת ויצור שמן זית.פירושה של המילה “בד” הוא",
+   "date": "2024-12-18",
+   "categories": [
+    304001430
+   ],
+   "types": [
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 4954,
+   "title": "פלמחים ויבנה ים",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/15/%d7%a4%d7%9c%d7%9e%d7%97%d7%99%d7%9d-%d7%95%d7%99%d7%91%d7%a0%d7%94-%d7%99%d7%9d/",
+   "excerpt": "יבנה-ים הייתה עיר נמל עתיקה מתקופת הברונזה המאוחרת והתקופה ההלניסטית, הממוקמת על חוף הים התיכון, סמוך לשפך נחל שורק באזור קיבוץ פלמחים של ימינו, ושימשה מרכז מסחרי חשוב לאורך הדורות. קובי שאל אותי קצת מידע שאפשר לספר על האיזור הסמוך למקום עב",
+   "date": "2024-12-15",
+   "categories": [
+    84613187,
+    149273126,
+    768297368,
+    786886736,
+    772142953
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/320963894"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/buDm9LE2LP"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/323395563"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4927,
+   "title": "ריצת שטח במחנה סירקין RAF כנף 12",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/12/12/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%9e%d7%97%d7%a0%d7%94-%d7%a1%d7%99%d7%a8%d7%a7%d7%99%d7%9f-raf-%d7%9b%d7%a0%d7%a3-12/",
+   "excerpt": "מחנה סירקין, כנף 12, בסיס אלון, RAF Petah Tiqva שכן בפתח תקווה. הבסיס גבל בשכונות יוספטל וקריית אלון, עמישב וכפר סירקין ונחל שילה. בשנת 2021 פוּנה הבסיס ובנובמבר 2022 החלה הריסתו (למעט מספר מבנים לשימור) והכנת שטחו להקמת שכונת מגורים. מסלול",
+   "date": "2024-12-12",
+   "categories": [
+    35176,
+    772142959,
+    768297368,
+    786886736,
+    68850
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/19dJJaREqB"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4746,
+   "title": "רשימת ריצות קרובות…",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/10/29/%d7%a8%d7%a9%d7%99%d7%9e%d7%aa-%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%a7%d7%a8%d7%95%d7%91%d7%95%d7%aa/",
+   "excerpt": "רשימה של המקומות הבאים לריצה נחל צלמון https://connect.garmin.com/app/course/418693321 https://israelhiking.osm.org.il/share/0TxuV9wFf8 איזור הגליל התחתוןhttps://mapeak.com/share/uwQMsuIe4j סובב מצדה ריצת דרכי הבשמים הדרומיות – אורחן מור לת",
+   "date": "2024-10-29",
+   "categories": [
+    775535362
+   ],
+   "types": [
+    "מסלול בתכנון"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/app/course/418693321"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/0TxuV9wFf8"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/uwQMsuIe4j"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/pkhD2l9ytd"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4610,
+   "title": "מסלול אמות המים הקדומות לקיסריה",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/10/25/%d7%a9%d7%91%d7%99%d7%9c-%d7%90%d7%9e%d7%95%d7%aa-%d7%94%d7%9e%d7%99%d7%9d-%d7%9c%d7%a7%d7%99%d7%a1%d7%a8%d7%99%d7%94/",
+   "excerpt": "קיסריה לא הייתה רק עיר – היא הייתה פלא הנדסי. במשך כמעט 1,300 שנה, מייסודה על ידי הורדוס ועד הריסתה בידי הסולטאן הממלוכי ביברס, שרדה העיר עליות וירידות. בתקופה הרומית והביזנטית היא שימשה כבירת הפרובינקיה פלסטינה – עיר גדולה ותוססת. אבל עיר ",
+   "date": "2024-10-25",
+   "categories": [
+    786886753,
+    768297368,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/5XnW9OX67U"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/H4Mq4P1nND"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/Njh6w4WA8z"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4479,
+   "title": "מסלול אמות המים הקדומות בואדי קלט",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/10/20/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%90%d7%9e%d7%95%d7%aa-%d7%94%d7%9e%d7%99%d7%9d-%d7%94%d7%a7%d7%93%d7%95%d7%9e%d7%95%d7%aa/",
+   "excerpt": "מסלול אמות המים הקדומות בנחל קלט הוא חוויה שמחברת בין ריצה בטבע המדברי של מדבר יהודה לבין הצצה מרתקת למערכת הנדסית עתיקה שהובילה מים אל מבצר קיפרוס, ששלט על הדרך מירושלים ליריחו. לאורך הערוץ מתגלים קטעי אמת מים, קירות תמך וגשרים עתיקים שנבנ",
+   "date": "2024-10-20",
+   "categories": [
+    84613187,
+    768297368,
+    772142953,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/mNQRwKwIUP"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/bm2qxRsvpJ"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/f42rNWMFSO"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4491,
+   "title": "מסלול שלושת המבצרים של עמק איילון",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/10/16/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%a9%d7%9c%d7%95%d7%a9%d7%aa-%d7%94%d7%9e%d7%91%d7%a6%d7%a8%d7%99%d7%9d-%d7%a9%d7%9c-%d7%a2%d7%9e%d7%a7-%d7%90%d7%99%d7%99%d7%9c%d7%95%d7%9f/",
+   "excerpt": "ממש לא ניתן לגשר על הפער העצום שקיים בין שלושת המבצרים מבחינת תקופות והסטוריה אבל העובדה ששלושתם נמצאים באיזורי שליטה של עמק איילון מאפשר גם לבצע מסלול שעובר דרך שלושתם. פוסט זה בפועל מרכז מספר מסלולים שיש באיזור שחלקם עוברים רק במבצר אחד. ",
+   "date": "2024-10-16",
+   "categories": [
+    786886720,
+    768297368,
+    786886736,
+    772142948,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/isyk0RKH2B"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/12611154517"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/314418657"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/gCRgQN45dK"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/VJqYiVhCQi"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/11990521563"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/283104404"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4418,
+   "title": "שיטוטים בעמק האלה ופארק עדולם",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/09/19/%d7%a9%d7%99%d7%98%d7%95%d7%98%d7%99%d7%9d-%d7%91%d7%a2%d7%9e%d7%a7-%d7%94%d7%90%d7%9c%d7%94-%d7%95%d7%a4%d7%90%d7%a8%d7%a7-%d7%a2%d7%93%d7%95%d7%9c%d7%9d/",
+   "excerpt": "פארק עֲדֻלָּם, או בשמו המלא פארק מערות עדולם, הוא פארק במזרח שפלת יהודה בחבל עדולם, המכיל שרידים ארכאולוגיים מתקופות שונות. הפארק נקרא על שם העיר המקראית עֲדֻלָּם, הנזכרת בתנ”ך, ומזוהה בתל הנמצא בתחומי הפארק. הכשרת הפארק החלה לאחר שהושלמה ג",
+   "date": "2024-09-19",
+   "categories": [
+    84613187,
+    786886720,
+    768297368,
+    786886736
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/1kk9Bs41nF"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/308749989"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4361,
+   "title": "אל מערכת מערות חורבת עמודה",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/09/15/%d7%90%d7%9c-%d7%9e%d7%a2%d7%a8%d7%9b%d7%aa-%d7%9e%d7%a2%d7%a8%d7%95%d7%aa-%d7%97%d7%95%d7%a8%d7%91%d7%aa-%d7%a2%d7%9e%d7%95%d7%93%d7%94/",
+   "excerpt": "קובי (קוקו טריפ) שלח לי תמונה של עמודים גדולים במערה מפוסט של חיים חבשוש (חשמב”א), שנראות כמו סצנה הלקוחה מהכניסה למוריה בשר הטבעות, וזה הוביל לתכנון ריצה לשם ביום שבת (המקום נמצא בלב שטח האש של בא”פ לכיש). הריצה עצמה די סתמית כשמגיעים מצפו",
+   "date": "2024-09-15",
+   "categories": [
+    84613187,
+    768297368,
+    786886736,
+    352233841
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/zGGWM7wCvy"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/307330382"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/440635184"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/YgRk5qyh14"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3018,
+   "title": "ריצה אורבנית הסטורית בתל אביב יפו",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/09/04/%d7%a8%d7%99%d7%a6%d7%94-%d7%90%d7%95%d7%a8%d7%91%d7%a0%d7%99%d7%aa-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%aa-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%99%d7%a4%d7%95/",
+   "excerpt": "ריצה אורבנית בתל אביב שעוברת בהרבה מאוד אתרים הסטוריים ארכיאולוגיים מתקופת הברזל עד ימנו. מקומות מיוחדים ורומנטיים. אין ממש אפשרות אחת לרוץ את הריצה האורבנית ההיסטורית בתל אביב יפו. אומרים על ירושלים שהיא עיר שחוברה לה יחדיו אבל כשרצים בתל ",
+   "date": "2024-09-04",
+   "categories": [
+    35176,
+    786886756,
+    772142959,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/CUiiBpUNXK"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4270,
+   "title": "סופ”ש ריצות שטח בקפריסין ספטמבר 2024",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/08/27/%d7%a1%d7%95%d7%a4%d7%a9-%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%a7%d7%a4%d7%a8%d7%99%d7%a1%d7%99%d7%9f-%d7%a1%d7%a4%d7%98%d7%9e%d7%91%d7%a8-2024/",
+   "excerpt": "זו הפעם השניה שאני קובע סופ”ש לריצות שטח בקפריסין. התכנון של הסופ”ש כלל חזרה על מספר מסלולים שעשיתי כבר מספר פעמים וגם מספר תכנונים שלא יצאו לפועל ויידחו לפעם אחרת.הזמנתי מראש רכב בחברת Budget בנמל התעופה בלרנקה דרך האתר rentalcars.com. אני",
+   "date": "2024-08-27",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/268160736"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/11375508656"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/271272119"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/11378601421"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/10201270257"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4179,
+   "title": "מציאת מקומות לא ידועים",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/08/12/%d7%9e%d7%a6%d7%99%d7%90%d7%aa-%d7%9e%d7%a7%d7%95%d7%9e%d7%95%d7%aa-%d7%9c%d7%90-%d7%99%d7%93%d7%95%d7%a2%d7%99%d7%9d/",
+   "excerpt": "במהלך חקר ההסטוריה ומסלולי הריצה ההסטוריים אני פוגש מקומות ושמות אתרים שדווח עליהם בעבר על ידי מגלי ארצות ואיזורים אך כיום אין הבנה למיקומם. חלק מהמקומות מוזכרית בתנ”ך חלק במגילות שונות וחלק בספרי מסע שאני אוסף. הפוסט הזה נועד לשמש כרשימה ב",
+   "date": "2024-08-12",
+   "categories": [
+    304001430,
+    768297223
+   ],
+   "types": [
+    "אתר ארכיאולוגי",
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 4193,
+   "title": "הארץ והספר – מרכז פלשתינה (ארץ ישראל) ופיניקיה",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/08/12/%d7%90%d7%a8%d7%a5-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%95%d7%94%d7%aa%d7%a0%d7%9a-the-land-and-the-book/",
+   "excerpt": "המטרה של הפוסט הזה לתרגם את הספר מרכז פלשתינה (ארץ ישראל) ופיניקיה ולמפות את האתרים ומיקומם ירושלים עד בית לחם.בית לחם לאל בירה.אל בירה לשכם.שומרון והשומרונים – שכם.שכם לזרין.זרין לחיפה.חיפה עד עכו.עכו עד נצרת.מנצרת לטבריה.טבריה.טבריה To ‘A",
+   "date": "2024-08-12",
+   "categories": [
+    304001430,
+    768297223
+   ],
+   "types": [
+    "אתר ארכיאולוגי",
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Qvj7Hyh7xW"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4127,
+   "title": "צפון מערב ירושלים NW-JLM",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/07/23/nw-jlm/",
+   "excerpt": "התחלה מעמק הארזים, איזור הכפר קולוניה והכרמים, דרך שביל האופניים לכוון גשר החבלים התלוי, לכוון הספורטק, מחלף הר חוצבים, נחל צופים (הואדי החום) שהיה קו הגבול עם ממלכת ירדן עד 67, דרך מערת קבורה מסוף בית שני ובור מים עם סולם, מעבר לכוון שועפט",
+   "date": "2024-07-23",
+   "categories": [
+    84613187,
+    786886720,
+    21304131,
+    768297368,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/bMQRWdzrGT"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/rcRZlgw5DX"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/BYvYuiYWGx"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4103,
+   "title": "אולטרה רב יומי לאורך חומת אדריאנוס",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/07/17/%d7%90%d7%95%d7%9c%d7%98%d7%a8%d7%94-%d7%a8%d7%91-%d7%99%d7%95%d7%9e%d7%99-%d7%9c%d7%90%d7%95%d7%a8%d7%9a-%d7%97%d7%95%d7%9e%d7%aa-%d7%90%d7%93%d7%a8%d7%99%d7%90%d7%a0%d7%95%d7%a1/",
+   "excerpt": "חומת אדריאנוס, אתר מורשת עולמית של אונסק”ו, היא הרבה יותר משריד מתפורר של האימפריה הרומית. זהו מסע מרתק בזמן, עדות לעוצמת ההנדסה הרומית וחלון לחיי החיילים ששמרו על הגבול הצפוני. החומה, הנמתחת לאורך 117 קילומטרים (73 מיילים) בצפון אנגליה מחו",
+   "date": "2024-07-17",
+   "categories": [
+    180233145,
+    768297416
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 4060,
+   "title": "אל עין פרת ומאה שנים חזרה בזמן",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/07/13/%d7%90%d7%9c-%d7%a2%d7%99%d7%9f-%d7%a4%d7%a8%d7%aa-%d7%95%d7%9e%d7%90%d7%94-%d7%a9%d7%a0%d7%99%d7%9d-%d7%97%d7%96%d7%a8%d7%94-%d7%91%d7%96%d7%9e%d7%9f/",
+   "excerpt": "ואדי קלט מככב זה כבר יותר ממאה שנים כמקור מים חיים לתושבי האיזור בפרט וירושלים בכלל. בשנות המנדט הבריטי הוקמו כחלק ממפעלי המים של ירושלים תחנות שאיבה אל העיר. הריצה הפעם התמקדה במעבר בין הישוב אלון אל עין פרת ומנזר חריטון על גדותיו מסלול מה",
+   "date": "2024-07-13",
+   "categories": [
+    772142959,
+    768297368,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/usO2AncnYQ"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 4028,
+   "title": "מפעלי המים של ירושלים",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/07/13/%d7%9e%d7%a4%d7%a2%d7%9c%d7%99-%d7%94%d7%9e%d7%99%d7%9d-%d7%a9%d7%9c-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d/",
+   "excerpt": "מבני המשאבות והבריכות של מפעלי המים של ירושלים (Jerusalem Water Works): התמונות משנת 1934 מבנה המשאבות ומאגר המים התת קרקעי מקור תמונות נוספות ניתן למצא פה מאגר המים בניין המנהלה של תחנת השאיבה אתר ראש העין באר רומאית מבנה המשאבות מקור מפעל",
+   "date": "2024-07-13",
+   "categories": [
+    304001430,
+    786886720,
+    772142959
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 3970,
+   "title": "מעלה רומאים כנקודת עליה לצורך ירידה",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/07/11/%d7%9e%d7%a2%d7%9c%d7%94-%d7%a8%d7%95%d7%9e%d7%90%d7%99%d7%9d-%d7%9b%d7%a0%d7%a7%d7%95%d7%93%d7%aa-%d7%a2%d7%9c%d7%99%d7%94-%d7%9c%d7%a6%d7%95%d7%a8%d7%9a-%d7%99%d7%a8%d7%99%d7%93%d7%94/",
+   "excerpt": "בתקופה הרומית הדרך לירושלים עברה מאמאוס. הדרך כולה נסללה מאמאוס לכיוון אבו-גוש, חצתה את אפיק נחל שורק במוצא, עלתה בקטע מעלה הרומאים לגבעת שאול, לגבעת רם ודרך שער יפו לירושלים. הדרך נסללה בדומה לטכניקה המקובלת: ניקוי וישור התוואי, הנחת אבני ",
+   "date": "2024-07-11",
+   "categories": [
+    786886720,
+    768297368,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/BYvYuiYWGx"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/SMSELUfixy"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/t45mUHjuB2"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3880,
+   "title": "רב יומי בצפון ספרד",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/06/05/%d7%a8%d7%91-%d7%99%d7%95%d7%9e%d7%99-%d7%91%d7%a6%d7%a4%d7%95%d7%9f-%d7%a1%d7%a4%d7%a8%d7%93/",
+   "excerpt": "בהכנה https://www.alltrails.com/explore/trail/spain/lleida/sierra-de-sant-gervas https://www.alltrails.com/explore/trail/spain/lleida/bonansa-buira https://www.alltrails.com/trail/france/aude/boucle-d-aragon https://www.wikiloc.com/trails/h",
+   "date": "2024-06-05",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 3795,
+   "title": "שוטטות ונוף כחול בסובב אפולוניה היא ארסור",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/05/26/%d7%a9%d7%95%d7%98%d7%98%d7%95%d7%aa-%d7%95%d7%a0%d7%95%d7%a3-%d7%9b%d7%97%d7%95%d7%9c-%d7%91%d7%a1%d7%95%d7%91%d7%91-%d7%90%d7%a4%d7%95%d7%9c%d7%95%d7%a0%d7%99%d7%94-%d7%94%d7%99%d7%90-%d7%90%d7%a8/",
+   "excerpt": "“קטעים עצומים של חומות , בעובי בלתי רגיל , המהווים כמין מכלול מוצק בזכות חוזק המלט המלכד את האבנים , מונחים בהיפוך פה ושם הן בצד היבשה והן בצד הים – בצד זה מושלכים הם לאורך המדרון התלול של הצורים , כתוצאה מפעולת חתירה או מרעידת אדמה” . כך ת",
+   "date": "2024-05-26",
+   "categories": [
+    786886753,
+    768297368,
+    772142948
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/SUnAXYVuBS"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3538,
+   "title": "סופ”ש ריצות שטח בקפריסין מאי 2024",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/04/28/%d7%a1%d7%95%d7%a4%d7%a9-%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%a7%d7%a4%d7%a8%d7%99%d7%a1%d7%99%d7%9f-%d7%9e%d7%90%d7%99-2024/",
+   "excerpt": "אחרי מספר לא קטן של פעמים בהם שהיתי ורצתי בשבילי הרי הטרודוס מבחינתי לחזור לשם זה כמו לרוץ באיזור הבית. המסלולים תמיד מזמינים שלל חוויות מיוחדות בשילוב הנופים והאנשים המיוחדים של האי השכן https://tinyurl.com/TroodosTrailRunWeekend מזה מספר ",
+   "date": "2024-04-28",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/268160736"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/11375508656"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/271272119"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/11378601421"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/10201270257"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/268161043"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/268162909"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/11382585316"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/268161448"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/11384733778"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/268163152"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3003,
+   "title": "הציוד שלי לריצות שטח",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/04/24/%d7%94%d7%a6%d7%99%d7%95%d7%93-%d7%a9%d7%9c%d7%99-%d7%9c%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%a9%d7%98%d7%97/",
+   "excerpt": "לכל אחד יש את הציוד שלו שגם משתנה לאורך הזמן מבחינת ההכירות והנוחות. פה אני מפרט את הציוד שאני עושה בו שימוש. נעלי ריצה: Vibram Fivefingers V-Trail 2.0 מכנסי \\ טייץ ריצה: 2XU MCS RUN – LEGGING HOMME BLACK/GOLDRUNNERINN SEARCHEBAY SEARCH חול",
+   "date": "2024-04-24",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 3398,
+   "title": "מרתון החולות של יוסי יהלום",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/04/14/%d7%9e%d7%a8%d7%aa%d7%95%d7%9f-%d7%94%d7%97%d7%95%d7%9c%d7%95%d7%aa-%d7%a9%d7%9c-%d7%99%d7%95%d7%a1%d7%99-%d7%99%d7%94%d7%9c%d7%95%d7%9d/",
+   "excerpt": "marathon des sables – מרתון החולות הוא אולטרה מרתון האורך שישה ימים, למרחק של 250 ק”מ, שזה בערך אורכם של שישה מרוצי מרתון רגילים. השלב הארוך ביותר הוא באורך של 85.3 ק”מ. מרתון החולות מתקיים מדי שנה בדרום מרוקו, במדבר סהרה. הוא נחשב למירוץ ה",
+   "date": "2024-04-14",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 3356,
+   "title": "ריצת שטח סביב הר מונטסראט בספרד",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/04/13/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%a1%d7%91%d7%99%d7%91-%d7%94%d7%a8-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%a8%d7%90%d7%98-%d7%91%d7%a1%d7%a4%d7%a8%d7%93/",
+   "excerpt": "מונטסראט הוא רכס הרים קסום רב פסגות ליד ברצלונה, ספרד. בהר נמצא המנזר הבנדיקטיני, סנטה מריה דה מונטסראט. האבן מההר שימשה לבניית סגרדה פמיליה. הפסגות העיקריות הן סנט ג’רוני (1,236 מ’), מונטגרוס (1,120 מ’) ולס אגול (903 מ’). “מונסראט” פירושו ",
+   "date": "2024-04-13",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/5616653570"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/5616705498"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 8540,
+   "title": "מסלולי ריצה הסטוריים לאורך אמות המים הקדומות בארץ ישראל",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/04/10/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%99%d7%9d-%d7%9c%d7%90%d7%95%d7%a8%d7%9a-%d7%90%d7%9e%d7%95%d7%aa-%d7%94%d7%9e%d7%99%d7%9d-%d7%94/",
+   "excerpt": "מסלולי ריצת השטח ההסטוריים לאורך אמות המים הקדומות נולדו ביום שמצאתי את עצמי עומד על גשר אמת המים האומאי בנחל פרת. העוצמה של הגשר הענק הזה, מהיכן הובלו המים ולאן, מי בנה ומתי ומה היעד הסופי של המים. שאלות רבות שלא בטוח שרובינו חושבים עליהם.",
+   "date": "2024-04-10",
+   "categories": [
+    788570601
+   ],
+   "types": [
+    "מחקר ופרויקטים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 3334,
+   "title": "איך ירושלים נוצחה",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/03/26/%d7%90%d7%99%d7%9a-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d-%d7%a0%d7%95%d7%a6%d7%97%d7%94/",
+   "excerpt": "תרגום ספרו של W.T. Massey מקור פרק י”ב. מבט לעבר ירושלים ב-14 לחודש, הדיוויזיה הרכובה של אנז”ק כללה רק את חטיבת הרובאים הרכובים של ניו זילנד ואת הגדוד האוסטרלי הראשון של חיל הפרשים הקלים. האוסטרלים היו, בערב, בתוך מטעי הזיתים הצפופים מדרום ",
+   "date": "2024-03-26",
+   "categories": [
+    786886720,
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/jGkE7C6PlG"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3313,
+   "title": "דרך הבשמים הצפונית חצבה -ממשית – באר שבע",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/03/18/%d7%93%d7%a8%d7%9a-%d7%94%d7%91%d7%a9%d7%9e%d7%99%d7%9d-%d7%94%d7%a6%d7%a4%d7%95%d7%a0%d7%99%d7%aa-%d7%97%d7%a6%d7%91%d7%94-%d7%91%d7%90%d7%a8-%d7%a9%d7%91%d7%a2/",
+   "excerpt": "דרכי הבשמים הנבטיות בארץ ישראל היו רשת של דרכים שחיברו בין הישובים השונים שהיו על התוואי. לא הייתה דרך אחת בלבד אלא מספר דרכים שהתקיימו בין היישובים ואפשרו מעבר לכוון נמל עזה. מסלול ריצה באיזור ממשית",
+   "date": "2024-03-18",
+   "categories": [
+    8602639,
+    768297368,
+    352233841
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/2nxLSqXh2z"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3090,
+   "title": "ממלכת הנבטים עבדת-סובוטה",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/03/04/%d7%9e%d7%9e%d7%9c%d7%9b%d7%aa-%d7%94%d7%a0%d7%91%d7%98%d7%99%d7%9d-%d7%a2%d7%91%d7%93%d7%aa-%d7%a1%d7%95%d7%91%d7%95%d7%98%d7%94/",
+   "excerpt": "מי שמבין מה חשיבותן של דרכי הבשמים הנבטיות, מבין גם כיצד הנבטים שהיו אדוני המדבר ולמדו כיצד להנדס את המדבר לצרכיהם. מפעלי המים הגדולים שלהם במדבר נשארו על תילם במשך 2000 השנים האחרונות ועדיין פעילים למדי. Avdat-Sobota-Kingdom יצא לי פעמים ל",
+   "date": "2024-03-04",
+   "categories": [
+    8602639,
+    768297368,
+    352233841
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/252238016"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/zoyfnDoHyW"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3072,
+   "title": "ריצה בנחל נרבתא",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/03/04/%d7%a8%d7%99%d7%a6%d7%94-%d7%91%d7%a0%d7%97%d7%9c-%d7%a0%d7%a8%d7%91%d7%aa%d7%90/",
+   "excerpt": "לנוסעים בכביש שש לכוון צפון, קצת לפני שמגיעים לצומת עירון וחריש אנו עוברים גשר מעל עמק רחב בשם נחל נרבתה. השם מזכיר עיר ששכנה לא רחוק משם בימי בית שני ונחרבה על ידי הרומאים בימי המרד הגדול. מסלול מתוכנן מסלול בפועל מסלולים נוספים באיזור: סו",
+   "date": "2024-03-04",
+   "categories": [
+    84613187,
+    786886753,
+    768297368,
+    786886736,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/248886243"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/DDnSgj8Fg6"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/QGZtaMFVf6"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2253,
+   "title": "ריצה בתוואי נחל איילון המערבי",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/02/16/%d7%a8%d7%99%d7%a6%d7%94-%d7%91%d7%aa%d7%95%d7%95%d7%90%d7%99-%d7%a0%d7%97%d7%9c-%d7%90%d7%99%d7%99%d7%9c%d7%95%d7%9f-%d7%94%d7%9e%d7%a2%d7%a8%d7%91%d7%99/",
+   "excerpt": "נַחַל אַיָּלוֹן היה בעבר נחל איתן וכיום הוא נחל אכזב. מוצאו בהרי יהודה, דרומית לרמאללה, והוא נשפך לנחל הירקון בתל אביב. אורכו הכולל של הנחל הוא כחמישים קילומטר. הנחל היה מוכר בעבר בשמו הערבי: וָאדִי מוּסְרָרָה (מוצררה). בעונות הקיץ ניתן להכ",
+   "date": "2024-02-16",
+   "categories": [
+    35176,
+    786886756,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/186642661"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2880,
+   "title": "אולטרה סובב סהל אלבטוף (בקעת בית נטופה)",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/02/04/%d7%a8%d7%99%d7%a6%d7%94-%d7%91%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%91%d7%a7%d7%a2%d7%aa-%d7%91%d7%99%d7%aa-%d7%a0%d7%98%d7%95%d7%a4%d7%94/",
+   "excerpt": "בקעת בית נטופה (סהל אלבטוף) מהווה מרחב ייחודי המשלב בין מסורות, חקלאות, אקולוגיה, הרכב אוכלוסיות מגוון ומורשת תרבותית ארוכת שנים. בחורפים גשומים הבקעה מתמלאת מים ולאור חוסר אפשרויות הניקוז מתהווים לאגם רחב מימדים ומרשים. אל-בטוף הוא השם הער",
+   "date": "2024-02-04",
+   "categories": [
+    775535362,
+    779204859
+   ],
+   "types": [
+    "מסלול בתכנון"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/bsAcxDoSLy"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/249305732"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/k6K9Rni4o7"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/UB8pZtRCKG"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/gaMweRx6ME"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/h38Br4DBbT"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/YCFF649Mt1"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2754,
+   "title": "סובב מצדה",
+   "url": "https://runningandabitofhistory.wordpress.com/2024/01/01/%d7%a1%d7%95%d7%91%d7%91-%d7%9e%d7%a6%d7%93%d7%94/",
+   "excerpt": "ריצה סביב מצדה אינה ריצת שטח בלבד אלא ריצה בתוואי המדבר וההסטוריה. שכן התוואי שעוברים לפחות בחלקו מקפל בתוכו את כל שלבי המלחמה של היהודים ברומאים. היהודים שהיו נצורים במצדה חיו חיי חופש למרות שהיו נצורים על ידי הרומאים. עליה למעלה אלעזר למח",
+   "date": "2024-01-01",
+   "categories": [
+    84613187,
+    25076952,
+    8755344,
+    768297368,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/du3fyO95uq"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2556,
+   "title": "שם נמצאים אוצרות סגולתה – הורקניה",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/12/26/%d7%a9%d7%9d-%d7%a0%d7%9e%d7%a6%d7%90%d7%99%d7%9d-%d7%90%d7%95%d7%a6%d7%a8%d7%95%d7%aa-%d7%a1%d7%92%d7%95%d7%9c%d7%aa%d7%94-%d7%94%d7%95%d7%a8%d7%a7%d7%a0%d7%99%d7%94/",
+   "excerpt": "הורקניה היא מיקרוקוסמוס של תולדות הארץ: מראשית כמבצר מלכותי של בית חשמונאי, דרך מאבקי מלוכה, פלישות זרות, שלטון הורדוס והרומאים, ועד שדה קרב במרד הגדול. בין המגדלים והאולמות של הורקניה ניכרים הד מלכי החשמונאים, של הורדוס הערמומי, ושל לוחמי ",
+   "date": "2023-12-26",
+   "categories": [
+    496106126,
+    84613187,
+    25076952,
+    8755344,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/BPAA5MAS4O"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2514,
+   "title": "מעלות ראש עין פשחה",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/12/13/%d7%9e%d7%a2%d7%9c%d7%95%d7%aa-%d7%a8%d7%90%d7%a9-%d7%a2%d7%99%d7%9f-%d7%a4%d7%a9%d7%97%d7%94/",
+   "excerpt": "מפלס ים המלח היה גבוה משמעותית בימי בית שני ומצוק ראס-פשח’ה (מצוק העתקים). השביל הצר שהיה באותה תקופה היה נחסם תדיר והיה מצריך בשביל הקדום שנקרא “מעלה ראש עין פשח’ה”. השביל טיפס לראש המצוק והתפצל לשני סעיפים: הראשון הוביל לבקעת הורקניה, והש",
+   "date": "2023-12-13",
+   "categories": [
+    84613187,
+    25076952,
+    8755344,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/HcwVGIbWcK"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2269,
+   "title": "ריצה אל שטקנברג (המונפורט)",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/12/10/%d7%a8%d7%99%d7%a6%d7%94-%d7%90%d7%9c-%d7%a9%d7%98%d7%a7%d7%a0%d7%91%d7%a8%d7%92-%d7%94%d7%9e%d7%95%d7%a0%d7%a4%d7%95%d7%a8%d7%98/",
+   "excerpt": "ריצה וטיול בנחל כזיב היא חוויה מיוחדת מאוד מאחר והמקום די נשאר כפי שהיה לפני 800 שנים בתקופה הצלבנית אז המסדר הטווטוני הגרמני שלט במקום וגם שמר שם את אוצרותיו לפני שנאלץ לנטוש את המקום ולעבור לעיר עכו מבצר מונפור על יופיו הטבעי, ביצוריו המר",
+   "date": "2023-12-10",
+   "categories": [
+    768297368,
+    772142948,
+    779204856
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/dxzkgrxbGz"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/CkqzdAr9Vj"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2379,
+   "title": "ריצת שטח למבצר האחרון של פלשתינה (ארץ ישראל) – מצדה בכרמל",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/10/05/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%9c%d7%9e%d7%91%d7%a6%d7%a8-%d7%94%d7%90%d7%97%d7%a8%d7%95%d7%9f-%d7%a9%d7%9c-%d7%a4%d7%9c%d7%a9%d7%aa%d7%99%d7%a0%d7%94-%d7%90%d7%a8%d7%a5-%d7%99%d7%a9/",
+   "excerpt": "הכל התחיל במאמר שקראתי פעם על 200 ימי האימה בתקופת המנדט הבריטי בפלשתינה (א”י) ומלחמת העולם השנייה. המושג – “200 ימי האימה” קשורים לתקופה מאביב 1942 עד נובמבר 1942, כאשר אפריקה קורפס הגרמנית בפיקודו של הגנרל ארווין רומל פנה מזרחה לעבר תעלת ",
+   "date": "2023-10-05",
+   "categories": [
+    786886753,
+    772142959,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/vqZ7OvBdll"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2323,
+   "title": "ריצות ביער השחור",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/08/14/%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%91%d7%99%d7%a2%d7%a8-%d7%94%d7%a9%d7%97%d7%95%d7%a8/",
+   "excerpt": "היער אינו באמת שחור אלא אפל. הרומאים העניקו לרכס ההרים את השם “היער השחור” בגלל עצי המחט הדחוסים בצפיפות – שהם ירוקים כהים מאוד – שנמצאים באזור. היער בעצם לא שחור כשמסתכלים עליו, אבל הרומאים הרגישו שהוא מפחיד וחשוך כי שום אור לא נראה מבעד ל",
+   "date": "2023-08-14",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/9516106495"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/9530572219"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/9547289870"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 268,
+   "title": "מסלול סביב שמורת הדום השומרון במקומות שאינם שמורת טבע סגורה",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/03/18/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%a1%d7%91%d7%99%d7%91-%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%94%d7%93%d7%95%d7%9d-%d7%94%d7%a9%d7%95%d7%9e%d7%a8%d7%95%d7%9f-%d7%91%d7%9e%d7%a7%d7%95%d7%9e%d7%95%d7%aa/",
+   "excerpt": "שמורת הטבע של הדום השומרון נסגרה מסיבה לא ברורה בפני כל תנועה גם רגלית. שמורת טבע שהיא גם שטח אש. לא ברור… במשך שנים שמורת הטבע הייתה עבורי אסקפיזם קרוב מאוד לטבע מהאורבניות של איזור גוש דן. האיזור קרוב מאוד למרכז אבל עם ייחודיות של טבע ראש",
+   "date": "2023-03-18",
+   "categories": [
+    84613187,
+    768297368,
+    786886736
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/fZ4u6OktSI"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/242800597"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/qi3tMLBXTH"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/wL6avuZvvW"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2226,
+   "title": "מסלול תעלות ומשלטים",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/03/10/%d7%93%d7%a8%d7%9b%d7%99-%d7%94%d7%9e%d7%a9%d7%9c%d7%98%d7%99%d7%9d-%d7%94%d7%93%d7%a8%d7%95%d7%9e%d7%99%d7%99%d7%9d-%d7%95%d7%94%d7%a6%d7%a4%d7%95%d7%a0%d7%99%d7%99%d7%9d-%d7%91%d7%9e%d7%a2%d7%a8/",
+   "excerpt": "איזור באב אל וואד מהווה תוואי גיאוגרפי מיוחד של רכסי הרים ושיחק תפקיד מרכזי במלחמת הקוממיות להקמת מדינת ישראל. האיזור עצמו כולל בתוכו את איזור פארק קנדה, שער הגיא, שלוחת המשלטים הדרומיים והצפוניים (כולל דרך דיפנבייקר) לרצי השטח המסלול כולל ",
+   "date": "2023-03-10",
+   "categories": [
+    786886720,
+    35176,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/7o2x5QOZ4E"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/z54Y9m2FHj"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/y1Gs5nDbMd"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/1XTTkveGII"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2071,
+   "title": "ריצה באיזור ממשית",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/02/09/%d7%a8%d7%99%d7%a6%d7%94-%d7%91%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%9e%d7%9e%d7%a9%d7%99%d7%aa/",
+   "excerpt": "דרכי הבשמים הנבטיות עברו במספר מסלולים מרשימים למדי. ממשית היא אחת מהערים הצפוניות בממלכת הנבטים וככזו גם הייתה מוקפת חומה להגנה. אודות ממשית (מקור) ממְשית הייתה עיר נבטית ששמשה תחנת מעבר ועיר חקלאות על ציר הדרך שירדה לערבה מהרי אדום, עלתה ",
+   "date": "2023-02-09",
+   "categories": [
+    8602639,
+    768297368,
+    352233841
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/ZVStr9i5GM"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 2024,
+   "title": "ואדי וחיתה (הסכין) והר הכוכב",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/02/04/%d7%95%d7%90%d7%93%d7%99-%d7%95%d7%97%d7%99%d7%aa%d7%94/",
+   "excerpt": "מסלול מעגלי של 19 ק”מ בתוואי קשה אבל מיוחד באיזור המזרחי של ספר מדבר יהודה נחל ווחיתה הינו נחל אכזב הזורם לאחר גשמים טובים בחורף. בימים נטולי גשם מומלץ לטייל בו. זהו מסלול בעל אופי של קניון שבחלקו רחב ובחלקיו האחריו צר , בייחוד היכן שיש בו ",
+   "date": "2023-02-04",
+   "categories": [
+    84613187,
+    768297368,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/214dl9vEnq"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/8536299038"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1998,
+   "title": "הר ערקוב מחייה וחרוטות הסלע הנבטיות",
+   "url": "https://runningandabitofhistory.wordpress.com/2023/01/27/%d7%94%d7%a8-%d7%a2%d7%a8%d7%a7%d7%95%d7%91-%d7%9e%d7%97%d7%99%d7%99%d7%94-%d7%95%d7%97%d7%a8%d7%95%d7%98%d7%95%d7%aa-%d7%94%d7%a1%d7%9c%d7%a2-%d7%94%d7%a0%d7%91%d7%98%d7%99%d7%95%d7%aa/",
+   "excerpt": "איזור העיר עבדת היה מיושב בצפיפות החל מהמאה השניה לפני הספירה ועד המאה הרביעית לאחריה. כמעט 600 שנים של פיתוח עירוני והעורף החקלאי הייחודי של הנבטים. בריצה באיזור כיום לאחר 1400 שנה מאז עדיין ניכרים סימנים ועדויות של החיים שלהם ושל המוות. ה",
+   "date": "2023-01-27",
+   "categories": [
+    8602639,
+    768297368,
+    352233841
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/f5I7wrZmlg"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1912,
+   "title": "ריצה אל סוזכים (ח’ אל קוסייר) באיזור מצוקי דרגות",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/12/31/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99%d7%9d-%d7%91%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%9e%d7%a6%d7%95%d7%a7%d7%99-%d7%93%d7%a8%d7%92%d7%95%d7%aa/",
+   "excerpt": "לפני שבועיים השתתפתי בחפירת הצלה ארכיאולוגית במצוקי דרגות, והיה ברור לי שזהו יעד לגיטימי כעת לחקר מדברי. לפני שבועיים השתתפתי בחפירת הצלה ארכיאולוגית במצוקי דרגות, והיה ברור לי שזהו יעד לגיטימי כעת לחקר מדברי.היעד הרשמי של היום, היה מקום בש",
+   "date": "2022-12-31",
+   "categories": [
+    496106126,
+    25076952,
+    8755344,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/1tJBc15GPF"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/OhNKfQyauy"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/141564036"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/2bRwoz2leW"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/141642342"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/DmjmRNxWfR"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/141563786"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/3943797729"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Dnz24fjkMT"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/routes/3046035630299931298?v2=true"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1664,
+   "title": "ריצת דרכי הבשמים הנבטיות של ירדן",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/12/04/%d7%a8%d7%99%d7%a6%d7%aa-%d7%93%d7%a8%d7%9b%d7%99-%d7%94%d7%91%d7%a9%d7%9e%d7%99%d7%9d-%d7%94%d7%a0%d7%91%d7%98%d7%99%d7%95%d7%aa-%d7%a9%d7%9c-%d7%99%d7%a8%d7%93%d7%9f/",
+   "excerpt": "לפני שלוש שנים בעודי נכנס בשערי העיר הנבטית החרבה בתומולכון בנגב הצפוני ויום לפני סיום ריצת דרכי הבשמים הנבטיות בישראל החלטתי שאתחיל להכין את מסלול הריצה שעובר בדרכי הבשמים הנבטיות שבירדן מאיר שלו כתב בספרו בביתו במדבר את המשפט “למדבר אין ז",
+   "date": "2022-12-04",
+   "categories": [
+    768297368,
+    352233841,
+    768297416
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/nSZFXcqUMZ"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/8157196913"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/VnH0LzYHl6"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/gDlLprqfTV"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/8161672686"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/SW4rEdQKpn"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/8166400892"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/IqvhDbms5R"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/gXAqXPUPPC"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/8170172395"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/yi7oqLiHy3"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/3NF7xQp9E9"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/8178767220"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/bCtVWnfYis"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 6634,
+   "title": "טנזניה וזנזיבר",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/10/12/%d7%98%d7%a0%d7%96%d7%a0%d7%99%d7%94-%d7%95%d7%96%d7%a0%d7%96%d7%99%d7%91%d7%a8/",
+   "excerpt": "כחלק מטיול אל טנזניה וזנזיבר (11-18 באוקטובר 2022) יצא לי לצאת פה ושם לריצות. טנזניה אינה ממש מותאמת לריצות שטח כי בשמורות לא ניתן באמת לרוץ ומה שלא שמורה מורכב מאוד. הצלחתי כן לרוץ בזנזיבר קצת על החוף המדהים ואף נכנסתי פנימה לקירות האלמוגי",
+   "date": "2022-10-12",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/7954946572"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/7959557281"
+    },
+    {
+     "platform": "Strava",
+     "url": "http://strava.com/activities/7955183056"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/7964524338"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/7975580842"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1636,
+   "title": "שיטוטים בהרי ירושלים",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/10/01/%d7%a9%d7%99%d7%98%d7%95%d7%98%d7%99%d7%9d-%d7%91%d7%94%d7%a8%d7%99-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d/",
+   "excerpt": "ההרים מערבית לירושלים מלאים במסלולי ריצה מעניינים למדי וגם במאות אתרי התיישבות עתיקה מימי בית ראשון ועד העת החדשה. איזור בר גיורא מסלול סלאלום בר גיורא והגתות אתרים באיזור: פירוט חפירות במקום כפר צום איזור תל כיסלון ויער בני ברית (מגילות הא",
+   "date": "2022-10-01",
+   "categories": [
+    786886720,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/aOc87z5jyu"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/BG03tvchDB"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/413563448"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1566,
+   "title": "מסעות ריצה בערים האבודות של הגליל",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/08/18/%d7%9e%d7%a1%d7%a2%d7%95%d7%aa-%d7%a8%d7%99%d7%a6%d7%94-%d7%91%d7%a2%d7%a8%d7%99%d7%9d-%d7%94%d7%90%d7%91%d7%95%d7%93%d7%95%d7%aa-%d7%a9%d7%9c-%d7%94%d7%92%d7%9c%d7%99%d7%9c/",
+   "excerpt": "יש כאלו שנוסעים לבקר במרכז ודרום אמריקה לסיור בערים האבודות של המאיה, האולמק והאינקה. לא הרבה מודעים לעובדה שבגליל העליון יש מספר ערים אבודות מהתקופות הרומית והביזאנטית. חלק מהערים הללו נגישות יותר וחלק ממש לא. מסלול זה עובר בחלקן. https://",
+   "date": "2022-08-18",
+   "categories": [
+    768297368,
+    779204856,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/NFpwkGiL1D"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/IrKtkhD1Q5"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/dj9GIggExB"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1351,
+   "title": "ריצת הכירות עם ואדי ראם (מאדים)",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/06/09/%d7%a8%d7%99%d7%a6%d7%aa-%d7%94%d7%9b%d7%99%d7%a8%d7%95%d7%aa-%d7%a2%d7%9d-%d7%95%d7%90%d7%93%d7%99-%d7%a8%d7%90%d7%9d-%d7%9e%d7%90%d7%93%d7%99%d7%9d/",
+   "excerpt": "תכננתי 20 ק”מ ריצה של ניסוי בתוואי הקרקע של ואדי ראם לקראת מסע דרכי הבשמים הנבטיות שמתוכנן בנובמבר מהגבול הסעודי עד הישראלי. בפועל עשיתי קצת פחות אבל באותה רמה של הנאה. https://tinyurl.com/TrailRunWadiRum #IncenseRoute#IncenseRouteRunningPr",
+   "date": "2022-06-09",
+   "categories": [
+    21304131,
+    768297416
+   ],
+   "types": [
+    "מסלול ריצה",
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/yJBmE3uo6m"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/aMBL7w5q8x"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/AXFHi82Nh3"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/THv4Ql9xS5"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1240,
+   "title": "מסלול מפתיע באזור ואדי קלט",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/05/19/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%99%d7%a2-%d7%91%d7%90%d7%96%d7%95%d7%a8-%d7%95%d7%90%d7%93%d7%99-%d7%a7%d7%9c%d7%98/",
+   "excerpt": "עשיתי לא מעט פעמים את איזור ואדי קלט בריצת שטח ואפילו חקרתי ומיפיתי מסלולים חדשים ומעניינים. תמיד היתה לי כוונה לבקר במבצר הצלבני קאסטל רוז’ וממש במקרה יצא לי לשלב את הריצה למבצר יחד עם אחד הסינגלים המהנים שיצא לי לעשות באיזור. בפעם הראשונה",
+   "date": "2022-05-19",
+   "categories": [
+    84613187,
+    768297368,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/c1sg7DeWrb"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1215,
+   "title": "אולטרה ים לשמים בקפריסין",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/04/10/%d7%90%d7%95%d7%9c%d7%98%d7%a8%d7%94-%d7%99%d7%9d-%d7%9c%d7%a9%d7%9e%d7%99%d7%9d-%d7%91%d7%a7%d7%a4%d7%a8%d7%99%d7%a1%d7%99%d7%9f/",
+   "excerpt": "בשנה שעברה חיפשתי יעד מעניין לריצה בחול לפני החורף, כשחיפשתי מסלולים מעניינים באי השכן (קפריסין) נתקלתי באולטרה שמאורגן על ידי קבוצת Cyprus Trail Runners השנה באתי שוב והפעם עם מטרות נוספות מעבר לסיים את המסלול אז יצאתי לריצה עם אורית ואנה ",
+   "date": "2022-04-10",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 1141,
+   "title": "אל מערות חזן ממושב לכיש",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/04/03/%d7%90%d7%9c-%d7%9e%d7%a2%d7%a8%d7%95%d7%aa-%d7%97%d7%96%d7%9f-%d7%9e%d7%9e%d7%95%d7%a9%d7%91-%d7%9c%d7%9b%d7%99%d7%a9/",
+   "excerpt": "איזור עמק האלה ודרומה מאופיין במסלע קירטון שבמשך אלפי שנים נתן לתושבי האיזור אפשרות לחצוב מערות ובורות בתצורות מעניינות בין אם לצורך חציבת אבני בניה ואם לצורך מתקני חקלאות ומסתור מאוייבים. חורבת חזן היא רק אחת מתוך עשרות מערכות הכוללות מערו",
+   "date": "2022-04-03",
+   "categories": [
+    496106126,
+    768297368,
+    786886736
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/CRyh0CtWZi"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/FedmdhYglt"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1105,
+   "title": "מסלול ריצה הסטורי בצפון פתח תקווה",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/03/13/%d7%a1%d7%95%d7%91%d7%91-%d7%92%d7%91%d7%a2%d7%95%d7%aa-%d7%94%d7%99%d7%a8%d7%a7%d7%95%d7%9f-%d7%94%d7%a2%d7%99%d7%9c%d7%99-%d7%94%d7%9e%d7%96%d7%a8%d7%97%d7%99/",
+   "excerpt": "נחל הירקון משתרע ממקורותיו למרגלות מבצר אנטיפטרוס ועד לשפך הירקון לים ליד תל קודאדי. הירקון עובר בדרכו על פני כמות נכבדה של אתרים הסטוריים וארכיאולוגיים. בדרכו הוא עובר גם 3 גבעות שנוצרו על ידי האדם במאה השנים האחרונות – הן גבעות (הרי) הזבל",
+   "date": "2022-03-13",
+   "categories": [
+    786886756,
+    21304131
+   ],
+   "types": [
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/N8IW4Ew4FW"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/NFxPigig6j"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/DexvYQubqZ"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/JAmnsb7nEh"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1076,
+   "title": "עזרים לתכנון ריצות",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/03/13/%d7%a2%d7%96%d7%a8%d7%99%d7%9d-%d7%9c%d7%aa%d7%9b%d7%a0%d7%95%d7%9f-%d7%a8%d7%99%d7%a6%d7%95%d7%aa/",
+   "excerpt": "בבואי לתכנן ריצה ישנם כמה עזרים המשמשים להכרת השטח לפני הריצה, לקביעת לוחות הזמנים הצפויים וכן בדיקת מזג האויר הצפוי. מאחר ואני עושה שימוש תכוף בכלים אלו בחרתי לשים אותם פה וכך לאפשר גישה נוחה יותר עבורי ולמי שימצא את הכלים מועילים. לדוגמא ",
+   "date": "2022-03-13",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/BetsHYYnhW"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/dzfKt2i0rF"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/zQUnKiG74v"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/PfLLE4TIhZ"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/nB1WXlmn19"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Jto5fgm4WU"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/sVhyAyxL1V"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/J4g8QljxuO"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/7wQeemjl0i"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/LUYuafLDEv"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/ENuFbTmOII"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/JfYa62FwbI"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/6HKO7DYQkW"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/RkaIO3054Z"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/VZMYN6SBUr"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Eyu12ERcLE"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/QyoHN7nQe0"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/oquCMGmi2X"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 988,
+   "title": "נחל מכוך ומנזר חלת-א-דנביה",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/03/07/%d7%a0%d7%97%d7%9c-%d7%9e%d7%9b%d7%95%d7%9a-%d7%95%d7%9e%d7%a0%d7%96%d7%a8-%d7%97%d7%9c%d7%aa-%d7%90-%d7%93%d7%a0%d7%91%d7%99%d7%94/",
+   "excerpt": "מסלול ממצפה דני למפל אום ד’רבה ואז דרך נחל מכוך אל הריסות מנזר חלת-א-דנביה בזמן שהתייעצתי עם טל שדה (שדה סטודיו. בית למתאמנים) על ריצת חקר שעולה מואדי קלט אל מצפה חגית הוא סיפר לי שיש מסלול מדהים באיזור של נחל מכוך (בערבית מכוכ). מיד בדקתי ",
+   "date": "2022-03-07",
+   "categories": [
+    496106126,
+    84613187,
+    768297368,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/nBofi6H3lk"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6785846765"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6842003798"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1034,
+   "title": "עמק איילון והגבעות של מודיעין",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/03/06/%d7%a2%d7%9e%d7%a7-%d7%90%d7%99%d7%99%d7%9c%d7%95%d7%9f-%d7%95%d7%94%d7%92%d7%91%d7%a2%d7%95%d7%aa-%d7%a9%d7%9c-%d7%9e%d7%95%d7%93%d7%99%d7%a2%d7%99%d7%9f/",
+   "excerpt": "למתבונן מעמק איילון, הגבעות שמשתפלות להן מצפון נראות מעניינות למדי. בדיקה קצרה במפה מראה שהמקום גם מעניין מבחינה ארכיאולוגית מסלול חורבת חדת פרטי החפירה הארכיאולוגית הגבעות הדרומיות",
+   "date": "2022-03-06",
+   "categories": [
+    786886720,
+    768297368,
+    786886736
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/HnBC6CjFjA"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 936,
+   "title": "סובב מחצבת ראש העין בסינגל רבה",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/02/19/%d7%a1%d7%95%d7%91%d7%91-%d7%9e%d7%97%d7%a6%d7%91%d7%aa-%d7%a8%d7%90%d7%a9-%d7%94%d7%a2%d7%99%d7%9f/",
+   "excerpt": "מחצבת ראש העין נמצאת בחלק המערבי של מורדות השומרון על נחל רבה. מצד דרום גובלת באתר ביזאנטי בשם חורבת כספה. מצפון למחצבה יש מסלול על שפת המחצבה שמגיעה עד לחוות כבשים של בדווים. המסלול אם כי חלקו היה יריץ למדי עד כה כעת משנכבש מסלול חדש על יד",
+   "date": "2022-02-19",
+   "categories": [
+    496106126,
+    768297368,
+    786886736,
+    68850
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/CaoQ8IJ0KD"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/t5CXS93tzO"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 782,
+   "title": "ריצת שטח דרך ההסטוריה בשטחי הספר של דרום ירושלים",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/02/03/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%93%d7%a8%d7%9a-%d7%94%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%94-%d7%91%d7%a9%d7%98%d7%97%d7%99-%d7%94%d7%a1%d7%a4%d7%a8-%d7%a9%d7%9c-%d7%93%d7%a8%d7%95/",
+   "excerpt": "ירושלים הרים סביב לה, וכולנו יודעים שירושלים הייתה מיושבת לפחות ב-3000 השנה האחרונות על ידי יהודים, ועוד כמה עמים נוספים. ההיסטוריה הטביעה את חותמה על האיזור ובמקרה של שטחי הספר של דרום ירושלים – אלו נותרו כמעט ללא הפרעה של בניה – כך שממש א",
+   "date": "2022-02-03",
+   "categories": [
+    84613187,
+    786886720,
+    768297368,
+    772142953
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/7dU0VSJRuK"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6623827585/"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/IZm7sX9chz"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 197,
+   "title": "אולטרה סובב מכתש רמון – מצליח קוקו אורח",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/01/23/%d7%90%d7%95%d7%9c%d7%98%d7%a8%d7%94-%d7%a1%d7%95%d7%91%d7%91-%d7%9e%d7%9b%d7%aa%d7%a9-%d7%a8%d7%9e%d7%95%d7%9f/",
+   "excerpt": "סובב מכתש רמון פעם שניה… מה? השתגעתי לחלוטין? מה אני קוקו? 21-22.1.2022 https://tinyurl.com/kukuramon הכל מתחיל ממעגלי התמיכה מהבית יש כאלו שיוצאים לדרך ומעגלי התמיכה נשארים מאחור וכאלו שמעגלי התמיכה באים איתם (ניר הגיע עם איילת). מה שבטוח ",
+   "date": "2022-01-23",
+   "categories": [
+    8602639,
+    21304131
+   ],
+   "types": [
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6558473584"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6561331345"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6561690907"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6563127873"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Wud8mw3dZK"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/eSsvDgfpDe"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 617,
+   "title": "ריצת שטח דו יומית להר כרכום – דו יומי",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/01/11/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%94%d7%a8-%d7%9b%d7%a8%d7%9b%d7%95%d7%9d-%d7%94%d7%95%d7%90-%d7%94%d7%a8-%d7%a1%d7%99%d7%a0%d7%99/",
+   "excerpt": "הר כַּרְכּוֹם הוא הר בנגב הדרומי, בו התגלו ריכוזים יוצאי דופן של אתרים ארכאולוגיים ואמנות סלע. ההר מזוהה בידי הארכאולוג עמנואל ענתי כהר סיני המקראי, זיהוי שאינו מקובל על רוב הקהילה הארכאולוגית. מאחר ולא ניתן להגיע אל ההר (נכון להיום – ינואר",
+   "date": "2022-01-11",
+   "categories": [
+    8602639,
+    775535362
+   ],
+   "types": [
+    "מסלול בתכנון"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/TnHzOlhd00"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Wz9K9pPKj9"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/SQ7eIFXcjE"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/joo8Fr2Vcs"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3025,
+   "title": "ריצת קו שתי העוג’ות של 1917",
+   "url": "https://runningandabitofhistory.wordpress.com/2022/01/08/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a7%d7%95-%d7%a9%d7%aa%d7%99-%d7%94%d7%a2%d7%95%d7%92%d7%95%d7%aa-%d7%a9%d7%9c-1917/",
+   "excerpt": "הקו של שתי העוג’ות היה קו החזית שהפריד בין חיל המשלוח המצרי לצבא העות’מאני עד ספטמבר 1918 בקרב על סיני וישראל במלחמת העולם הראשונה. קו חזית זה השתרע על פני ארץ ישראל, בין עוג’ה המערבית הוא נחל הירקון, לבין עוג’ה המזרחית (ואדי עוג’ה – צפונית",
+   "date": "2022-01-08",
+   "categories": [
+    772142959,
+    768297368,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/kPIxyEdUgj"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/qLIoHF2mzq"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/bV549ZfzuP"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/WTo6A9Cx0n"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/0WraXVUY4O"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/2boeUVYJOx"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 381,
+   "title": "סובבת מכתש רמון",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/12/30/%d7%a1%d7%95%d7%91%d7%91%d7%aa-%d7%9e%d7%9b%d7%aa%d7%a9-%d7%a8%d7%9e%d7%95%d7%9f/",
+   "excerpt": "אנחנו יוצאות.ים לאתגר חדש לחגיגות סיום שנה ופתיחת שנה, והפעם – בשלושה ימים סביב מכתש רמון. https://tinyurl.com/sovevet כל הזכויות שמורות ל… 30.12.2021 – 1.1.2022 יום 1 [חמישי 30.12.2021] 1600 +D | 1200 -D | 44 ק”ממסלול התחלה חניון מלון אבן ",
+   "date": "2021-12-30",
+   "categories": [
+    8602639,
+    21304131
+   ],
+   "types": [
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/rqExqzFtEC"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/S3TtSQkqms"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/kdMlZ9SC4d"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 339,
+   "title": "שלושת המבצרים הצלבניים",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/12/12/%d7%a9%d7%a0%d7%99-%d7%94%d7%9e%d7%91%d7%a6%d7%a8%d7%99%d7%9d-%d7%94%d7%a6%d7%9c%d7%91%d7%a0%d7%99%d7%99%d7%9d/",
+   "excerpt": "הצלבנים היו חברה אכזריים ורעים (בעיקר כלפי יהודים ומוסלמים) אבל ידעו לבנות מבצרים שולטים על האיזור שלהם. הריצה הזו עוברת בשתי פסגות של מבצרים כאלו החולשים על האיזור של המבואות המערביים של ירושלים. מבצר נבי סמואל ומבצר צובה (בלמונט). כמו כן ",
+   "date": "2021-12-12",
+   "categories": [
+    786886720,
+    768297368,
+    786886736,
+    772142948
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Tuka2mNrWe"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/snJrUAI9BF"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/7359592950"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6050343577"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6421194134"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1460,
+   "title": "ריצה הסטורית אורבנית בפתח תקווה היא אם המושבות",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/11/14/%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%aa-%d7%90%d7%95%d7%a8%d7%91%d7%a0%d7%99%d7%aa-%d7%91%d7%a4%d7%aa%d7%97-%d7%aa%d7%a7%d7%95%d7%95%d7%94-%d7%94%d7%99%d7%90-%d7%90%d7%9d/",
+   "excerpt": "ריצה בפתח תקווה מאפשרת מעבר בהרבה פנינות הסטוריות. הבעיה היא שלמרות ההסטוריה הרבה שלה במשך שנים כמעט לא נעשו עבודות שימור של מה שקיים ועל כן צריך ממש לחפש את ההסטוריה בריצה בעיר. ומוצאים לא מעט https://tinyurl.com/PTUrbanRun את הריצה התחלתי",
+   "date": "2021-11-14",
+   "categories": [
+    35176,
+    786886756,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/SeK678sGxB"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/9aXsRxU5zu"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 278,
+   "title": "מעמק הארזים לקבר שמואל הנביא",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/10/08/%d7%9e%d7%a2%d7%9e%d7%a7-%d7%94%d7%90%d7%a8%d7%96%d7%99%d7%9d-%d7%9c%d7%a7%d7%91%d7%a8-%d7%a9%d7%9e%d7%95%d7%90%d7%9c-%d7%94%d7%a0%d7%91%d7%99%d7%90/",
+   "excerpt": "אחת הריצות המעניינות שיש בעיקר כשתצפית הגג של קבר שמואל הנביא פתוחה יציאה מעמק הארזים דרך מצפה נפתוח, לאורך שכונת רמות, לאיזור המזרחי של קבר שמואל הנביא ומעיינות האיזור, ביקור בגן לאומי שמואל הנביא וטיפוס לגג שלו. משם ירידה לכוון הרכב דרך מ",
+   "date": "2021-10-08",
+   "categories": [
+    84613187,
+    786886720,
+    768297368,
+    772142948
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/O6jhVwWlLu"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/XVwtRXSZEL"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/284470506"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 174,
+   "title": "ריצה באיזור תחנת הרכבת של נחל שורק (סראר) עד תל מקנה",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/08/22/%d7%a8%d7%99%d7%a6%d7%94-%d7%91%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%aa%d7%97%d7%a0%d7%aa-%d7%94%d7%a8%d7%9b%d7%91%d7%aa-%d7%a9%d7%9c-%d7%a0%d7%97%d7%9c-%d7%a9%d7%95%d7%a8%d7%a7-%d7%a1%d7%a8%d7%90%d7%a8/",
+   "excerpt": "ריצה באיזור תחנת הרכבת של נחל שורק (סראר) עד תל מקנה וטבילה בעין יובל (14-18 ק”מ) מסלול נקודת היציאה למסלול נתחיל את הריצה באיזור תחנת הצומת – תחנת הרכבת נחל שורקהוקמה ב-1915 בשם “תחנת הרכבת ואדי צראר” כתחנת צומת על המסילה המזרחית העות’מאני",
+   "date": "2021-08-22",
+   "categories": [
+    772142959,
+    768297368,
+    786886736,
+    772142955
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/P810yUdFDj"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 6455,
+   "title": "אוסטיה לרומא",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/05/12/%d7%90%d7%95%d7%a1%d7%98%d7%99%d7%94-%d7%9c%d7%a8%d7%95%d7%9e%d7%90/",
+   "excerpt": "מסלול מהנמל של רומא העתיקה אל העיר רומא לאורך נהר הטיבר Port of Ostia אל העיר רומא בשנת 42 לספירה, הקיסר קלאודיוס רצה לבנות נמל חדש ליד אוסטיה, מכיוון שקשה היה לספינות גדולות יותר לשוט בפתח הטיבר המלא בוץ. רבות מאוניות אלו הביאו תוצרת חקלאי",
+   "date": "2021-05-12",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 218,
+   "title": "ריצה אורבנית בירושלים",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/04/03/%d7%a8%d7%99%d7%a6%d7%94-%d7%90%d7%95%d7%a8%d7%91%d7%a0%d7%99%d7%aa-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d/",
+   "excerpt": "ירושלים הינה עיר אחת אבל למי שיוצא לריצה אורבנית בה יכול למצא שזו בעצם לא ממש עיר אחת אלא 6 ערים שונות ואם בוחנים גם את השכבות ההסטוריות שלה אפשר להגיע להרבה יותר. במסלול אחד אפשר לעבור מספר נושאים ואפשר להתמקד רק באחד. https://tinyurl.com/",
+   "date": "2021-04-03",
+   "categories": [
+    84613187,
+    786886720,
+    35176,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/5iGg4ur3DK"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/X3XIELUcaM"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/HIFiWlECXG"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 230,
+   "title": "חורשים",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/03/31/%d7%97%d7%95%d7%a8%d7%a9%d7%99%d7%9d/",
+   "excerpt": "יש את אלו שרצים בשביל הסינגלים, ואימוני העליות. ללא ספק איזור מעניין מאוד מבחינת תוואי שטח לריצת שטח טובה וגם עובר בלא מעט אתרים הסטוריים וארכיאולוגיים מידע על האיזור התחלה אפשרית בחניה של מצפור חזי מסלול חורבת זכור מערת המדרגות",
+   "date": "2021-03-31",
+   "categories": [
+    768297368,
+    786886736,
+    68850
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/wf8Gcswplw"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1315,
+   "title": "כתף ביתוניה",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/03/19/%d7%a8%d7%99%d7%a6%d7%94-%d7%91%d7%9b%d7%aa%d7%a3-%d7%91%d7%99%d7%aa%d7%95%d7%a0%d7%99%d7%94/",
+   "excerpt": "באחד מהשיטוטים שלי אחר מסלול ריצה מעניין הגעתי לבלוג ברוסית שסיפר על שמורת טבע שנוצרה בהקמת גדר ההפרדה צפונית לכביש 443 עם שני שערי גישה בלבד ועם כניסה רק באישור ותיאום מול גורמי הבטחון. https://tinyurl.com/BeituniaRun השמורה כוללת הרבה מאו",
+   "date": "2021-03-19",
+   "categories": [
+    496106126,
+    786886720,
+    768297368,
+    772142955,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/LlOX74Lqgy"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/443437458"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/hWKnB5DRDY"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 94,
+   "title": "ריצת שלושת עמודי הזכרון לחציית נהר הירקון",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/01/23/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%9c%d7%95%d7%a9%d7%aa-%d7%a2%d7%9e%d7%95%d7%93%d7%99-%d7%94%d7%96%d7%9b%d7%a8%d7%95%d7%9f-%d7%9c%d7%97%d7%a6%d7%99%d7%99%d7%aa-%d7%a0%d7%94%d7%a8-%d7%94%d7%99%d7%a8/",
+   "excerpt": "הרצים בימים אלה על גדות נחל הירקון במטרופולין תל אביב, יפגשו 3 נקודות ציון של עמודי שיש שהועמדו כאנדרטאות על ידי הבריטים לפני יותר ממאה שנה. עמודים אלו מסמנים את המקומות שבהם חצה הצבא הבריטי את הנהר ב-1917 כדי לכבוש את המעוזים הטורקיים שמעב",
+   "date": "2021-01-23",
+   "categories": [
+    786886756,
+    772142959,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/iToMUiXiVQ"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1971,
+   "title": "ריצת שטח בהר כרכום מכביש 10",
+   "url": "https://runningandabitofhistory.wordpress.com/2021/01/08/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%94%d7%a8-%d7%9b%d7%a8%d7%9b%d7%95%d7%9d-%d7%9e%d7%9b%d7%91%d7%99%d7%a9-10/",
+   "excerpt": "הר כַּרְכּוֹם הוא הר בנגב הדרומי, בו התגלו ריכוזים יוצאי דופן של אתרים ארכאולוגיים ואמנות סלע. ההר מזוהה בידי הארכאולוג עמנואל ענתי כהר סיני המקראי, זיהוי שאינו מקובל על רוב הקהילה הארכאולוגית. המידע מטה אינו מעודכן ונכון להיום – ינואר 2023",
+   "date": "2021-01-08",
+   "categories": [
+    8602639,
+    775535362
+   ],
+   "types": [
+    "מסלול בתכנון"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/7oK2t69NNS"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/2cjbNatXme"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/GrJ8LrvSFY"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/MoaGkRMiz6"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 907,
+   "title": "ריצה לאורך ההסטוריה ולאורך קו החוף מקיסריה לחוף דור",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/12/27/caesarea-jisr-dor/",
+   "excerpt": "מסלול ריצה שעובר באחד מהמסלולים היפים יותר שיש בארץ וכולל מקומות מיוחדים כמו פסיפס הציפורים, האובליסק של הסירקוס המזרחי, מעגן הדייגים של ג’אסר, אמת המים, קו החוף הארוך והיפה ועתיקות חוף דור טנטורה התחלת המסלול היא בקיסרייה החדשה. יש חניה על",
+   "date": "2020-12-27",
+   "categories": [
+    786886753,
+    768297368,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/7bmN9QZ6Mr"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/4523183853"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 716,
+   "title": "ריצה שניה על דרכי הבשמים הישראליות – מאורחן מור עד שבטה 110 ק”מ של שכרון חושים",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/12/19/%d7%a8%d7%99%d7%a6%d7%94-%d7%a9%d7%a0%d7%99%d7%94-%d7%a2%d7%9c-%d7%93%d7%a8%d7%9b%d7%99-%d7%94%d7%91%d7%a9%d7%9e%d7%99%d7%9d-%d7%94%d7%99%d7%a9%d7%a8%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%9e%d7%90%d7%95/",
+   "excerpt": "פעם צוטט אלברט איינשטיין כאומר “אי שפיות: לעשות את אותו הדבר שוב ושוב ולצפות לתוצאות שונות”. מכיוון שהפעם הראשונה הייתה נהדרת, ציפיתי שגם הפעם השנייה תהיה נהדרת. ובכן, זה היה נהדר!היום הראשון היה הכי כיף, היום השני הכי קשה, היום השלישי הכי ",
+   "date": "2020-12-19",
+   "categories": [
+    8602639,
+    768297368,
+    352233841
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/6AE5Zk7trT"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 166,
+   "title": "ריצת שטח בואדי קלט",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/12/04/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%95%d7%90%d7%93%d7%99-%d7%a7%d7%9c%d7%98/",
+   "excerpt": "מגרש משחקים של ריצת שטח באמצע המדבר המשלב הסטוריה וטבע בדיוק במינון שאפשר. אני אישית מעדיף את החלק המזרחי של הנחל אבל הוא מעניין לכל אורכו. ואדי קלט הוא מקום מיוחד מאוד לריצת שטח, יש לאורכו מספר אתרים מאוד מעיינים שחלקם ידועים מאוד וחלקם ממ",
+   "date": "2020-12-04",
+   "categories": [
+    84613187,
+    768297368,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/RJuc9D44Wu"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Vu0pNrF59S"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/My8LWH4ph0"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/DbBJfV8dWG"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/dtZ9YooA10"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/SgnTlE5F8k"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/qtHgDTcpK3"
+    },
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/TmUflzXw6j"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 856,
+   "title": "אלכסנדריון היא קרן הסרטבא",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/11/27/%d7%a8%d7%99%d7%a6%d7%94-%d7%9c%d7%90%d7%9c%d7%9b%d7%a1%d7%a0%d7%93%d7%a8%d7%99%d7%95%d7%9f-%d7%a7%d7%a8%d7%9f-%d7%a1%d7%a8%d7%98%d7%91%d7%90/",
+   "excerpt": "ריצה לסרטבא היא אלכסנדריון היא מעניינת אבל מסוג המקומות שצריך לדעתי לעשות V ולהמשיך הלאה. בעיקר לאור העובדה שהמבצר המרשים שיש למעלה הרוס ברובו ולא שוחזר https://tinyurl.com/sartaba-run סרטבא או אלכסנדריון הוא מבצר חשמונאי ששכן על כיפת הר גב",
+   "date": "2020-11-27",
+   "categories": [
+    84613187,
+    768297368,
+    780958475,
+    22048400
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/4396428868"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/W7J2Y2hJgB"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 561,
+   "title": "ריצת שטח במכתש הגדול",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/11/07/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%9e%d7%9b%d7%aa%d7%a9-%d7%94%d7%92%d7%93%d7%95%d7%9c/",
+   "excerpt": "זה תמיד היה הרצון שלי לרוץ במכתש הגדול בישראל, אבל זה תמיד היה מחוץ להישג יד מסיבות שונות, תוואי השביל היה מוכן, ורק צריך ללכת לשם ולהתחיל. בתכנון ריצת שטח, תמיד יש כמה שלבים. לאחר תכנון המסלול, השלב החשוב ביותר הוא לדבר בפועל עם מישהו שרץ ",
+   "date": "2020-11-07",
+   "categories": [
+    8602639,
+    21304131
+   ],
+   "types": [
+    "מסלול ריצה"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 408,
+   "title": "נחל יתלה, הר הרוח ובית תול",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/11/01/%d7%a0%d7%97%d7%9c-%d7%99%d7%aa%d7%9c%d7%94-%d7%94%d7%a8-%d7%94%d7%a8%d7%95%d7%97-%d7%95%d7%91%d7%99%d7%aa-%d7%aa%d7%95%d7%9c/",
+   "excerpt": "המסלול של נחל יתלה הוא מסלול מאוד מיוחד שכולל אפשרות לא רעה לאימוני עליות עם שילוב של אתרים ארכיאולוגיים והסטוריים רבים. המקום היה פעיל מאוד בתקופה הרומית והביזאנטית ופעל פה גם סבאס (מרסבא). היציאה הכי שווה למסלול לדעתי היא משער הגיא אבל אפ",
+   "date": "2020-11-01",
+   "categories": [
+    496106126,
+    786886720,
+    768297368,
+    180233145
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/67cl4g5xR1"
+    },
+    {
+     "platform": "Strava",
+     "url": "http://strava.com/activities/4320767074"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/QgcGHlaOU8"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 461,
+   "title": "מפות, קישורים ומקורות מידע",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/10/17/%d7%a7%d7%99%d7%a9%d7%95%d7%a8%d7%99%d7%9d-%d7%95%d7%9e%d7%a7%d7%95%d7%a8%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/",
+   "excerpt": "Archive of the Department of Antiquities of Mandatory Palestine (1919 – 1948) ניתן למצא מלא מידע מתקופת המנדט על פי:חיפוש על פי שםאתר על פי איזור גיאוגראפיקבצים כמו מידע של ה-PEF ומוזיאון רוקפלר National Army Museum Archive – Palestine Sear",
+   "date": "2020-10-17",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 447,
+   "title": "Ford in Summer בנחל הירקון",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/10/10/ford-in-summer-%d7%91%d7%a0%d7%97%d7%9c-%d7%94%d7%99%d7%a8%d7%a7%d7%95%d7%9f/",
+   "excerpt": "בקטע של נחל הירקון בין הוד השרון לכביש 5 והכנסיה הביזאנטית קיבותה יש מקום בשם Ford in Summer. הסיבה למיקום עם השם המוזר מביאה אותנו לתקופה של לפני יותר ממאה שנים – לתקופת מלחמת העולם הראשונה ואף לפניה לתקופה של סיום השלטון העותומאני בארץ יש",
+   "date": "2020-10-10",
+   "categories": [
+    786886756,
+    772142959,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Kdcf4cF8Y2"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 224,
+   "title": "ריצת לילה ביער המפחיד והבית הרדוף רוחות",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/08/30/%d7%a8%d7%99%d7%a6%d7%aa-%d7%9c%d7%99%d7%9c%d7%94-%d7%91%d7%99%d7%a2%d7%a8-%d7%94%d7%9e%d7%a4%d7%97%d7%99%d7%93-%d7%95%d7%94%d7%91%d7%99%d7%aa-%d7%94%d7%a8%d7%93%d7%95%d7%a3-%d7%a8%d7%95%d7%97%d7%95/",
+   "excerpt": "מומלץ להביא פנס למי שאין ראיית לילה מסלול המתחיל ממצודת לטרון הבריטית עליה למבצר הצלבני של לטרון, דרך חורבת חמידה לאורך כביש מספר 1 ונחל נחשון ליער המפחיד (אם זו ריצת לילה) דרך עין חילה לכוון נווה שלום ועינות בית סוסין, למצפה הראל ודרך בית ",
+   "date": "2020-08-30",
+   "categories": [
+    786886720,
+    35176,
+    772142959,
+    21304131
+   ],
+   "types": [
+    "מסלול היסטורי",
+    "מסלול ריצה"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/jYIoUvTfEz"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1172,
+   "title": "אימון CME",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/08/06/%d7%90%d7%99%d7%9e%d7%95%d7%9f-cme/",
+   "excerpt": "אימון CME הוא אימון משלים לאימון הגופני שמאפשר בתנאי אימון לתת לגוף להתמודד עם מה שמשפיע גם על החשיבה בזמן מאמץ ולדאוג שהחשיבה תיהיה כמה שיותר תקינה. כאשר אנו מבצעים פעולה גופנית, אופן החלוקה של חמצן ומשאבים אחרים בגוף משתנה על פי הפעילות ו",
+   "date": "2020-08-06",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 659,
+   "title": "דרך דיפנבייקר ושער הגיא (באב אל ואד)",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/04/01/%d7%93%d7%a8%d7%9a-%d7%93%d7%99%d7%a4%d7%a0%d7%91%d7%99%d7%99%d7%a7%d7%a8-%d7%95%d7%a9%d7%a2%d7%a8-%d7%94%d7%92%d7%99%d7%90-%d7%91%d7%90%d7%91-%d7%90%d7%9c-%d7%95%d7%90%d7%93/",
+   "excerpt": "המסלול עובר באחד המקומות המיוחדים לריצה שיש באיזור המרכז, מסלול שמשלב הסטוריה של מדינת ישראל, ארכיאולוגיה (הדרך הרומית העתיקה לירושלים), ואולי הכי חשוב בעונת החורף באיזור ט”ו בשבט – מלא שקדיות https://tinyurl.com/DifRoad אני מתחיל בד”כ את ה",
+   "date": "2020-04-01",
+   "categories": [
+    786886720,
+    35176,
+    772142959,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/EHmaxgVWUn"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/2979980353"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 1946,
+   "title": "מורבעת להרודיון",
+   "url": "https://runningandabitofhistory.wordpress.com/2020/01/07/%d7%9e%d7%95%d7%a8%d7%91%d7%a2%d7%aa-%d7%94%d7%a8%d7%95%d7%93%d7%99%d7%95%d7%9f/",
+   "excerpt": "ריצה הסטורית מדברית בין מערת מורבעת אל ההרודיון דרך המקומות ההסטוריים הקדומים והקסומים של האיזור המסלול המתוכנן – האדום בלבד המסלול המתוכנן – כל המסלולים באיזור מסלול אחר שנעשה הפוך אתרים בדרך: מערות מורבעאת מערות מורבעת הן שלוש מערות קרסטי",
+   "date": "2020-01-07",
+   "categories": [
+    84613187,
+    25076952,
+    775535362
+   ],
+   "types": [
+    "מסלול בתכנון",
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/A3F2rjx9qC"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/DuKmJ8dNHA"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/13390410284"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/OhNKfQyauy"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/3943797729"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/Dnz24fjkMT"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/routes/3046035630299931298?v2=true"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3257,
+   "title": "ריצת שטח בזגוריה וערוץ ויקוס בצפון יוון",
+   "url": "https://runningandabitofhistory.wordpress.com/2019/08/25/%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%a2%d7%a8%d7%95%d7%a5-%d7%95%d7%99%d7%a7%d7%95%d7%a1-%d7%91%d7%a6%d7%a4%d7%95%d7%9f-%d7%99%d7%95%d7%95%d7%9f/",
+   "excerpt": "ערוץ ויקוס (Φαράγγι του Βίκου) הוא ערוץ בהרי הפינדוס בצפון יוון. הוא שוכן במורדות הדרומיים של הר תימפי, באורך של כ-20 ק”מ, עומק שנע בין 120 ל-490 מ’, ורוחב שנע בין 400 מ’ למטרים בודדים בלבד בחלקו הצר ביותר (מקור: ויקיפדיה). הורד אפליקציית ה",
+   "date": "2019-08-25",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/2652142942"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 3235,
+   "title": "ריצה במטאורה יוון",
+   "url": "https://runningandabitofhistory.wordpress.com/2019/08/24/%d7%a8%d7%99%d7%a6%d7%94-%d7%91%d7%9e%d7%98%d7%90%d7%95%d7%a8%d7%94-%d7%99%d7%95%d7%95%d7%9f/",
+   "excerpt": "איזור מטאורה (Μετέωρα) מאופיין בתצורת סלע ייחודית במרכז יוון וכולל מתחם גדול של מנזרים אורתודוכסים יווניים הבנויים סביב ועל סלעים אלו, האיזור עצמו שני בחשיבותו רק להר אתוס.ששת המנזרים (מתוך עשרים וארבעה המקוריים) בנויים על סלעים טבעיים עצומ",
+   "date": "2019-08-24",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 638,
+   "title": "מילון לריצות שטח",
+   "url": "https://runningandabitofhistory.wordpress.com/2019/06/12/%d7%9e%d7%99%d7%9c%d7%95%d7%9f-%d7%9c%d7%a8%d7%99%d7%a6%d7%95%d7%aa-%d7%a9%d7%98%d7%97/",
+   "excerpt": "יש יותר מידי מילים שקשורות לריצות שטח שפשוט חלקם לא נכנסו למילון אבן שושן או אושרו על ידי האקדמיה ללשון עברית. כאשר אני נתקל במילה חדשה ומעניינת אני מוסיף אותה פה. אם למישהו יש רעיונות למילים נוספות שחסרות – אפשר להוסיף בתגובות מילים בעברית",
+   "date": "2019-06-12",
+   "categories": [
+    768297223
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 748,
+   "title": "ריצה רב יומית על דרכי הבשמים בחלק הישראלי",
+   "url": "https://runningandabitofhistory.wordpress.com/2019/02/08/%d7%a8%d7%99%d7%a6%d7%94-%d7%a8%d7%91-%d7%99%d7%95%d7%9e%d7%99%d7%aa-%d7%a2%d7%9c-%d7%93%d7%a8%d7%9b%d7%99-%d7%94%d7%91%d7%a9%d7%9e%d7%99%d7%9d-%d7%91%d7%97%d7%9c%d7%a7-%d7%94%d7%99%d7%a9%d7%a8%d7%90/",
+   "excerpt": "אתה רץ באמצע המדבר ונראה שבכל רגע תופיע שיירה נבטית מעבר לפינה. החלק הישראלי של דרכי הבשמים הוא למעשה רשת דרכים. בחרתי את זו שלדעתי היא הטובה והמעניינת ביותר. המסע עובר דרך מסלולים שלא נעשו בהו שימוש מעל 1500 שנים. https://tinyurl.com/incen",
+   "date": "2019-02-08",
+   "categories": [
+    8602639,
+    768297368,
+    352233841
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 3204,
+   "title": "ריצת מרתון רומא 2018",
+   "url": "https://runningandabitofhistory.wordpress.com/2018/04/08/%d7%a8%d7%99%d7%a6%d7%aa-%d7%9e%d7%a8%d7%aa%d7%95%d7%9f-%d7%a8%d7%95%d7%9e%d7%90-2018/",
+   "excerpt": "ב-2018 החלטתי לרוץ את מרתון רומא. מסתבר שההשתתפות במרתון היא קצת תהליך, שכן צריך להיות חלק ממאפיה הריצה האיטלקית או משהו לרוץ. אבל כשאתה רשום כל מה שאתה צריך לעשות זה להגיע לשם. רומא היא אחת הערים הכי יפות ואני אוהב את העיר הזו מאוד הן בשל ",
+   "date": "2018-04-08",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 66,
+   "title": "מנזר קיבותה – שרידי חווה חקלאית וכנסייה ביזאנטית בפתח תקווה",
+   "url": "https://runningandabitofhistory.wordpress.com/2018/03/10/%d7%a7%d7%99%d7%91%d7%95%d7%aa%d7%94-%d7%a9%d7%a8%d7%99%d7%93%d7%99-%d7%97%d7%95%d7%95%d7%94-%d7%97%d7%9c%d7%a7%d7%90%d7%99%d7%aa-%d7%95%d7%9b%d7%a0%d7%a1%d7%99%d7%99%d7%94-%d7%91%d7%99%d7%96%d7%90/",
+   "excerpt": "בית קברות ירקון אינו המקום הראשון בו קברו אנשים באיזור. לפני כ-1300 שנים בתקופה הביזאנטית פעל מערבית לבית הקברות – בית קברות ביזאנטי כחלק ממכלול של מנזר, חווה חקלאית ומבנה כנסייהhttps://tinyurl.com/Keibuta למי שמזדמן לשדה שנמצא מרחק 20 מטרי",
+   "date": "2018-03-10",
+   "categories": [
+    304001430,
+    786886756
+   ],
+   "types": [
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 517,
+   "title": "שוד העתיקות הגדול",
+   "url": "https://runningandabitofhistory.wordpress.com/2017/12/25/%d7%a9%d7%95%d7%93-%d7%94%d7%a2%d7%aa%d7%99%d7%a7%d7%95%d7%aa-%d7%94%d7%92%d7%93%d7%95%d7%9c/",
+   "excerpt": "המידע הורד לצורך תחזוקה תיעוד מקרים של הרס עתיקות ארכלאיס ליד עוג’ה א-תחתא",
+   "date": "2017-12-25",
+   "categories": [
+    304001430
+   ],
+   "types": [
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 395,
+   "title": "ריצה באיזור מרסבא",
+   "url": "https://runningandabitofhistory.wordpress.com/2017/12/01/%d7%a8%d7%99%d7%a6%d7%94-%d7%91%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%9e%d7%a8%d7%a1%d7%91%d7%90-%d7%95%d7%94%d7%95%d7%a8%d7%a7%d7%a0%d7%99%d7%94/",
+   "excerpt": "יש ריצות שטח שהן פשוט אימון, ויש ריצות שהן מסע בתוך נוף קדום, פראי וכמעט בלתי נתפס. המסלול מחוות צאן קידר אל מנזר המרסבא הוא בדיוק כזה – ירידה דרמטית אל נחל קדרון, מעבר בחלקו הקניוני על תוואי אמות המים העתיקות שהובילו מים מבית חשמונאי להורק",
+   "date": "2017-12-01",
+   "categories": [
+    496106126,
+    25076952,
+    768297368
+   ],
+   "types": [
+    "מסלול היסטורי"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Mapeak",
+     "url": "https://mapeak.com/share/RDRLcLBYiZ"
+    },
+    {
+     "platform": "Garmin",
+     "url": "https://connect.garmin.com/modern/course/85516142"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/yiDP85xohK"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/ewiC9jRFss"
+    }
+   ],
+   "distance_km": null
+  },
+  {
+   "id": 512,
+   "title": "חורבת דאסרה- Khurbet Dathrah",
+   "url": "https://runningandabitofhistory.wordpress.com/2017/09/05/%d7%97%d7%95%d7%a8%d7%91%d7%aa-%d7%93%d7%90%d7%a1%d7%a8%d7%94-khurbet-dathrah/",
+   "excerpt": "עיר רומית ביזנטית שממתינה לה לחפירה ארכיאולוגית מסודרת ובינתיים קורבן של שוד עתיקות. עוד מקרה של שוד העתיקות הגדול. המצב המוזר הוא שחוק העתיקות בישראל קובע כי הסמכות שניתנה לרשות העתיקות הינה רק בשטח של ישראל עד הקו הירוק. מעבר לו קמ”ט ארכי",
+   "date": "2017-09-05",
+   "categories": [
+    304001430,
+    786886736
+   ],
+   "types": [
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 6377,
+   "title": "תל מלאבס – חווה",
+   "url": "https://runningandabitofhistory.wordpress.com/2013/05/12/%d7%aa%d7%9c-%d7%9e%d7%9c%d7%90%d7%91%d7%a1-%d7%97%d7%95%d7%95%d7%94/",
+   "excerpt": "חוות תל מלאבס הוא אתר רומי-ביזנטי הכולל מכלול גתות ומתקני עיבוד חקלאים. האתר היה ממוקם בפתח תקווה באזור לב הסביונים ושכונת אם המושבות. באתר נתגלו שרידים רבים מהתקופות הביזנטית והצלבנית, ביניהם מבנה מסיבי הבנוי אבני גזית המכיל גתות נוספות. ח",
+   "date": "2013-05-12",
+   "categories": [
+    304001430,
+    68850
+   ],
+   "types": [
+    "אתר ארכיאולוגי"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 1275,
+   "title": "ספרי מסע עתיקים",
+   "url": "https://runningandabitofhistory.wordpress.com/2010/05/25/%d7%a1%d7%a4%d7%a8%d7%99-%d7%94%d7%9e%d7%a1%d7%a2-%d7%a9%d7%9c%d7%99/",
+   "excerpt": "Sketches of PalestineDescriptive of the visitof the Rev. Edward Payson Hammond, M.A.to the Holy Land,with introduction by the Rev. Robert Knox18691, Geography of Palestine; Historical and Descriptive1860Online Google Book Palestine: Or, the",
+   "date": "2010-05-25",
+   "categories": [
+    39494604
+   ],
+   "types": [
+    "ספרייה ומדריכים"
+   ],
+   "routeLinks": [],
+   "distance_km": null
+  },
+  {
+   "id": 3279,
+   "title": "מסלולי ריצת שטח בקפריסין",
+   "url": "https://runningandabitofhistory.wordpress.com/1019/04/19/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%a8%d7%99%d7%a6%d7%aa-%d7%a9%d7%98%d7%97-%d7%91%d7%a7%d7%a4%d7%a8%d7%99%d7%a1%d7%99%d7%9f/",
+   "excerpt": "נחשפתי לכיף בריצת שטח בקפריסין, בהנחה שיש עוד מסלולי ריצת שבילים שאעשה, רציתי לשים את המידע עליהם ואחרים אופציונליים במקום אחד. אז אולי גם אתם תהנו מהמידע. סופי שבוע ייעודיים לריצת שטח שבוצעו עד כה: מערב הטרודוס ופאפוס – סופ”ש ריצות שטח בקפ",
+   "date": "1019-04-19",
+   "categories": [
+    768297416
+   ],
+   "types": [
+    "ריצה בחו״ל"
+   ],
+   "routeLinks": [
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/6284195410"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/1855628813"
+    },
+    {
+     "platform": "Strava",
+     "url": "https://www.strava.com/activities/7005167784"
+    },
+    {
+     "platform": "Israel Hiking",
+     "url": "https://israelhiking.osm.org.il/share/NhpXhGDv46"
+    }
+   ],
+   "distance_km": null
+  }
+ ]
+}
