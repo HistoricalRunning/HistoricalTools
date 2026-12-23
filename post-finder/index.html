@@ -36,16 +36,30 @@
 'use strict';
 const $=id=>document.getElementById(id), create=(tag,text,cls)=>{const el=document.createElement(tag);if(text!=null)el.textContent=text;if(cls)el.className=cls;return el}, href=(text,url,cls)=>{const a=create('a',text,cls);a.href=url; a.target='_blank';a.rel='noopener noreferrer';return a};
 const param=new URLSearchParams(location.search), controls=['q','type','region','period','data','sort'];let posts=[],categories=new Map(),filtered=[],page=1,perPage=12,map=null,markers=null,trackLayer=null,selected=param.get('post')||'',renderedMarkers=[],gpxController=null;
+const regionAlias=r=>({'השרון':'שרון','השומרון':'שומרון','הנגב':'נגב'}[r]||r);
 const normalized=s=>String(s||'').normalize('NFKD').replace(/[\u0591-\u05c7]/g,'').replace(/["'׳״]/g,'').toLowerCase();
 const safeURL=s=>{try{let u=new URL(s,location.href);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}};
 const note=s=>{$('notice').textContent=s;$('notice').classList.toggle('hide',!s)};
 function wpKey(url){try{let u=new URL(url);return u.searchParams.get('p')?'id:'+u.searchParams.get('p'):decodeURIComponent(u.pathname).replace(/\/$/,'').toLowerCase()}catch{return null}}
 function choices(id,values){const s=$(id);for(const value of [...new Set(values)].filter(Boolean).sort((a,b)=>a.localeCompare(b,'he'))){s.append(new Option(value,value))}}
 async function getJSON(url){const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
-async function init(){
- try{
-  const [catalog,registry,points]=await Promise.all([getJSON('catalog.json'),getJSON('locations.json'),getJSON('../point-in-time/points.geojson').catch(()=>({features:[],failed:true}))]);
-  if(points.failed)note('מפת נקודה בזמן אינה זמינה כרגע. החיפוש ונקודות הניווט האחרות עדיין זמינים.');
+const publicAPI='https://public-api.wordpress.com/wp/v2/sites/runningandabitofhistory.wordpress.com/';
+const plainHTML=s=>{const d=new DOMParser().parseFromString(String(s||''),'text/html');d.querySelectorAll('a.more-link,script,style').forEach(x=>x.remove());return d.body.textContent.replace(/\s+/g,' ').trim()};
+function typesFor(c){
+ const t=[],has=x=>c.includes(x);if(has(130391852))t.push('נקודה בזמן');if(has(775535362))t.push('מסלול בתכנון');if(has(768297368)||c.some(x=>categories.get(x)?.parent===768297368&&x!==780958475)&&!has(130391852))t.push('מסלול היסטורי');if(has(21304131))t.push('מסלול ריצה');if(has(768297416))t.push('ריצה בחו״ל');if(has(304001430))t.push('אתר ארכיאולוגי');if([781087339,783174057,783174059].some(has))t.push('מוזיקה ומדיה');if([39494604,768297223].some(has))t.push('ספרייה ומדריכים');if([781557089,786657936,788570601].some(has))t.push('מחקר ופרויקטים');return t.length?t:['מאמר'];
+}
+async function wpPages(endpoint,fields){
+ const ctrl=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),9000),out=[];
+ try{for(let i=1;i<=30;i++){const r=await fetch(publicAPI+endpoint+'?per_page=100&page='+i+'&_fields='+fields,{signal:ctrl.signal,credentials:'omit'});if(!r.ok){if(i>1&&r.status===400)break;throw Error('WordPress '+r.status)}const d=await r.json();if(!Array.isArray(d))throw Error('WordPress response');out.push(...d);if(d.length<100)break;if(i===30)throw Error('WordPress page limit')}return out}finally{clearTimeout(timeout)}
+}
+async function liveCatalog(snapshot){
+ const [wp,terms]=await Promise.all([wpPages('posts','id,date,link,title,excerpt,categories'),wpPages('categories','id,name,parent,link')]);
+ if(!wp.length||!terms.length)throw Error('Empty WordPress feed');
+ categories=new Map(terms.map(c=>[c.id,c]));
+ const old=new Map(snapshot.posts.map(p=>[p.id,p]));
+ return {...snapshot,categories:terms,posts:wp.map(p=>({...(old.get(p.id)||{routeLinks:[],distance_km:null}),id:p.id,title:plainHTML(p.title?.rendered),url:p.link,excerpt:plainHTML(p.excerpt?.rendered).slice(0,240),date:p.date.slice(0,10),categories:p.categories,types:typesFor(p.categories)}))};
+}
+function buildPosts(catalog,registry,points){
   categories=new Map(catalog.categories.map(c=>[c.id,c]));const features=new Map(points.features.filter(f=>f.geometry?.type==='Point').map(f=>[String(f.properties.id),f]));
   const byPost=new Map();for(const f of features.values()){const key=wpKey(f.properties.article);if(key){if(!byPost.has(key))byPost.set(key,[]);byPost.get(key).push(f)}}
   posts=catalog.posts.map(p=>{const rec=registry.records[p.id]||{}, pins=[], ids=new Set();const put=(f,role)=>{if(!f||ids.has(String(f.properties.id)))return;ids.add(String(f.properties.id));const [lon,lat]=f.geometry.coordinates, pr=f.properties;if(!Number.isFinite(lat)||!Number.isFinite(lon))return;pins.push({lat,lon,name:pr.name,label:role==='site'?'אתר מתועד':'אתר היסטורי קשור',region:pr.region||'',role,pointId:pr.id,precision:'נקודה ממפת נקודה בזמן',source:pr.article})};
@@ -53,13 +67,19 @@ async function init(){
    for(const f of [...(byPost.get('id:'+p.id)||[]),...(byPost.get(wpKey(p.url))||[])])put(f,p.types.includes('נקודה בזמן')?'site':'associated_site');
    for(const pin of rec.locations||[]){if(Number.isFinite(pin.lat)&&Number.isFinite(pin.lon))pins.push({...pin,name:pin.name||pin.label})}
    const cat=p.categories.map(id=>categories.get(id)).filter(Boolean);
-   const regions=[...new Set([...cat.filter(c=>c.parent===786886669).map(c=>c.name),...pins.map(pin=>pin.region).filter(Boolean)])];
+   const regions=[...new Set([...cat.filter(c=>c.parent===786886669).map(c=>c.name),...pins.map(pin=>regionAlias(pin.region)).filter(Boolean)])];
    const periods=cat.filter(c=>c.parent===768297368).map(c=>c.name);
    const gpx=[...(rec.gpx||[]),...pins.flatMap(pin=>{const g=features.get(String(pin.pointId))?.properties?.gpx;return g&&typeof g==='string'?[{url:g}]:[]})].filter(v=>v.url&&safeURL(v.url));
    const terms=normalized([p.title,p.excerpt,...p.types,...regions,...periods,...pins.map(x=>x.name),...cat.map(c=>c.name)].join(' '));return {...p,pins,regions,periods,gpx,terms}});
-  choices('type',posts.flatMap(p=>p.types));choices('region',posts.flatMap(p=>p.regions));choices('period',posts.flatMap(p=>p.periods));for(const id of controls){if(param.has(id))$(id).value=param.get(id)}
-  if(selected&&!posts.some(p=>String(p.id)===selected)){selected='';note('הפוסט המבוקש אינו נמצא במאגר.')}
-  $('updated').textContent='אינדקס מעודכן ל־'+catalog.generated;initMap();render(true);
+}
+function loadChoices(values){for(const id of ['type','region','period'])$(id).replaceChildren($(id).options[0]);choices('type',posts.flatMap(p=>p.types));choices('region',posts.flatMap(p=>p.regions));choices('period',posts.flatMap(p=>p.periods));for(const id of controls){const value=values.get(id);if(value!=null){$(id).value=value;if($(id).tagName==='SELECT'&&$(id).selectedIndex<0)$(id).selectedIndex=0}}}
+async function init(){
+ try{
+  const [catalog,registry,points]=await Promise.all([getJSON('catalog.json'),getJSON('locations.json'),getJSON('../point-in-time/points.geojson').catch(()=>({features:[],failed:true}))]);
+  if(points.failed)note('מפת נקודה בזמן אינה זמינה כרגע. החיפוש ונקודות הניווט האחרות עדיין זמינים.');
+  buildPosts(catalog,registry,points);loadChoices(param);
+  $('updated').textContent='גיבוי מאגר: '+catalog.generated;initMap();render(true);
+  try{const live=await liveCatalog(catalog);const values=new Map(controls.map(id=>[id,$(id).value]));buildPosts(live,registry,points);loadChoices(values);$('updated').textContent='רשימת פוסטים וקטגוריות מעודכנת מ־WordPress';render(true)}catch(err){console.info('Using catalog snapshot:',err.message)}
  }catch(err){note('לא ניתן היה לטעון את המאגר. נסו לרענן את הדף.');$('count').textContent='המאגר אינו זמין';console.error(err)}
 }
 function initMap(){if(!window.L){$('map').textContent='המפה אינה זמינה כרגע.';return}map=L.map('map',{scrollWheelZoom:false}).setView([31.7,35.0],8);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);markers=L.layerGroup().addTo(map);trackLayer=L.layerGroup().addTo(map);$('fit').addEventListener('click',fitMap)}
@@ -68,7 +88,7 @@ function synchronize(){const u=new URL(location.href);for(const id of controls){
 function render(fit){const q=normalized($('q').value).trim().split(/\s+/).filter(Boolean);const type=$('type').value,region=$('region').value,period=$('period').value,data=$('data').value,sort=$('sort').value;
  filtered=posts.filter(p=>(!selected||String(p.id)===selected)&&q.every(x=>p.terms.includes(x))&&(!type||p.types.includes(type))&&(!region||p.regions.includes(region))&&(!period||p.periods.includes(period))&&(!data||data==='pin'&&p.pins.length||data==='route'&&(p.routeLinks.length||p.gpx.length)||data==='gpx'&&p.gpx.length||data==='missing'&&!p.pins.length));
  filtered.sort((a,b)=>sort==='name'?a.title.localeCompare(b.title,'he'):sort==='old'?a.date.localeCompare(b.date):b.date.localeCompare(a.date));
- $('count').textContent=filtered.length+' תוצאות';$('coverage').textContent=filtered.filter(p=>p.pins.length).length+' עם מיקום · '+filtered.filter(p=>p.routeLinks.length||p.gpx.length).length+' עם קישור למסלול';page=Math.max(1,Math.min(page,Math.ceil(filtered.length/perPage)));renderCards();renderMap(fit);synchronize()
+ $('count').textContent=filtered.length===1?'תוצאה אחת':filtered.length+' תוצאות';$('coverage').textContent=filtered.filter(p=>p.pins.length).length+' עם מיקום · '+filtered.filter(p=>p.routeLinks.length||p.gpx.length).length+' עם קישור למסלול';page=Math.max(1,Math.min(page,Math.ceil(filtered.length/perPage)));renderCards();renderMap(fit);synchronize()
 }
 function renderCards(){const c=$('cards');c.replaceChildren();if(!filtered.length){const e=create('div','לא נמצאו תוצאות. נסו להסיר מסננים או לשנות את מילות החיפוש.','empty');c.append(e)}else for(const p of filtered.slice((page-1)*perPage,page*perPage))c.append(card(p));
  const pages=$('pagination');pages.replaceChildren();if(filtered.length>perPage){const prev=create('button','הקודם');prev.disabled=page<=1;prev.onclick=()=>{page--;renderCards();$('cards').scrollIntoView({block:'start'})};const next=create('button','הבא');next.disabled=page>=Math.ceil(filtered.length/perPage);next.onclick=()=>{page++;renderCards();$('cards').scrollIntoView({block:'start'})};pages.append(prev,create('span',page+' / '+Math.ceil(filtered.length/perPage)),next)}}
