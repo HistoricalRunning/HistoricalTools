@@ -1593,6 +1593,52 @@
         }
       ]
     },
+    "8947": {
+      "point_ids": [],
+      "locations": [
+        {
+          "role": "start",
+          "label": "תחילת המסלול המעגלי - חניית בריכת פצאל",
+          "lat": 32.04614245714092,
+          "lon": 35.42920191408143,
+          "region": "מזרח השומרון ובקעת הירדן",
+          "source": "https://mapeak.com/share/duv1JZH2xo",
+          "precision": "route_start_geometry"
+        },
+        {
+          "role": "start",
+          "label": "תחילת מקטע השביל השחור - עינות פצאל",
+          "lat": 32.05041742552332,
+          "lon": 35.405731322097864,
+          "region": "מזרח השומרון ובקעת הירדן",
+          "source": "https://mapeak.com/share/C29TWrjtgE",
+          "precision": "route_start_geometry"
+        }
+      ],
+      "gpx": [
+        {
+          "url": "gpx/8947-wadi-rashash-loop.gpx",
+          "source": "https://mapeak.com/share/duv1JZH2xo",
+          "label": "מסלול מעגלי סובב ואדי א-רשאש · 16.23 ק״מ",
+          "distance_km": 16.23,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 698,
+          "nearby_points": []
+        },
+        {
+          "url": "gpx/8947-einot-fasail-black-trail.gpx",
+          "source": "https://mapeak.com/share/C29TWrjtgE",
+          "label": "מקטע השביל השחור (עינות פצאל לעין רשאש) · 4.41 ק״מ",
+          "distance_km": 4.41,
+          "track_kind": "provider_shared_geometry",
+          "provider": "Mapeak",
+          "point_count": 140,
+          "nearby_points": []
+        }
+      ],
+      "preferred_gpx_url": "gpx/8947-wadi-rashash-loop.gpx"
+    },
     "9075": {
       "point_ids": [],
       "locations": [
@@ -2095,6 +2141,36 @@
       "point_ids": [
         {
           "id": "038",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9893": {
+      "point_ids": [
+        {
+          "id": "039",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9894": {
+      "point_ids": [
+        {
+          "id": "040",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9895": {
+      "point_ids": [
+        {
+          "id": "041",
           "role": "site"
         }
       ],

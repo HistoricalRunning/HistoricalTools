@@ -887,6 +887,81 @@
         "location_source": "https://mapcarta.com/W29990335",
         "location_precision": "mapped site coordinates"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.371984,
+          32.040768
+        ]
+      },
+      "properties": {
+        "id": "039",
+        "name": "עין רשש (עין רשאש)",
+        "name_en": "Ein Rashash (Ein Rasis)",
+        "itm": "",
+        "category": "מעיין",
+        "region": "מזרח השומרון",
+        "summary": "מעיין שכבה במורדות הרי בנימין מעל ואדי א-רשאש. המים פורצים מן הסלע ונאספים בבריכה המשקיפה על בקעת הירדן והסרטבה.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/23/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%a2%d7%99%d7%9f-%d7%a8%d7%a9%d7%a9/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null,
+        "location_source": "https://www.google.com/maps/search/?api=1&query=32.040768,35.371984",
+        "location_precision": "published coordinates; cross-checked with Mapeak marker"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.413256110716,
+          32.051507866445
+        ]
+      },
+      "properties": {
+        "id": "040",
+        "name": "טחונת אל פצאיל",
+        "name_en": "Tahunat al-Fasail",
+        "itm": "",
+        "category": "טחנת קמח",
+        "region": "בקעת הירדן",
+        "summary": "טחנת קמח עות'מאנית בנחל פצאל שקיבלה מים ממערכת אמת המים הקדומה. שרידי המבנה ופיר הנפילה ממחישים את ניצול כוח המים לטחינת תבואה.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/23/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%98%d7%97%d7%95%d7%a0%d7%aa-%d7%90%d7%9c-%d7%a4%d7%a6%d7%90%d7%99%d7%9c/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null,
+        "location_source": "https://amudanan.co.il/w/P884436",
+        "location_precision": "published coordinates; cross-checked with Mapeak marker"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.429632,
+          32.046059
+        ]
+      },
+      "properties": {
+        "id": "041",
+        "name": "בריכת פצאל (בריכת הורדוס)",
+        "name_en": "Fasail Reservoir (Herod's Pool)",
+        "itm": "",
+        "category": "בריכת אגירה",
+        "region": "בקעת הירדן",
+        "summary": "בריכת אגירה עתיקה בבקעת פצאל, שנקשרה לאמת המים של עינות פצאל. תיארוכה לכל הפחות לתקופה האומיית, וקיימת השערה בדבר ראשית הרודיאנית.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/23/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%91%d7%a8%d7%99%d7%9b%d7%aa-%d7%a4%d7%a6%d7%90%d7%9c/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null,
+        "location_source": "https://www.hamichlol.org.il/%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%A4%D7%A6%D7%90%D7%9C",
+        "location_precision": "published coordinates; cross-checked with Mapeak marker"
+      }
     }
   ]
 }
