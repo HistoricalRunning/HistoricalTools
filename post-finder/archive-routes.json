@@ -1,0 +1,2666 @@
+{
+  "schema_version": 1,
+  "generated": "2026-12-23",
+  "description": "Curated route archive. Standalone entries are distinct from WordPress posts; linked entries share a canonical route source URL with the indicated route post(s); related entries have an explicit article reference without geometry verification. Distances from archive descriptions are unverified unless GPX is separately recorded.",
+  "routes": [
+    {
+      "id": "archive-335",
+      "title": "אדוריים ושקף",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        21.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/TDh7kBufXw"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/438547176"
+        }
+      ]
+    },
+    {
+      "id": "archive-45",
+      "title": "אימון עליות בהר הזבל הקטן בפתח תקווה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/dLAnuw5xio"
+        }
+      ]
+    },
+    {
+      "id": "archive-340",
+      "title": "בן שמן צפוני, נחל מודיעין וקברות המכבים",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/415234195"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/rFQKvKgWIl"
+        }
+      ]
+    },
+    {
+      "id": "archive-314",
+      "title": "בן שמן, מחצבת נשר וענאבה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/Jnc9CSJEZB"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/410393272"
+        }
+      ]
+    },
+    {
+      "id": "archive-137",
+      "title": "בקעת הורקניה – המבצר, הסכין והמעלות",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [
+        24.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/QVoiCg8UyH"
+        }
+      ]
+    },
+    {
+      "id": "archive-128",
+      "title": "גבעות צפוניות בעמק איילון ועין מח״ר",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        9.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/6M8yECTqWN"
+        }
+      ]
+    },
+    {
+      "id": "archive-350",
+      "title": "דליה ורמת מנשה – שבילים, טחנת קמח ומעיינות",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "צפון מערבי"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/RKeamM4mlT"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/471385829"
+        }
+      ]
+    },
+    {
+      "id": "archive-266",
+      "title": "דרכי הבשמים בצפון מכתש רמון ומעלה מחמל",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "דרום"
+      ],
+      "distances_km": [
+        32.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/323586027"
+        }
+      ]
+    },
+    {
+      "id": "archive-244",
+      "title": "הדום השומרון – חורבת דסרה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "שומרון"
+      ],
+      "distances_km": [
+        10.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/278071004"
+        }
+      ]
+    },
+    {
+      "id": "archive-332",
+      "title": "המעלות הדרומיים של נחל אוג המרכזי",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/OWpPVj96N0|"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/432000081"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/Mc24wfn3Qh"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/432002104"
+        }
+      ]
+    },
+    {
+      "id": "archive-370",
+      "title": "הערים האבודות ומערת המקדש בגליל המערבי",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "צפון מערבי"
+      ],
+      "distances_km": [
+        15.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/kFVMDBjU8Y"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/522566182"
+        }
+      ]
+    },
+    {
+      "id": "archive-361",
+      "title": "הר איתן, נחל חנדק ועלייה מנחל שורק לעין ספיר",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/iXo9oJ4Nos"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/515305712"
+        }
+      ]
+    },
+    {
+      "id": "archive-242",
+      "title": "הרי הטרודוס – המכרה, האגם והמפלים המזרחיים",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "חו״ל"
+      ],
+      "distances_km": [
+        12.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/268162355"
+        }
+      ]
+    },
+    {
+      "id": "archive-206",
+      "title": "ואדי קלט – ממצפה אורית דרך אלון, מצפה חגי ועין קלט",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [
+        10.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/oDM9BfX3GH"
+        }
+      ]
+    },
+    {
+      "id": "archive-239",
+      "title": "ואדי קלט, נחל גבים ושילחה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/2p2cOCXxEs"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/264341898"
+        }
+      ]
+    },
+    {
+      "id": "archive-197",
+      "title": "ואדיות חיפה, סטלה מאריס ובוסתן כיאט",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מישור החוף הצפוני"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/225954297"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/lkz5LVwq0Z"
+        }
+      ]
+    },
+    {
+      "id": "archive-253",
+      "title": "חקר ארץ הכפירה הצפונית",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        19.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/299534228"
+        }
+      ]
+    },
+    {
+      "id": "archive-375",
+      "title": "חקר דרום בית אריה – עתיקות ומעיינות",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "שומרון"
+      ],
+      "distances_km": [
+        13.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/Y1Sr85O5gu"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/529950108"
+        }
+      ]
+    },
+    {
+      "id": "archive-193",
+      "title": "חקר סביב אנדרטת מגילות האש",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        20.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/CVcyMflk45"
+        }
+      ]
+    },
+    {
+      "id": "archive-292",
+      "title": "חקר קו המשואות במכוך",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/YKid7JKbtw"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/mmJ5i26QWj"
+        }
+      ]
+    },
+    {
+      "id": "archive-310",
+      "title": "יער ראש העין – האגם, אבן העזר וחורבת דיר",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        10.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/406364768"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/eKzUBFcdWj"
+        }
+      ]
+    },
+    {
+      "id": "archive-86",
+      "title": "ירקון ואנטיפטרוס – 18 ו־24 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [],
+      "distances_km": [
+        18.0,
+        24.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/6ukEJGqTUB"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/ibMsOLVMOw"
+        }
+      ]
+    },
+    {
+      "id": "archive-212",
+      "title": "לכיש ונחל אדוריים",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        24.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/a5idzMn0q9"
+        }
+      ]
+    },
+    {
+      "id": "archive-304",
+      "title": "מאבנת למבצר הורקניה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [
+        30.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/HCa3TK0AJX"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/388833824"
+        }
+      ]
+    },
+    {
+      "id": "archive-28",
+      "title": "מאלמוג דרך נחל אוג לקומראן",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [
+        16.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/CyfDQSh1m5"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/73399523"
+        }
+      ]
+    },
+    {
+      "id": "archive-14",
+      "title": "מהאון להר שריר, תצפית נחל הירמוך ועין שריר",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "צפון מזרחי"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "AllTrails",
+          "url": "https://www.alltrails.com/explore/map/haonyarmuch22km-bc05ca6"
+        }
+      ]
+    },
+    {
+      "id": "archive-79",
+      "title": "מחוות מעוז צבי לחרמש דרך נחל חדרה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "שומרון"
+      ],
+      "distances_km": [
+        22.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/SgZ6eRx5Cu"
+        }
+      ]
+    },
+    {
+      "id": "archive-205",
+      "title": "מכתש רמון – אזור נחל גוונים",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "דרום"
+      ],
+      "distances_km": [
+        26.0,
+        33.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/yhag8BSSyN"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/239436133"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/dzMYND0PEO"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/239429936"
+        }
+      ]
+    },
+    {
+      "id": "archive-327",
+      "title": "ממעלה אדומים לתצפית טיבק קוטייף",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [
+        17.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/IpKKKzS0BU"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/425162480"
+        }
+      ]
+    },
+    {
+      "id": "independent-9560",
+      "title": "מסלול באזור ג׳בל אל־קהמום",
+      "source": "public_route_reference",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/cTszTgQrBt"
+        }
+      ]
+    },
+    {
+      "id": "independent-9699",
+      "title": "מסלול באזור דיר דקלה",
+      "source": "public_route_reference",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/CwyFP5HYXG"
+        }
+      ]
+    },
+    {
+      "id": "archive-13",
+      "title": "מסלול באזור יבנאל",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "צפון מזרחי"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "AllTrails",
+          "url": "https://www.alltrails.com/explore/map/mon-10-may-2021-06-42-1a638db"
+        }
+      ]
+    },
+    {
+      "id": "archive-53",
+      "title": "מסלול באזור צובה – 28 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        28.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/Fu3upwMEbD"
+        }
+      ]
+    },
+    {
+      "id": "archive-80",
+      "title": "מסלול במבוא חורון – 24 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        24.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/o9nurQTG1G"
+        }
+      ]
+    },
+    {
+      "id": "archive-50",
+      "title": "מסלול הנצחה ביער ריחן",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "שומרון"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/KIowwQMEYC"
+        }
+      ]
+    },
+    {
+      "id": "archive-294",
+      "title": "מעין גדי להר חלד",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [
+        31.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/hTDtu8oUCH"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/346718701"
+        }
+      ]
+    },
+    {
+      "id": "archive-201",
+      "title": "מעין מסילה לפארק קנדה, עין איוב ותל עקד",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        15.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/236157459"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/vw22c56LcC"
+        }
+      ]
+    },
+    {
+      "id": "archive-192",
+      "title": "מפתח תקווה דרך רמת גן לתל אביב ויפו",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מישור החוף המרכזי, תל אביב וגוש דן"
+      ],
+      "distances_km": [
+        25.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/wlr3dYyrGq"
+        }
+      ]
+    },
+    {
+      "id": "archive-170",
+      "title": "מפתח תקווה לאורך נחל שילה לאנטיפטרוס וחזרה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מישור החוף המרכזי, תל אביב וגוש דן"
+      ],
+      "distances_km": [
+        20.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/qeArBqd012"
+        }
+      ]
+    },
+    {
+      "id": "archive-333",
+      "title": "נחל גחר",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [],
+      "distances_km": [
+        13.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/427203044"
+        }
+      ]
+    },
+    {
+      "id": "archive-222",
+      "title": "נחל פורה, נחל שקמה ותל מלחה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "דרום"
+      ],
+      "distances_km": [
+        20.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/247047336"
+        }
+      ]
+    },
+    {
+      "id": "archive-83",
+      "title": "נחל פרת – 27 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [
+        27.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/0fvakWakrk"
+        }
+      ]
+    },
+    {
+      "id": "archive-357",
+      "title": "נחלת יהודה ובריכות הסטף",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        15.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/VK3oTpusmx"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/504763752"
+        }
+      ]
+    },
+    {
+      "id": "archive-167",
+      "title": "סובב באב אל וואד – 20 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        20.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/1tyQ22i7Gj"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/148681049"
+        }
+      ]
+    },
+    {
+      "id": "archive-300",
+      "title": "סובב בורנה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        18.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/qamE6Nf17L"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/364418033"
+        }
+      ]
+    },
+    {
+      "id": "archive-347",
+      "title": "סובב בית קברות ירקון לאורך נחל הירקון",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "שרון"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/wd456lXMen"
+        }
+      ]
+    },
+    {
+      "id": "archive-237",
+      "title": "סובב הבור האיראני",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/nXgPEz0IjA"
+        }
+      ]
+    },
+    {
+      "id": "archive-267",
+      "title": "סובב הגן הארכיאולוגי ברמת רחל",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        14.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/324249726"
+        }
+      ]
+    },
+    {
+      "id": "archive-234",
+      "title": "סובב הר גיורא ושיח מרזוק",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/258504100"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/258505195"
+        }
+      ]
+    },
+    {
+      "id": "archive-247",
+      "title": "סובב חביס ומעיינות ירושלים",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/289931511"
+        }
+      ]
+    },
+    {
+      "id": "archive-369",
+      "title": "סובב יער ברעם ומעיינות האזור",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "צפון מערבי"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/C1gspIdeZS"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/522560626"
+        }
+      ]
+    },
+    {
+      "id": "archive-318",
+      "title": "סובב כיסלון",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        10.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/413836120"
+        }
+      ]
+    },
+    {
+      "id": "archive-374",
+      "title": "סובב לטרון, נחל נחשון, נבי איוב, תל עקד ואמאוס",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/OJl2atx81j"
+        }
+      ]
+    },
+    {
+      "id": "archive-229",
+      "title": "סובב מעלה עקרבים",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "דרום"
+      ],
+      "distances_km": [
+        20.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/bDf9Jrp13q"
+        }
+      ]
+    },
+    {
+      "id": "archive-342",
+      "title": "סובב עין עקב",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "דרום"
+      ],
+      "distances_km": [
+        18.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/452844705"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/F8l6piDDwf"
+        }
+      ]
+    },
+    {
+      "id": "archive-78",
+      "title": "סובב רמת רחל והר חומה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        12.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/Ck1vcHgV33"
+        }
+      ]
+    },
+    {
+      "id": "archive-264",
+      "title": "סינגל רבה ומגרש המשחקים הוורטיקלי",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/322564961"
+        }
+      ]
+    },
+    {
+      "id": "archive-235",
+      "title": "סנסן – 20 ק״מ ללא גבעות הקרב",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        20.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/259985525"
+        }
+      ]
+    },
+    {
+      "id": "archive-353",
+      "title": "עמק הארזים, נחל שמואל, אלוני שמואל ונבי למון",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        15.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/wEx1uLzLXj"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/491679015"
+        }
+      ]
+    },
+    {
+      "id": "archive-309",
+      "title": "קולה וכלנית",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        12.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/405119765"
+        }
+      ]
+    },
+    {
+      "id": "archive-270",
+      "title": "קלט–מכוך – 30 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [
+        30.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/325559871"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/VQ5wCAVGjO"
+        }
+      ]
+    },
+    {
+      "id": "archive-162",
+      "title": "ריצה באזור החרמון – 14 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "צפון מזרחי"
+      ],
+      "distances_km": [
+        14.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/0a7G0Ll5vC"
+        }
+      ]
+    },
+    {
+      "id": "archive-188",
+      "title": "ריצה ביער השחור, גרמניה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "חו״ל"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/179695855"
+        }
+      ]
+    },
+    {
+      "id": "archive-5",
+      "title": "ריצה רטובה בנחל הירקון – 21 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "שרון"
+      ],
+      "distances_km": [
+        21.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "AllTrails",
+          "url": "https://www.alltrails.com/explore/map/auja21wet-6b18003"
+        }
+      ]
+    },
+    {
+      "id": "archive-135",
+      "title": "ריצת חוף באזור חוף הצוק",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מישור החוף המרכזי, תל אביב וגוש דן"
+      ],
+      "distances_km": [
+        10.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/139983104"
+        }
+      ]
+    },
+    {
+      "id": "archive-358",
+      "title": "ריצת לילה אל הר המונטאר",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מדבר יהודה"
+      ],
+      "distances_km": [
+        30.0,
+        32.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/gwC4chvl5i"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/507640414"
+        }
+      ]
+    },
+    {
+      "id": "archive-183",
+      "title": "ריצת לילה ביגור",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מישור החוף הצפוני"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/174250991"
+        }
+      ]
+    },
+    {
+      "id": "archive-69",
+      "title": "ריצת שטח באזור לכיש – 25 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        25.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/ab4a3K70JH"
+        }
+      ]
+    },
+    {
+      "id": "archive-168",
+      "title": "ריצת שטח באזור שער הגיא – 32 ק״מ",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "ירושלים ופרוזדור ירושלים"
+      ],
+      "distances_km": [
+        32.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/151607422"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/xJTVkg90pR"
+        }
+      ]
+    },
+    {
+      "id": "archive-3",
+      "title": "ריצת שטח בחורשים",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "שרון"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "AllTrails",
+          "url": "https://www.alltrails.com/explore/map/morning-run-1d2a48c--4"
+        }
+      ]
+    },
+    {
+      "id": "archive-250",
+      "title": "רכס הרי הטרודוס הצפון־מערביים",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "חו״ל"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/293884187"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/293884458"
+        }
+      ]
+    },
+    {
+      "id": "archive-148",
+      "title": "רמת השרון ונחל פרדסים",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "שרון"
+      ],
+      "distances_km": [
+        13.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/Wq44jeZ52K"
+        }
+      ]
+    },
+    {
+      "id": "archive-355",
+      "title": "שדות השפלה ובאר האלה",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/AtjMrNcjof"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/498939334"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/498799363"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/973pbNIWRi"
+        }
+      ]
+    },
+    {
+      "id": "archive-96",
+      "title": "שמורת כתף ביתוניא",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "שומרון"
+      ],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/113910940"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/ODD6VmlMHy"
+        }
+      ]
+    },
+    {
+      "id": "archive-352",
+      "title": "תל גזר ועין ירד",
+      "source": "route_archive",
+      "status": "standalone",
+      "post_ids": [],
+      "regions": [
+        "מרכז ושפלה"
+      ],
+      "distances_km": [
+        10.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/AIsG62IbY6"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/487697410"
+        }
+      ]
+    },
+    {
+      "id": "linked-7724",
+      "title": "Jerusalem Hills",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        7724
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/UXg4cxC73e"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/408998179"
+        }
+      ]
+    },
+    {
+      "id": "linked-2880",
+      "title": "אולטרה סובב סהל אלבטוף (בקעת בית נטופה)",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        2880
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/UB8pZtRCKG"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/YCFF649Mt1"
+        }
+      ]
+    },
+    {
+      "id": "linked-1141",
+      "title": "אל מערות חזן ממושב לכיש",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        1141
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/FedmdhYglt"
+        }
+      ]
+    },
+    {
+      "id": "linked-4361",
+      "title": "אל מערכת מערות חורבת עמודה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        4361
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/zGGWM7wCvy"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/307330382"
+        }
+      ]
+    },
+    {
+      "id": "linked-9182",
+      "title": "בית ג’ימאל ותל ירמות",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        9182
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/cVyXU19kmY"
+        }
+      ]
+    },
+    {
+      "id": "related-285",
+      "title": "גבע בנימין, נחל מכמש ונחל פרת",
+      "source": "route_archive",
+      "status": "related",
+      "post_ids": [
+        5702
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/336075999"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/336076424"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/336077182"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/336077352"
+        }
+      ]
+    },
+    {
+      "id": "linked-659",
+      "title": "דרך דיפנבייקר ושער הגיא (באב אל ואד)",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        659
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/EHmaxgVWUn"
+        }
+      ]
+    },
+    {
+      "id": "linked-5647",
+      "title": "היובל העליון של נחל אוג ויער הצופים",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        5647
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/uQZRNmETqT"
+        }
+      ]
+    },
+    {
+      "id": "related-298",
+      "title": "הכנת מסלול קו המשואות",
+      "source": "route_archive",
+      "status": "related",
+      "post_ids": [
+        5702
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/354991681"
+        }
+      ]
+    },
+    {
+      "id": "linked-5848",
+      "title": "המנזרים התלויים של עמק נחל מכמש (ואדי צוינית) העליון",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        5848
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/o0kcJbCE42"
+        }
+      ]
+    },
+    {
+      "id": "linked-1998",
+      "title": "הר ערקוב מחייה וחרוטות הסלע הנבטיות",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        1998
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/f5I7wrZmlg"
+        }
+      ]
+    },
+    {
+      "id": "linked-2024",
+      "title": "ואדי וחיתה (הסכין) והר הכוכב",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        2024
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/214dl9vEnq"
+        }
+      ]
+    },
+    {
+      "id": "linked-6247",
+      "title": "ואדי חביבי עד מצפה דני",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        6247
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/AVEzTuRG4c"
+        }
+      ]
+    },
+    {
+      "id": "linked-6051",
+      "title": "ואדי מכוך אל הר הכוכב דרך טאריק אבו ג’ורג’",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        6051
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/YRXtNipf0F"
+        }
+      ]
+    },
+    {
+      "id": "linked-5577-7546",
+      "title": "מַסְלוּל קַו הַמַּשּׂוּאוֹת בֵּין הַר הַמִּשְׁחָה לְסַרְטַבָּה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        5577,
+        7546
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/Wy6gar2IIf"
+        }
+      ]
+    },
+    {
+      "id": "linked-5759",
+      "title": "מבצר קולה הצלבני וצפון הדום השומרון",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        5759
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/0ypgO9CnfM"
+        }
+      ]
+    },
+    {
+      "id": "linked-3090",
+      "title": "ממלכת הנבטים עבדת-סובוטה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        3090
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/252238016"
+        }
+      ]
+    },
+    {
+      "id": "linked-5353",
+      "title": "מנחל תקוע אל המנזר הביזנטי – אליסיום ובור העמודים",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        5353
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/YiopnNzmf2"
+        }
+      ]
+    },
+    {
+      "id": "related-351",
+      "title": "מסלול חוף באזור קיסריה ודור",
+      "source": "route_archive",
+      "status": "related",
+      "post_ids": [
+        907
+      ],
+      "regions": [],
+      "distances_km": [
+        12.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/AtlNgK9H71"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/479928273"
+        }
+      ]
+    },
+    {
+      "id": "linked-268",
+      "title": "מסלול סביב שמורת הדום השומרון במקומות שאינם שמורת טבע סגורה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        268
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/qi3tMLBXTH"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/242800597"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/wL6avuZvvW"
+        }
+      ]
+    },
+    {
+      "id": "linked-1105",
+      "title": "מסלול ריצה הסטורי בצפון פתח תקווה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        1105
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/NFxPigig6j"
+        }
+      ]
+    },
+    {
+      "id": "linked-4491",
+      "title": "מסלול שלושת המבצרים של עמק איילון",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        4491
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/283104404"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/gCRgQN45dK"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/isyk0RKH2B"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/314418657"
+        }
+      ]
+    },
+    {
+      "id": "linked-2226",
+      "title": "מסלול תעלות ומשלטים",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        2226
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/7o2x5QOZ4E"
+        }
+      ]
+    },
+    {
+      "id": "linked-7728",
+      "title": "מסלולים בעציון גבר",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        7728
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/323802075"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/yJk8K04CcV"
+        }
+      ]
+    },
+    {
+      "id": "linked-2514",
+      "title": "מעלות ראש עין פשחה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        2514
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/HcwVGIbWcK"
+        }
+      ]
+    },
+    {
+      "id": "linked-9815",
+      "title": "מצאן קידר אל המבצר החשמונאי הורקניה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        9815
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/BPAA5MAS4O"
+        }
+      ]
+    },
+    {
+      "id": "linked-7572",
+      "title": "מקורות מידע והכנת מסלולים של איזור לפקארה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        7572
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/405675428"
+        }
+      ]
+    },
+    {
+      "id": "linked-408",
+      "title": "נחל יתלה, הר הרוח ובית תול",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        408
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/QgcGHlaOU8"
+        }
+      ]
+    },
+    {
+      "id": "linked-988",
+      "title": "נחל מכוך ומנזר חלת-א-דנביה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        988
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/nBofi6H3lk"
+        }
+      ]
+    },
+    {
+      "id": "linked-5260",
+      "title": "נחל שילה העילי – הוֹי, אַרְצִי מוֹלַדְתִּי. הַר-טְרָשִׁים קֵרֵחַ",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        5260
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/327346490"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/km2AX0iXYq"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/327602383"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/327600442"
+        }
+      ]
+    },
+    {
+      "id": "related-278",
+      "title": "נחל תקוע ודיר אליסיום",
+      "source": "route_archive",
+      "status": "related",
+      "post_ids": [
+        5353
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/jKZhsHduZ8"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/331007614"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/334539303"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/HjtH5hwFqZ"
+        }
+      ]
+    },
+    {
+      "id": "linked-9075",
+      "title": "סובב הר איתן מורחב ומערת יוחנן המטביל",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        9075
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/gmI2tAPneW"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/508164161"
+        }
+      ]
+    },
+    {
+      "id": "linked-936",
+      "title": "סובב מחצבת ראש העין בסינגל רבה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        936
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/CaoQ8IJ0KD"
+        }
+      ]
+    },
+    {
+      "id": "linked-2754",
+      "title": "סובב מצדה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        2754
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/du3fyO95uq"
+        }
+      ]
+    },
+    {
+      "id": "related-273",
+      "title": "סובב צבארין, מעיינות וראשית אמת המים העליונה לקיסריה",
+      "source": "route_archive",
+      "status": "related",
+      "post_ids": [
+        4610
+      ],
+      "regions": [],
+      "distances_km": [
+        15.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/K7SIMB4N0m"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/327738154"
+        }
+      ]
+    },
+    {
+      "id": "linked-3538-4270",
+      "title": "סופ”ש ריצות שטח בקפריסין מאי 2024",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        3538,
+        4270
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/268160736"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/271272119"
+        }
+      ]
+    },
+    {
+      "id": "linked-5159",
+      "title": "עתלית",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        5159
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/5CFyJxxDC6"
+        }
+      ]
+    },
+    {
+      "id": "related-274",
+      "title": "פארק קנדה ואמות המים של אמאוס ניקופוליס",
+      "source": "route_archive",
+      "status": "related",
+      "post_ids": [
+        4491
+      ],
+      "regions": [],
+      "distances_km": [
+        11.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/328814570"
+        }
+      ]
+    },
+    {
+      "id": "linked-4954",
+      "title": "פלמחים ויבנה ים",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        4954
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/323395563"
+        }
+      ]
+    },
+    {
+      "id": "linked-4127",
+      "title": "צפון מערב ירושלים NW-JLM",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        4127
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/rcRZlgw5DX"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/bMQRWdzrGT"
+        }
+      ]
+    },
+    {
+      "id": "related-138",
+      "title": "קיסריה עד תל דור לאורך החוף",
+      "source": "route_archive",
+      "status": "related",
+      "post_ids": [
+        907
+      ],
+      "regions": [],
+      "distances_km": [
+        25.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/JugfX2hWwJ"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/140733342"
+        }
+      ]
+    },
+    {
+      "id": "linked-218",
+      "title": "ריצה אורבנית בירושלים",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        218
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "AllTrails",
+          "url": "https://www.alltrails.com/explore/map/having-fun-running-jerusalem-bdb3c27"
+        }
+      ]
+    },
+    {
+      "id": "related-133",
+      "title": "ריצה אורבנית היסטורית בתל אביב ויפו",
+      "source": "route_archive",
+      "status": "related",
+      "post_ids": [
+        94
+      ],
+      "regions": [],
+      "distances_km": [
+        25.0
+      ],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/qPTKE8RVdH"
+        }
+      ]
+    },
+    {
+      "id": "linked-1912",
+      "title": "ריצה אל סוזכים (ח’ אל קוסייר) באיזור מצוקי דרגות",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        1912
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/141564036"
+        }
+      ]
+    },
+    {
+      "id": "linked-2071",
+      "title": "ריצה באיזור ממשית",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        2071
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/ZVStr9i5GM"
+        }
+      ]
+    },
+    {
+      "id": "linked-395",
+      "title": "ריצה באיזור מרסבא",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        395
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/yiDP85xohK"
+        },
+        {
+          "platform": "Mapeak",
+          "url": "https://mapeak.com/share/RDRLcLBYiZ"
+        }
+      ]
+    },
+    {
+      "id": "linked-174",
+      "title": "ריצה באיזור תחנת הרכבת של נחל שורק (סראר) עד תל מקנה",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        174
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/P810yUdFDj"
+        }
+      ]
+    },
+    {
+      "id": "linked-3072",
+      "title": "ריצה בנחל נרבתא",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        3072
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/248886243"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/QGZtaMFVf6"
+        }
+      ]
+    },
+    {
+      "id": "linked-2253",
+      "title": "ריצה בתוואי נחל איילון המערבי",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        2253
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/186642661"
+        }
+      ]
+    },
+    {
+      "id": "linked-1664",
+      "title": "ריצת דרכי הבשמים הנבטיות של ירדן",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        1664
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/nSZFXcqUMZ"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/gXAqXPUPPC"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/yi7oqLiHy3"
+        }
+      ]
+    },
+    {
+      "id": "linked-1351",
+      "title": "ריצת הכירות עם ואדי ראם (מאדים)",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        1351
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/yJBmE3uo6m"
+        }
+      ]
+    },
+    {
+      "id": "linked-1971",
+      "title": "ריצת שטח בהר כרכום מכביש 10",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        1971
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/7oK2t69NNS"
+        }
+      ]
+    },
+    {
+      "id": "linked-166",
+      "title": "ריצת שטח בואדי קלט",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        166
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/DbBJfV8dWG"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/RJuc9D44Wu"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/My8LWH4ph0"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/SgnTlE5F8k"
+        }
+      ]
+    },
+    {
+      "id": "linked-2379",
+      "title": "ריצת שטח למבצר האחרון של פלשתינה (ארץ ישראל) – מצדה בכרמל",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        2379
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/vqZ7OvBdll"
+        }
+      ]
+    },
+    {
+      "id": "linked-5173",
+      "title": "רעים בארי והאתרים הנבטיים",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        5173
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/429167966"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/2h4Vl9M38t"
+        }
+      ]
+    },
+    {
+      "id": "linked-4746-9465",
+      "title": "רשימת ריצות קרובות…",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        4746,
+        9465
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/pkhD2l9ytd"
+        }
+      ]
+    },
+    {
+      "id": "linked-1636",
+      "title": "שיטוטים בהרי ירושלים",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        1636
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/aOc87z5jyu"
+        },
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/BG03tvchDB"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/413563448"
+        }
+      ]
+    },
+    {
+      "id": "linked-4418",
+      "title": "שיטוטים בעמק האלה ופארק עדולם",
+      "source": "route_archive",
+      "status": "linked",
+      "post_ids": [
+        4418
+      ],
+      "regions": [],
+      "distances_km": [],
+      "routeLinks": [
+        {
+          "platform": "Israel Hiking",
+          "url": "https://israelhiking.osm.org.il/share/1kk9Bs41nF"
+        },
+        {
+          "platform": "Garmin",
+          "url": "https://connect.garmin.com/modern/course/308749989"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Post and route finder / מאגר מסלולים ואתרים
 
-This directory indexes the public WordPress blog only. It contains no private group chat archive.
+This directory indexes the public WordPress blog and a separate curated public route archive. It contains no private group chat archive.
 
 ## Files and responsibilities
 - `catalog.json`: public WordPress post metadata, stable numeric post ID, title, URL, type, categories, published route links. Snapshot dated 2026-12-23.
@@ -20,3 +20,10 @@ No GPX files were directly linked in the audited posts or existing points, so no
 
 ## Maintenance
 At page load the finder attempts to refresh the public WordPress post list, titles, excerpts and categories directly from the unauthenticated WordPress REST API, using catalog.json as a fallback. New route links and manually recorded navigation coordinates need to be added to the catalog or location register; new curated map pins automatically join by public article URL. Keep catalog.json periodically refreshed as a fallback. Never index private posts. Geographic filters combine existing WordPress categories and curated point regions. The interface does not invent regional boundaries or guess a region from an unverified navigation pin.
+
+## Separate route archive
+- archive-routes.json contains only curated, public-safe route titles, public provider share links, optional geographic labels and described distances. It does not contain the source group conversation, sender names, coordination details, unpublished tracks, private activities, meeting coordinates, or an assertion that a run was completed.
+- The default finder remains the WordPress post/site collection. The separate collection is available at ?view=routes. Refreshing WordPress must never insert route-only records into the general collection.
+- Entries use stable string IDs. status is standalone (no post), linked (at least one exact canonical route-source URL matches a public route post), or related (the source announcement explicitly linked the article, but the geometry was not established to be identical). post_ids can be empty or contain public WordPress route post IDs. No association with a Point-in-Time record is required. When a standalone route later gets a dedicated blog post, add its ID to post_ids after verifying the source and set the appropriate status. Do not create a dummy post.
+- Distances from the archive are described distances, not measured GPX lengths. An exact-source matched record may reuse an existing verified GPX. A standalone provider link is not a GPX. Only verified geometry may be added to the route map; approximate meeting coordinates must not be published.
+- The first import conservatively omits uncertain duplicate candidates, ambiguous route titles, and private/uncertain links. They remain in the user's private original and review file. Repeated identical source-link sets were reduced to one route record, without assuming that different provider links or variants describe identical geometry.
