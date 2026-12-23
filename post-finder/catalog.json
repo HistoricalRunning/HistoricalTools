@@ -574,10 +574,6 @@
         {
           "platform": "Mapeak",
           "url": "https://mapeak.com/share/uT0WEpcM8o"
-        },
-        {
-          "platform": "Israel Hiking",
-          "url": "https://israelhiking.osm.org.il/share/U5r5977R2W"
         }
       ],
       "distance_km": null
@@ -1508,12 +1504,7 @@
         "נקודה בזמן",
         "אתר ארכיאולוגי"
       ],
-      "routeLinks": [
-        {
-          "platform": "Israel Hiking",
-          "url": "https://israelhiking.osm.org.il/share/U5r5977R2W"
-        }
-      ],
+      "routeLinks": [],
       "distance_km": null
     },
     {
@@ -3985,12 +3976,7 @@
       "types": [
         "נקודה בזמן"
       ],
-      "routeLinks": [
-        {
-          "platform": "Israel Hiking",
-          "url": "https://israelhiking.osm.org.il/share/BPAA5MAS4O"
-        }
-      ],
+      "routeLinks": [],
       "distance_km": null
     },
     {
