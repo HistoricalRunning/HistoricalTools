@@ -2176,6 +2176,46 @@
       ],
       "locations": [],
       "gpx": []
+    },
+    "9900": {
+      "point_ids": [
+        {
+          "id": "042",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9904": {
+      "point_ids": [
+        {
+          "id": "043",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9906": {
+      "point_ids": [
+        {
+          "id": "045",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9909": {
+      "point_ids": [
+        {
+          "id": "044",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
     }
   }
 }

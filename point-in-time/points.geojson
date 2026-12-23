@@ -962,6 +962,110 @@
         "location_source": "https://www.hamichlol.org.il/%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%A4%D7%A6%D7%90%D7%9C",
         "location_precision": "published coordinates; cross-checked with Mapeak marker"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.30535434745997,
+          31.851755875025518
+        ]
+      },
+      "properties": {
+        "id": "042",
+        "name": "מנזר ואדי אל-חביבי",
+        "name_en": "Wadi al-Habibi Monastery",
+        "itm": "",
+        "category": "מנזר",
+        "region": "בנימין",
+        "summary": "מכלול נזירות ביזנטי בגדה הצפונית של נחל מכמש ובוואדי אל-חביבי, הכולל שרידי כנסייה, מערות התבודדות וקבורה, בורות מים ושבילים.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/23/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%9e%d7%a0%d7%96%d7%a8-%d7%95%d7%90%d7%93%d7%99-%d7%90%d7%9c-%d7%97%d7%91%d7%99%d7%91%d7%99/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null,
+        "location_source": "https://israelhiking.osm.org.il/share/o0kcJbCE42",
+        "location_precision": "author's mapped marker; site confirmed in IAA survey 543",
+        "location_reference": "https://survey.iaa.org.il/#/MapSurvey/63/site/12878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.29355631797421,
+          31.84717649577395
+        ]
+      },
+      "properties": {
+        "id": "043",
+        "name": "חורבת א-תינת (א-תינה)",
+        "name_en": "Khirbet et-Tineh",
+        "itm": "",
+        "category": "חורבה",
+        "region": "בנימין",
+        "summary": "חורבה מעל עמק נחל מכמש ובה שרידי מבנים מתקופות שונות, בית בד, גתות, גורן, קברים ומתקנים חקלאיים. דרך עתיקה יורדת ממנה אל עין צוינית.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/23/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%97%d7%95%d7%a8%d7%91%d7%aa-%d7%90-%d7%aa%d7%99%d7%a0%d7%94/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null,
+        "location_source": "https://israelhiking.osm.org.il/share/o0kcJbCE42",
+        "location_precision": "author's mapped marker; cross-checked with IAA survey 513",
+        "location_reference": "https://survey.iaa.org.il/#/MapSurvey/63/site/12848"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.28706122261988,
+          31.85671924134283
+        ]
+      },
+      "properties": {
+        "id": "044",
+        "name": "הלאורה של פירמנוס",
+        "name_en": "Laura of St. Firminus",
+        "itm": "",
+        "category": "מנזר",
+        "region": "בנימין",
+        "summary": "מכלול נזירות ביזנטי בנחל מכמש המיוחס לפירמנוס, תלמיד סבאס. כולל כנסייה, תאי נזירים, בורות מים ומערות במצוקים. הסימון מציין את שרידי הכנסייה הגדולה.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/23/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%94%d7%9c%d7%90%d7%95%d7%a8%d7%94-%d7%a9%d7%9c-%d7%a4%d7%99%d7%a8%d7%9e%d7%a0%d7%95%d7%a1/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null,
+        "location_source": "https://israelhiking.osm.org.il/share/o0kcJbCE42",
+        "location_precision": "author's marker for main church; representative point of a dispersed monastic complex",
+        "location_reference": "https://mapcarta.com/N12690675231"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.304724392797624,
+          31.848342745480778
+        ]
+      },
+      "properties": {
+        "id": "045",
+        "name": "מערת הגיא",
+        "name_en": "El-Jai Cave (Mugharat al-Jai)",
+        "itm": "",
+        "category": "מערה",
+        "region": "בנימין",
+        "summary": "מערת מפלט במצוק הדרומי של נחל מכמש, שבה תועדו ממצאים מתקופת מרד בר כוכבא ושימוש בתקופת הנזירות הביזנטית.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/23/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%9e%d7%a2%d7%a8%d7%aa-%d7%94%d7%92%d7%99%d7%90/",
+        "gpx": null,
+        "status": "published",
+        "elevation": null,
+        "location_source": "https://israelhiking.osm.org.il/share/o0kcJbCE42",
+        "location_precision": "author's mapped cave marker; separate published references may indicate different entrances",
+        "location_reference": "https://off-road.io/mapitem/6039565998489600"
+      }
     }
   ]
 }
