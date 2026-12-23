@@ -862,6 +862,31 @@
         "location_source": "https://wikipedia.classicistranieri.com/he/articles/%D7%91/%D7%99/%D7%AA/%D7%91%D7%99%D7%AA_%D7%94%D7%A1%D7%A8%D7%90%D7%99%D7%99%D7%94_%28%D7%91%D7%90%D7%A8_%D7%A9%D7%91%D7%A2%29.html",
         "location_precision": "approximate"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.22649,
+          33.04442
+        ]
+      },
+      "properties": {
+        "id": "038",
+        "name": "מבצר המונפור (שטקנברג)",
+        "name_en": "Montfort Castle (Starkenberg)",
+        "category": "מבצר",
+        "region": "הגליל המערבי",
+        "elevation": null,
+        "itm": "",
+        "summary": "שרידי המבצר הצלבני של המסדר הטווטוני, מעל נחל כזיב. בפוסט תולדות המבצר, האדריכלות, החפירות הארכיאולוגיות, אולמות האבירים וטחנת הקמח שלמרגלותיו.",
+        "article": "https://runningandabitofhistory.wordpress.com/2026/12/23/%d7%a0%d7%a7%d7%95%d7%93%d7%94-%d7%91%d7%96%d7%9e%d7%9f-%d7%9e%d7%91%d7%a6%d7%a8-%d7%94%d7%9e%d7%95%d7%a0%d7%a4%d7%95%d7%a8/",
+        "status": "published",
+        "gpx": null,
+        "location_source": "https://mapcarta.com/W29990335",
+        "location_precision": "mapped site coordinates"
+      }
     }
   ]
 }
