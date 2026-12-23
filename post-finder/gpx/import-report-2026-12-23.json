@@ -1,0 +1,324 @@
+{
+  "published": [
+    {
+      "post": 9815,
+      "file": "9815-BPAA5MAS4O.gpx",
+      "km": 16.44,
+      "points": 626,
+      "nearby": [
+        {
+          "id": "013",
+          "distance_m": 19
+        }
+      ]
+    },
+    {
+      "post": 8345,
+      "file": "8345-su3KTaCvqC.gpx",
+      "km": 11.67,
+      "points": 4690,
+      "nearby": [
+        {
+          "id": "007",
+          "distance_m": 33
+        },
+        {
+          "id": "019",
+          "distance_m": 56
+        }
+      ]
+    },
+    {
+      "post": 8203,
+      "file": "8203-UiadUvADyd.gpx",
+      "km": 26.23,
+      "points": 1042,
+      "nearby": [
+        {
+          "id": "010",
+          "distance_m": 1
+        }
+      ]
+    },
+    {
+      "post": 5353,
+      "file": "5353-r9HAoSqN7V.gpx",
+      "km": 12.67,
+      "points": 459,
+      "nearby": [
+        {
+          "id": "011",
+          "distance_m": 19
+        }
+      ]
+    },
+    {
+      "post": 5353,
+      "file": "5353-arpFxqPqqE.gpx",
+      "km": 13.64,
+      "points": 427,
+      "nearby": [
+        {
+          "id": "011",
+          "distance_m": 27
+        }
+      ]
+    },
+    {
+      "post": 5353,
+      "file": "5353-0o202mpmZ2.gpx",
+      "km": 12.5,
+      "points": 411,
+      "nearby": [
+        {
+          "id": "011",
+          "distance_m": 6
+        }
+      ]
+    },
+    {
+      "post": 5353,
+      "file": "5353-h0qh0yLmPV.gpx",
+      "km": 16.24,
+      "points": 665,
+      "nearby": [
+        {
+          "id": "011",
+          "distance_m": 6
+        }
+      ]
+    },
+    {
+      "post": 5353,
+      "file": "5353-7MFkh8jfOp.gpx",
+      "km": 14.42,
+      "points": 576,
+      "nearby": [
+        {
+          "id": "011",
+          "distance_m": 6
+        }
+      ]
+    },
+    {
+      "post": 5353,
+      "file": "5353-YiopnNzmf2.gpx",
+      "km": 16.54,
+      "points": 686,
+      "nearby": [
+        {
+          "id": "011",
+          "distance_m": 27
+        }
+      ]
+    },
+    {
+      "post": 5353,
+      "file": "5353-7iOae6tQ0D.gpx",
+      "km": 12.3,
+      "points": 465,
+      "nearby": [
+        {
+          "id": "011",
+          "distance_m": 6
+        }
+      ]
+    },
+    {
+      "post": 5159,
+      "file": "5159-5CFyJxxDC6.gpx",
+      "km": 14.75,
+      "points": 669,
+      "nearby": [
+        {
+          "id": "020",
+          "distance_m": 39
+        }
+      ]
+    },
+    {
+      "post": 4491,
+      "file": "4491-isyk0RKH2B.gpx",
+      "km": 14.72,
+      "points": 585,
+      "nearby": [
+        {
+          "id": "028",
+          "distance_m": 54
+        },
+        {
+          "id": "027",
+          "distance_m": 83
+        },
+        {
+          "id": "029",
+          "distance_m": 360
+        },
+        {
+          "id": "030",
+          "distance_m": 462
+        }
+      ]
+    },
+    {
+      "post": 4491,
+      "file": "4491-gCRgQN45dK-track-1.gpx",
+      "km": 11.57,
+      "points": 323,
+      "nearby": []
+    },
+    {
+      "post": 4491,
+      "file": "4491-gCRgQN45dK-track-2.gpx",
+      "km": 12.87,
+      "points": 424,
+      "nearby": [
+        {
+          "id": "026",
+          "distance_m": 13
+        },
+        {
+          "id": "028",
+          "distance_m": 54
+        },
+        {
+          "id": "029",
+          "distance_m": 74
+        },
+        {
+          "id": "030",
+          "distance_m": 147
+        }
+      ]
+    },
+    {
+      "post": 4491,
+      "file": "4491-VJqYiVhCQi-track-2.gpx",
+      "km": 14.07,
+      "points": 499,
+      "nearby": [
+        {
+          "id": "026",
+          "distance_m": 7
+        },
+        {
+          "id": "028",
+          "distance_m": 54
+        },
+        {
+          "id": "030",
+          "distance_m": 153
+        },
+        {
+          "id": "029",
+          "distance_m": 266
+        }
+      ]
+    },
+    {
+      "post": 2754,
+      "file": "2754-du3fyO95uq.gpx",
+      "km": 18.23,
+      "points": 689,
+      "nearby": [
+        {
+          "id": "003",
+          "distance_m": 3
+        },
+        {
+          "id": "012",
+          "distance_m": 263
+        }
+      ]
+    },
+    {
+      "post": 2514,
+      "file": "2514-HcwVGIbWcK.gpx",
+      "km": 18.74,
+      "points": 626,
+      "nearby": []
+    },
+    {
+      "post": 2071,
+      "file": "2071-ZVStr9i5GM.gpx",
+      "km": 20.78,
+      "points": 670,
+      "nearby": [
+        {
+          "id": "024",
+          "distance_m": 20
+        }
+      ]
+    },
+    {
+      "post": 1998,
+      "file": "1998-f5I7wrZmlg.gpx",
+      "km": 16.5,
+      "points": 526,
+      "nearby": [
+        {
+          "id": "025",
+          "distance_m": 4
+        }
+      ]
+    },
+    {
+      "post": 1912,
+      "file": "1912-1tJBc15GPF.gpx",
+      "km": 25.06,
+      "points": 1073,
+      "nearby": [
+        {
+          "id": "015",
+          "distance_m": 0
+        }
+      ]
+    },
+    {
+      "post": 1912,
+      "file": "1912-2bRwoz2leW.gpx",
+      "km": 24.11,
+      "points": 967,
+      "nearby": [
+        {
+          "id": "015",
+          "distance_m": 13
+        }
+      ]
+    },
+    {
+      "post": 1912,
+      "file": "1912-DmjmRNxWfR.gpx",
+      "km": 24.14,
+      "points": 965,
+      "nearby": [
+        {
+          "id": "015",
+          "distance_m": 13
+        }
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "post": 8108,
+      "source": "https://israelhiking.osm.org.il/share/zYSQkOFYOy",
+      "reason": "7 tracks, ambiguous variants"
+    },
+    {
+      "post": 5353,
+      "source": "https://israelhiking.osm.org.il/share/MrxFyIpiJf",
+      "reason": "3 tracks, ambiguous variants"
+    },
+    {
+      "post": 3795,
+      "source": "https://israelhiking.osm.org.il/share/SUnAXYVuBS",
+      "reason": "4 tracks, ambiguous variants"
+    },
+    {
+      "post": 2379,
+      "source": "https://israelhiking.osm.org.il/share/vqZ7OvBdll",
+      "reason": "8 tracks, ambiguous variants"
+    }
+  ]
+}
