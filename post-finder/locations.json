@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "coordinate_system": "WGS84 (EPSG:4326)",
+  "point_source": "../point-in-time/points.geojson",
+  "records": {
+    "66": {
+      "point_ids": [
+        {
+          "id": "007",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "166": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.834452,
+          "lon": 35.351493,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv9jh7q1j",
+          "precision": "geohash centroid"
+        },
+        {
+          "lat": 31.819003,
+          "lon": 35.389602,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv9jj23zj",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "174": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.808574,
+          "lon": 34.870799,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8ucw84k",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "218": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.764929,
+          "lon": 35.227382,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv9h9weu1",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "224": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.837285,
+          "lon": 34.977701,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8v5gvcx",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "230": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 32.143743,
+          "lon": 34.985726,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8yu5eff",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "268": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 32.007015,
+          "lon": 34.961822,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8y5ddqm",
+          "precision": "geohash centroid"
+        },
+        {
+          "lat": 32.034009,
+          "lon": 34.958646,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8y5x85e",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "512": {
+      "point_ids": [
+        {
+          "id": "006",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "659": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.817715,
+          "lon": 35.02598,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8vj01ps",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "936": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 32.088296,
+          "lon": 34.984052,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8ys16xg",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "988": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.881745,
+          "lon": 35.314672,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv9j7egke",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "1141": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.56122239,
+          "lon": 34.8434937,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://ul.waze.com/ul?ll=31.56122239%2C34.84349370&navigate=yes&zoom=17&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location",
+          "precision": "published link"
+        },
+        {
+          "lat": 31.5329241,
+          "lon": 34.91392851,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://ul.waze.com/ul?ll=31.53292410%2C34.91392851&navigate=yes&zoom=17&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location",
+          "precision": "published link"
+        }
+      ],
+      "gpx": []
+    },
+    "1315": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.873376,
+          "lon": 35.132411,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8vr6qeu",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "1395": {
+      "point_ids": [
+        {
+          "id": "017",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "1636": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.72549,
+          "lon": 35.117862,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8urpkn3",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "1912": {
+      "point_ids": [
+        {
+          "id": "015",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "1998": {
+      "point_ids": [
+        {
+          "id": "025",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "2071": {
+      "point_ids": [
+        {
+          "id": "024",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "2253": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 32.041905,
+          "lon": 34.791191,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8wr9n1t",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "2269": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 33.0483309,
+          "lon": 35.1461396,
+          "role": "linked_site",
+          "label": "מיקום מקושר מתוך הפוסט",
+          "source": "https://www.google.com/maps?q=loc:33.0483309,35.1461396",
+          "precision": "published link"
+        }
+      ],
+      "gpx": []
+    },
+    "2323": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 48.0092833,
+          "lon": 8.1398222,
+          "role": "linked_site",
+          "label": "מיקום מקושר מתוך הפוסט",
+          "source": "https://www.google.com/maps?q=loc:48.0092833,8.1398222",
+          "precision": "published link"
+        },
+        {
+          "lat": 47.8309111,
+          "lon": 7.9389,
+          "role": "linked_site",
+          "label": "מיקום מקושר מתוך הפוסט",
+          "source": "https://www.google.com/maps?q=loc:47.8309111,7.9389",
+          "precision": "published link"
+        },
+        {
+          "lat": 48.0779889,
+          "lon": 7.3572333,
+          "role": "linked_site",
+          "label": "מיקום מקושר מתוך הפוסט",
+          "source": "https://www.google.com/maps?q=loc:48.0779889,7.3572333",
+          "precision": "published link"
+        },
+        {
+          "lat": 47.7615417,
+          "lon": 7.3282139,
+          "role": "linked_site",
+          "label": "מיקום מקושר מתוך הפוסט",
+          "source": "https://www.google.com/maps?q=loc:47.7615417,7.3282139",
+          "precision": "published link"
+        },
+        {
+          "lat": 48.1949972,
+          "lon": 7.3191389,
+          "role": "linked_site",
+          "label": "מיקום מקושר מתוך הפוסט",
+          "source": "https://www.google.com/maps?q=loc:48.1949972,7.3191389",
+          "precision": "published link"
+        },
+        {
+          "lat": 48.6572806,
+          "lon": 8.2426917,
+          "role": "linked_site",
+          "label": "מיקום מקושר מתוך הפוסט",
+          "source": "https://www.google.com/maps?q=loc:48.6572806,8.2426917",
+          "precision": "published link"
+        }
+      ],
+      "gpx": []
+    },
+    "2379": {
+      "point_ids": [
+        {
+          "id": "022",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "2514": {
+      "point_ids": [
+        {
+          "id": "014",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "2556": {
+      "point_ids": [
+        {
+          "id": "013",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "2754": {
+      "point_ids": [
+        {
+          "id": "012",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "3795": {
+      "point_ids": [
+        {
+          "id": "021",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "4127": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.801279,
+          "lon": 35.171506,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv9hbm5pg",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "4361": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.595199,
+          "lon": 34.962122,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8gexdxk",
+          "precision": "geohash centroid"
+        },
+        {
+          "lat": 31.543958,
+          "lon": 34.91174,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8g6qmuy",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "4418": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.685793,
+          "lon": 34.947188,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8u70pz0",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "4491": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.854708,
+          "lon": 35.033362,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8vjnyx0",
+          "precision": "geohash centroid"
+        },
+        {
+          "lat": 31.841576,
+          "lon": 34.993322,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8vhk96e",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "4954": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.933415,
+          "lon": 34.722912,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8twjk3w",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "5133": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.78153548647518,
+          "lon": 35.00222639913872,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://www.waze.com/ul?navigate=yes&zoom=17&ll=31.78153548647518,35.00222639913872",
+          "precision": "published link"
+        }
+      ],
+      "gpx": []
+    },
+    "5159": {
+      "point_ids": [
+        {
+          "id": "020",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [
+        {
+          "lat": 32.709196,
+          "lon": 34.947917,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsvbf5682c",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "5173": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.428473,
+          "lon": 34.494045,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8dbcmu1",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "5260": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 32.059157,
+          "lon": 35.046408,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv8yms0n0",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "5353": {
+      "point_ids": [
+        {
+          "id": "011",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [
+        {
+          "lat": 31.629574,
+          "lon": 35.251243,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv95fjvpt",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "6051": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.935561,
+          "lon": 35.338147,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv9jsjsqn",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "6377": {
+      "point_ids": [
+        {
+          "id": "008",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "6634": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": -3.3383944,
+          "lon": 35.6611389,
+          "role": "linked_site",
+          "label": "מיקום מקושר מתוך הפוסט",
+          "source": "https://www.google.com/maps?q=loc:-3.3383944,35.6611389",
+          "precision": "published link"
+        }
+      ],
+      "gpx": []
+    },
+    "7728": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 29.559209,
+          "lon": 34.931953,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv2b4vhdv",
+          "precision": "geohash centroid"
+        },
+        {
+          "lat": 29.514835,
+          "lon": 34.92337,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv0zftn2m",
+          "precision": "geohash centroid"
+        },
+        {
+          "lat": 29.571011,
+          "lon": 34.892256,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv2b1zpz8",
+          "precision": "geohash centroid"
+        },
+        {
+          "lat": 29.56496,
+          "lon": 34.895046,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://waze.com/ul/hsv2b4n1u3",
+          "precision": "geohash centroid"
+        }
+      ],
+      "gpx": []
+    },
+    "8080": {
+      "point_ids": [
+        {
+          "id": "023",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "8108": {
+      "point_ids": [
+        {
+          "id": "009",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "8203": {
+      "point_ids": [
+        {
+          "id": "010",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "8345": {
+      "point_ids": [
+        {
+          "id": "019",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9075": {
+      "point_ids": [],
+      "locations": [
+        {
+          "lat": 31.77557108,
+          "lon": 35.12652683,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://www.waze.com/live-map/directions?to=ll.31.77557108%2C35.12652683",
+          "precision": "published link"
+        }
+      ],
+      "gpx": []
+    },
+    "9136": {
+      "point_ids": [
+        {
+          "id": "018",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [
+        {
+          "lat": 32.66929256,
+          "lon": 35.05587007,
+          "role": "navigation",
+          "label": "נקודת ניווט מתוך הפוסט",
+          "source": "https://ul.waze.com/ul?ll=32.66929256%2C35.05587007",
+          "precision": "published link"
+        }
+      ],
+      "gpx": []
+    },
+    "9479": {
+      "point_ids": [
+        {
+          "id": "002",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9560": {
+      "point_ids": [
+        {
+          "id": "001",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9664": {
+      "point_ids": [
+        {
+          "id": "003",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9667": {
+      "point_ids": [
+        {
+          "id": "004",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9688": {
+      "point_ids": [
+        {
+          "id": "016",
+          "role": "associated_site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9699": {
+      "point_ids": [
+        {
+          "id": "005",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9713": {
+      "point_ids": [
+        {
+          "id": "026",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9723": {
+      "point_ids": [
+        {
+          "id": "028",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9725": {
+      "point_ids": [
+        {
+          "id": "027",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9778": {
+      "point_ids": [
+        {
+          "id": "029",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9784": {
+      "point_ids": [
+        {
+          "id": "030",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9798": {
+      "point_ids": [
+        {
+          "id": "031",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9802": {
+      "point_ids": [
+        {
+          "id": "032",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    }
+  }
+}
