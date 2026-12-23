@@ -47,7 +47,17 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/174-P810yUdFDj.gpx",
+          "source": "https://israelhiking.osm.org.il/share/P810yUdFDj",
+          "label": "תוואי 17.2 ק״מ",
+          "distance_km": 17.2,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 367,
+          "nearby_points": []
+        }
+      ]
     },
     "218": {
       "point_ids": [],
@@ -64,7 +74,13 @@
       "gpx": []
     },
     "224": {
-      "point_ids": [],
+      "point_ids": [
+        {
+          "id": "026",
+          "role": "nearby_site",
+          "distance_m": 78
+        }
+      ],
       "locations": [
         {
           "lat": 31.837285,
@@ -75,7 +91,22 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/224-jYIoUvTfEz.gpx",
+          "source": "https://israelhiking.osm.org.il/share/jYIoUvTfEz",
+          "label": "תוואי 19.69 ק״מ",
+          "distance_km": 19.69,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 721,
+          "nearby_points": [
+            {
+              "id": "026",
+              "distance_m": 78
+            }
+          ]
+        }
+      ]
     },
     "230": {
       "point_ids": [],
@@ -89,7 +120,17 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/230-wf8Gcswplw.gpx",
+          "source": "https://israelhiking.osm.org.il/share/wf8Gcswplw",
+          "label": "תוואי 17.33 ק״מ",
+          "distance_km": 17.33,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 846,
+          "nearby_points": []
+        }
+      ]
     },
     "268": {
       "point_ids": [],
@@ -135,7 +176,17 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/659-EHmaxgVWUn.gpx",
+          "source": "https://israelhiking.osm.org.il/share/EHmaxgVWUn",
+          "label": "תוואי 15.17 ק״מ",
+          "distance_km": 15.17,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 6612,
+          "nearby_points": []
+        }
+      ]
     },
     "936": {
       "point_ids": [],
@@ -163,7 +214,17 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/988-nBofi6H3lk.gpx",
+          "source": "https://israelhiking.osm.org.il/share/nBofi6H3lk",
+          "label": "תוואי 14.81 ק״מ",
+          "distance_km": 14.81,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 444,
+          "nearby_points": []
+        }
+      ]
     },
     "1141": {
       "point_ids": [],
@@ -205,6 +266,26 @@
       "point_ids": [
         {
           "id": "017",
+          "role": "associated_site"
+        },
+        {
+          "id": "033",
+          "role": "associated_site"
+        },
+        {
+          "id": "034",
+          "role": "associated_site"
+        },
+        {
+          "id": "035",
+          "role": "associated_site"
+        },
+        {
+          "id": "036",
+          "role": "associated_site"
+        },
+        {
+          "id": "037",
           "role": "associated_site"
         }
       ],
@@ -710,7 +791,17 @@
           "precision": "published link"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/5133-QtsRgjxRlW.gpx",
+          "source": "https://israelhiking.osm.org.il/share/QtsRgjxRlW",
+          "label": "תוואי 10.66 ק״מ",
+          "distance_km": 10.66,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 392,
+          "nearby_points": []
+        }
+      ]
     },
     "5159": {
       "point_ids": [
@@ -759,7 +850,17 @@
           "precision": "geohash centroid"
         }
       ],
-      "gpx": []
+      "gpx": [
+        {
+          "url": "gpx/5173-2h4Vl9M38t.gpx",
+          "source": "https://israelhiking.osm.org.il/share/2h4Vl9M38t",
+          "label": "תוואי 21.48 ק״מ",
+          "distance_km": 21.48,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 648,
+          "nearby_points": []
+        }
+      ]
     },
     "5260": {
       "point_ids": [],
@@ -1359,6 +1460,321 @@
       ],
       "locations": [],
       "gpx": []
+    },
+    "9861": {
+      "point_ids": [
+        {
+          "id": "012",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9862": {
+      "point_ids": [
+        {
+          "id": "014",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9863": {
+      "point_ids": [
+        {
+          "id": "021",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9864": {
+      "point_ids": [
+        {
+          "id": "020",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9865": {
+      "point_ids": [
+        {
+          "id": "033",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9866": {
+      "point_ids": [
+        {
+          "id": "034",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9867": {
+      "point_ids": [
+        {
+          "id": "035",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9868": {
+      "point_ids": [
+        {
+          "id": "036",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "9869": {
+      "point_ids": [
+        {
+          "id": "037",
+          "role": "site"
+        }
+      ],
+      "locations": [],
+      "gpx": []
+    },
+    "8076": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/8076-FtJdwFBj1l.gpx",
+          "source": "https://israelhiking.osm.org.il/share/FtJdwFBj1l",
+          "label": "תוואי 17.91 ק״מ",
+          "distance_km": 17.91,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 548,
+          "nearby_points": []
+        }
+      ]
+    },
+    "5848": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/5848-o0kcJbCE42.gpx",
+          "source": "https://israelhiking.osm.org.il/share/o0kcJbCE42",
+          "label": "תוואי 8.36 ק״מ",
+          "distance_km": 8.36,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 548,
+          "nearby_points": []
+        }
+      ]
+    },
+    "5759": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/5759-0ypgO9CnfM.gpx",
+          "source": "https://israelhiking.osm.org.il/share/0ypgO9CnfM",
+          "label": "תוואי 13.48 ק״מ",
+          "distance_km": 13.48,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 566,
+          "nearby_points": []
+        }
+      ]
+    },
+    "5647": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/5647-uQZRNmETqT.gpx",
+          "source": "https://israelhiking.osm.org.il/share/uQZRNmETqT",
+          "label": "תוואי 10.67 ק״מ",
+          "distance_km": 10.67,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 416,
+          "nearby_points": []
+        }
+      ]
+    },
+    "5146": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/5146-63BIVLPM1R.gpx",
+          "source": "https://israelhiking.osm.org.il/share/63BIVLPM1R",
+          "label": "תוואי 12.67 ק״מ",
+          "distance_km": 12.67,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 445,
+          "nearby_points": []
+        }
+      ]
+    },
+    "4927": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/4927-19dJJaREqB.gpx",
+          "source": "https://israelhiking.osm.org.il/share/19dJJaREqB",
+          "label": "תוואי 8.64 ק״מ",
+          "distance_km": 8.64,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 5131,
+          "nearby_points": []
+        }
+      ]
+    },
+    "4060": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/4060-usO2AncnYQ.gpx",
+          "source": "https://israelhiking.osm.org.il/share/usO2AncnYQ",
+          "label": "תוואי 12.23 ק״מ",
+          "distance_km": 12.23,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 1740,
+          "nearby_points": []
+        }
+      ]
+    },
+    "2226": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/2226-y1Gs5nDbMd.gpx",
+          "source": "https://israelhiking.osm.org.il/share/y1Gs5nDbMd",
+          "label": "תוואי 28.14 ק״מ",
+          "distance_km": 28.14,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 923,
+          "nearby_points": []
+        }
+      ]
+    },
+    "2024": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/2024-214dl9vEnq.gpx",
+          "source": "https://israelhiking.osm.org.il/share/214dl9vEnq",
+          "label": "תוואי 16.03 ק״מ",
+          "distance_km": 16.03,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 517,
+          "nearby_points": []
+        }
+      ]
+    },
+    "1240": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/1240-c1sg7DeWrb.gpx",
+          "source": "https://israelhiking.osm.org.il/share/c1sg7DeWrb",
+          "label": "תוואי 22.55 ק״מ",
+          "distance_km": 22.55,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 10094,
+          "nearby_points": []
+        }
+      ]
+    },
+    "1034": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/1034-HnBC6CjFjA.gpx",
+          "source": "https://israelhiking.osm.org.il/share/HnBC6CjFjA",
+          "label": "תוואי 13.63 ק״מ",
+          "distance_km": 13.63,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 458,
+          "nearby_points": []
+        }
+      ]
+    },
+    "339": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/339-Tuka2mNrWe.gpx",
+          "source": "https://israelhiking.osm.org.il/share/Tuka2mNrWe",
+          "label": "תוואי 29.34 ק״מ",
+          "distance_km": 29.34,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 1110,
+          "nearby_points": []
+        }
+      ]
+    },
+    "94": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/94-iToMUiXiVQ.gpx",
+          "source": "https://israelhiking.osm.org.il/share/iToMUiXiVQ",
+          "label": "תוואי 24.84 ק״מ",
+          "distance_km": 24.84,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 638,
+          "nearby_points": []
+        }
+      ]
+    },
+    "907": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/907-7bmN9QZ6Mr.gpx",
+          "source": "https://israelhiking.osm.org.il/share/7bmN9QZ6Mr",
+          "label": "תוואי 30.04 ק״מ",
+          "distance_km": 30.04,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 902,
+          "nearby_points": []
+        }
+      ]
+    },
+    "856": {
+      "point_ids": [],
+      "locations": [],
+      "gpx": [
+        {
+          "url": "gpx/856-W7J2Y2hJgB.gpx",
+          "source": "https://israelhiking.osm.org.il/share/W7J2Y2hJgB",
+          "label": "תוואי 21.3 ק״מ",
+          "distance_km": 21.3,
+          "track_kind": "provider_shared_geometry",
+          "point_count": 12626,
+          "nearby_points": []
+        }
+      ]
     }
   }
 }

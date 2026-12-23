@@ -297,6 +297,165 @@
           "distance_m": 13
         }
       ]
+    },
+    {
+      "post": 8076,
+      "file": "8076-FtJdwFBj1l.gpx",
+      "km": 17.91,
+      "points": 548,
+      "nearby": []
+    },
+    {
+      "post": 5848,
+      "file": "5848-o0kcJbCE42.gpx",
+      "km": 8.36,
+      "points": 548,
+      "nearby": []
+    },
+    {
+      "post": 5759,
+      "file": "5759-0ypgO9CnfM.gpx",
+      "km": 13.48,
+      "points": 566,
+      "nearby": []
+    },
+    {
+      "post": 5647,
+      "file": "5647-uQZRNmETqT.gpx",
+      "km": 10.67,
+      "points": 416,
+      "nearby": []
+    },
+    {
+      "post": 5173,
+      "file": "5173-2h4Vl9M38t.gpx",
+      "km": 21.48,
+      "points": 648,
+      "nearby": []
+    },
+    {
+      "post": 5146,
+      "file": "5146-63BIVLPM1R.gpx",
+      "km": 12.67,
+      "points": 445,
+      "nearby": []
+    },
+    {
+      "post": 5133,
+      "file": "5133-QtsRgjxRlW.gpx",
+      "km": 10.66,
+      "points": 392,
+      "nearby": []
+    },
+    {
+      "post": 4927,
+      "file": "4927-19dJJaREqB.gpx",
+      "km": 8.64,
+      "points": 5131,
+      "nearby": []
+    },
+    {
+      "post": 4060,
+      "file": "4060-usO2AncnYQ.gpx",
+      "km": 12.23,
+      "points": 1740,
+      "nearby": []
+    },
+    {
+      "post": 2226,
+      "file": "2226-y1Gs5nDbMd.gpx",
+      "km": 28.14,
+      "points": 923,
+      "nearby": []
+    },
+    {
+      "post": 2024,
+      "file": "2024-214dl9vEnq.gpx",
+      "km": 16.03,
+      "points": 517,
+      "nearby": []
+    },
+    {
+      "post": 1240,
+      "file": "1240-c1sg7DeWrb.gpx",
+      "km": 22.55,
+      "points": 10094,
+      "nearby": []
+    },
+    {
+      "post": 988,
+      "file": "988-nBofi6H3lk.gpx",
+      "km": 14.81,
+      "points": 444,
+      "nearby": []
+    },
+    {
+      "post": 1034,
+      "file": "1034-HnBC6CjFjA.gpx",
+      "km": 13.63,
+      "points": 458,
+      "nearby": []
+    },
+    {
+      "post": 339,
+      "file": "339-Tuka2mNrWe.gpx",
+      "km": 29.34,
+      "points": 1110,
+      "nearby": []
+    },
+    {
+      "post": 174,
+      "file": "174-P810yUdFDj.gpx",
+      "km": 17.2,
+      "points": 367,
+      "nearby": []
+    },
+    {
+      "post": 230,
+      "file": "230-wf8Gcswplw.gpx",
+      "km": 17.33,
+      "points": 846,
+      "nearby": []
+    },
+    {
+      "post": 94,
+      "file": "94-iToMUiXiVQ.gpx",
+      "km": 24.84,
+      "points": 638,
+      "nearby": []
+    },
+    {
+      "post": 907,
+      "file": "907-7bmN9QZ6Mr.gpx",
+      "km": 30.04,
+      "points": 902,
+      "nearby": []
+    },
+    {
+      "post": 856,
+      "file": "856-W7J2Y2hJgB.gpx",
+      "km": 21.3,
+      "points": 12626,
+      "nearby": []
+    },
+    {
+      "post": 224,
+      "file": "224-jYIoUvTfEz.gpx",
+      "km": 19.69,
+      "points": 721,
+      "nearby": [
+        {
+          "id": "026",
+          "distance_m": 78
+        }
+      ]
+    },
+    {
+      "post": 659,
+      "file": "659-EHmaxgVWUn.gpx",
+      "km": 15.17,
+      "points": 6612,
+      "nearby": []
     }
   ],
   "deferred": [
@@ -319,6 +478,46 @@
       "post": 2379,
       "source": "https://israelhiking.osm.org.il/share/vqZ7OvBdll",
       "reason": "8 tracks, ambiguous variants"
+    },
+    {
+      "post": 7987,
+      "source": "https://israelhiking.osm.org.il/share/hoJFEddInf",
+      "reason": "3 tracks, ambiguous variants"
+    },
+    {
+      "post": 6247,
+      "source": "https://israelhiking.osm.org.il/share/AVEzTuRG4c",
+      "reason": "3 tracks, ambiguous variants"
+    },
+    {
+      "post": 4954,
+      "source": "https://israelhiking.osm.org.il/share/buDm9LE2LP",
+      "reason": "2 tracks, ambiguous variants"
+    },
+    {
+      "post": 4418,
+      "source": "https://israelhiking.osm.org.il/share/1kk9Bs41nF",
+      "reason": "3 tracks, ambiguous variants"
+    },
+    {
+      "post": 3018,
+      "source": "https://israelhiking.osm.org.il/share/CUiiBpUNXK",
+      "reason": "2 tracks, ambiguous variants"
+    },
+    {
+      "post": 3313,
+      "source": "https://israelhiking.osm.org.il/share/2nxLSqXh2z",
+      "reason": "2 tracks, ambiguous variants"
+    },
+    {
+      "post": 3090,
+      "source": "https://israelhiking.osm.org.il/share/zoyfnDoHyW",
+      "reason": "2 tracks, ambiguous variants"
+    },
+    {
+      "post": 716,
+      "source": "https://israelhiking.osm.org.il/share/6AE5Zk7trT",
+      "reason": "5 tracks, ambiguous variants"
     }
   ]
 }

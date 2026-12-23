@@ -272,7 +272,7 @@
         "category": "ביצורים",
         "region": "מדבר יהודה",
         "summary": "מסלול סובב מצדה בעקבות שרידי מערך המצור הרומי מתקופת המרד הגדול, הכולל מחנות מצור, דייק, סוללה ודרכי אספקה קדומות, לצד מעלה אלעזר ועינות ענבה.",
-        "article": "https://runningandabitofhistory.wordpress.com/2024/01/01/%d7%a1%d7%95%d7%91%d7%91-%d7%9e%d7%a6%d7%93%d7%94/",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9861",
         "gpx": null,
         "status": "published",
         "elevation": null
@@ -318,7 +318,7 @@
         "category": "דרך קדומה",
         "region": "מדבר יהודה",
         "summary": "מעלות קדומים במצוק ההעתקים, ששימשו מעבר חלופי לדרך החוף המערבי של ים המלח בעת שמפלס המים חסם אותה. המסלול מקשר בין בקעת הורקניה, חורבת מזין ושרידי תחנת הדרכים הרומית בעינות צוקים.",
-        "article": "https://runningandabitofhistory.wordpress.com/2023/12/13/%d7%9e%d7%a2%d7%9c%d7%95%d7%aa-%d7%a8%d7%90%d7%a9-%d7%a2%d7%99%d7%9f-%d7%a4%d7%a9%d7%97%d7%94/",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9862",
         "gpx": null,
         "status": "published",
         "elevation": null
@@ -386,7 +386,7 @@
         "itm": "",
         "category": "מסלול היסטורי",
         "region": "הנגב",
-        "summary": "מסע בין בארות המים, תל באר שבע המקראי, העיר העתיקה העות׳מאנית, תחנת הרכבת ובית הקברות הצבאי הבריטי. המסלול מחבר בין תקופת המקרא, השלטון העות׳מאני ומלחמת העולם הראשונה.",
+        "summary": "מסע בין בארות המים, תל באר שבע המקראי, העיר העתיקה העות׳מאנית, תחנת הרכבת ובית הקברות הצבאי הבריטי. המסלול מחבר בין תקופת המקרא, השלטון העות׳מאני ומלחמת העולם הראשונה. נקודת ייחוס למסלול העירוני (לא אתר יחיד). חמש נקודות היסטוריות נפרדות מקושרות למסלול.",
         "article": "https://runningandabitofhistory.wordpress.com/2026/12/01/%d7%a8%d7%99%d7%a6%d7%94-%d7%94%d7%99%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%aa-%d7%91%d7%91%d7%90%d7%a8-%d7%a9%d7%91%d7%a2/",
         "gpx": null,
         "status": "published",
@@ -455,8 +455,8 @@
         "itm": "",
         "category": "מסלול היסטורי",
         "region": "חוף הכרמל",
-        "summary": "מסלול חקר בעתלית בעקבות תולדות היישוב, מן העיר הפיניקית והמבצר הצלבני ועד המושבה היהודית ותחנת הרכבת. המאמר כולל גם את בית הקברות הצלבני ושרידי הכפר הארמני שייח׳ בוריך.",
-        "article": "https://runningandabitofhistory.wordpress.com/2024/12/31/%d7%a2%d7%aa%d7%9c%d7%99%d7%aa/",
+        "summary": "מסלול חקר בעתלית בעקבות תולדות היישוב, מן העיר הפיניקית והמבצר הצלבני ועד המושבה היהודית ותחנת הרכבת. המאמר כולל גם את בית הקברות הצלבני ושרידי הכפר הארמני שייח׳ בוריך. נקודת ייחוס של עתלית ההיסטורית; לא מיקום מדויק של כל אתר בעיר.",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9864",
         "gpx": null,
         "status": "published",
         "elevation": null
@@ -479,7 +479,7 @@
         "category": "עיר עתיקה",
         "region": "השרון",
         "summary": "שרידי העיר העתיקה אפולוניה על מצוק הכורכר בחוף הרצליה, ובהם המבצר הצלבני, חומות העיר, החפיר והמעגן הקדום. המאמר עוסק גם בכפר אל־חראם ובמערכה באזור ארסוף במלחמת העולם הראשונה.",
-        "article": "https://runningandabitofhistory.wordpress.com/2024/05/26/%d7%a9%d7%95%d7%98%d7%98%d7%95%d7%aa-%d7%95%d7%a0%d7%95%d7%a3-%d7%9b%d7%97%d7%95%d7%9c-%d7%91%d7%a1%d7%95%d7%91%d7%91-%d7%90%d7%a4%d7%95%d7%9c%d7%95%d7%a0%d7%99%d7%94-%d7%94%d7%99%d7%90-%d7%90%d7%a8/",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9863",
         "gpx": null,
         "status": "published",
         "elevation": null
@@ -736,6 +736,131 @@
         "gpx": null,
         "status": "published",
         "elevation": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.784879,
+          31.24537
+        ]
+      },
+      "properties": {
+        "id": "033",
+        "name": "תחנת הרכבת העות'מאנית בבאר שבע",
+        "name_en": "",
+        "category": "תחנת רכבת היסטורית",
+        "region": "הנגב",
+        "elevation": null,
+        "itm": "",
+        "summary": "אתר היסטורי מתוך מסלול הריצה בבאר שבע.",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9865",
+        "status": "published",
+        "gpx": null,
+        "location_source": "https://en.wikipedia.org/wiki/Beersheba_Turkish_railway_station",
+        "location_precision": "published coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78391,
+          31.24417
+        ]
+      },
+      "properties": {
+        "id": "034",
+        "name": "בית הקברות הצבאי הבריטי בבאר שבע",
+        "name_en": "",
+        "category": "בית קברות היסטורי",
+        "region": "הנגב",
+        "elevation": null,
+        "itm": "",
+        "summary": "אתר היסטורי מתוך מסלול הריצה בבאר שבע.",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9866",
+        "status": "published",
+        "gpx": null,
+        "location_source": "https://www.ww1cemeteries.com/isr-beersheba-war-cemetery.html",
+        "location_precision": "published coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.841,
+          31.245
+        ]
+      },
+      "properties": {
+        "id": "035",
+        "name": "תל באר שבע",
+        "name_en": "",
+        "category": "תל ארכאולוגי",
+        "region": "הנגב",
+        "elevation": null,
+        "itm": "",
+        "summary": "המיקום הוא נקודת ייחוס מתועדת של אתר המורשת העולמית; הדיוק במקור הוא שלוש ספרות עשרוניות.",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9867",
+        "status": "published",
+        "gpx": null,
+        "location_source": "https://whc.unesco.org/document/164230",
+        "location_precision": "approximate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7930778,
+          31.237225
+        ]
+      },
+      "properties": {
+        "id": "036",
+        "name": "באר אברהם",
+        "name_en": "",
+        "category": "באר היסטורית",
+        "region": "הנגב",
+        "elevation": null,
+        "itm": "",
+        "summary": "אתר היסטורי מתוך מסלול הריצה בבאר שבע.",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9868",
+        "status": "published",
+        "gpx": null,
+        "location_source": "https://en.wikipedia.org/wiki/Abraham%27s_Well",
+        "location_precision": "published coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78777777777778,
+          31.240833333333335
+        ]
+      },
+      "properties": {
+        "id": "037",
+        "name": "בית הסראייה בבאר שבע",
+        "name_en": "",
+        "category": "בית ממשל היסטורי",
+        "region": "הנגב",
+        "elevation": null,
+        "itm": "",
+        "summary": "המיקום הוא נקודת ייחוס משוערת לפי מקור היסטורי מקוון, לא אימות גישה למבנה כיום.",
+        "article": "https://runningandabitofhistory.wordpress.com/?p=9869",
+        "status": "published",
+        "gpx": null,
+        "location_source": "https://wikipedia.classicistranieri.com/he/articles/%D7%91/%D7%99/%D7%AA/%D7%91%D7%99%D7%AA_%D7%94%D7%A1%D7%A8%D7%90%D7%99%D7%99%D7%94_%28%D7%91%D7%90%D7%A8_%D7%A9%D7%91%D7%A2%29.html",
+        "location_precision": "approximate"
       }
     }
   ]
